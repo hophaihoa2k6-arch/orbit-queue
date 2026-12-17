@@ -44,6 +44,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-17T07:17:08Z",
       "status": "pending"
+    },
+    {
+      "id": "lit-funding-20261217-074130",
+      "text": "$LIT +15% dí sát đỉnh 2,52 mà funding vẫn gần 0, tiền thật gom hay short chưa dám vào ae?\n\nOKX ghi $LIT 2,46, +14,6% 24h, vol spot 9,7 triệu USDT, OI swap 15,3 triệu, funding chỉ +0,005%; CoinGecko cũng +13,5%, vol toàn thị trường 57,0 triệu đô, chưa thấy tin rõ kéo giá.\n\nMình nghiêng long khi giữ trên 2,35 vì funding chưa nóng, short đuổi dễ bị squeeze lên 2,60; mất 2,31 kèm vol mình bỏ long.\n\nChưa có tin mà giá chạy trước thế này, mình thấy mùi tiền vào trước tin rõ lắm ae ạ!",
+      "orbit_text": "$LIT +15% dí sát đỉnh 2,52 mà funding vẫn gần 0, tiền thật gom hay short chưa dám vào ae?\n\nOKX ghi $LIT 2,46, +14,6% 24h, vol spot 9,7 triệu USDT, OI swap 15,3 triệu, funding chỉ +0,005%; CoinGecko cũng +13,5%, vol toàn thị trường 57,0 triệu đô, chưa thấy tin rõ kéo giá.\n\nMình nghiêng long khi giữ trên 2,35 vì funding chưa nóng, short đuổi dễ bị squeeze lên 2,60; mất 2,31 kèm vol mình bỏ long.\n\nChưa có tin mà giá chạy trước thế này, mình thấy mùi tiền vào trước tin rõ lắm ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/lit-funding-20261217-074130.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-17T07:47:29Z",
+      "status": "pending"
     }
   ]
 }
