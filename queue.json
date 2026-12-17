@@ -53,6 +53,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-17T07:47:29Z",
       "status": "pending"
+    },
+    {
+      "id": "sent-unlock-20261217-081513",
+      "text": "$SENT +17% mà 6 ngày nữa team với nhà đầu tư bắt đầu mở khóa 72,9 triệu coin/ngày, ae còn dám long không?\n\nBinance ghi $SENT 0,0268, +17,0% 24h, vol spot 3,9 triệu USDT, đỉnh 0,0282; CoinGlass ghi 23/12-22/1 mở 2,26 tỷ coin, funding OKX +0,005%, OI 1,5 triệu.\n\nMình nghiêng chờ short lúc hồi 0,028 hơn long đuổi, vì mỗi ngày mở khóa gần 1,9 triệu đô, bằng nửa vol spot Binance; đóng trên 0,0282 kèm vol mạnh mình bỏ short.\n\nAe long ăn sóng AI trước unlock hay chờ team xả xong mới tính?",
+      "orbit_text": "$SENT +17% mà 6 ngày nữa team với nhà đầu tư bắt đầu mở khóa 72,9 triệu coin/ngày, ae còn dám long không?\n\nBinance ghi $SENT 0,0268, +17,0% 24h, vol spot 3,9 triệu USDT, đỉnh 0,0282; CoinGlass ghi 23/12-22/1 mở 2,26 tỷ coin, funding OKX +0,005%, OI 1,5 triệu.\n\nMình nghiêng chờ short lúc hồi 0,028 hơn long đuổi, vì mỗi ngày mở khóa gần 1,9 triệu đô, bằng nửa vol spot Binance; đóng trên 0,0282 kèm vol mạnh mình bỏ short.\n\nAe long ăn sóng AI trước unlock hay chờ team xả xong mới tính?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/sent-unlock-20261217-081513.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-17T08:15:25Z",
+      "status": "pending"
     }
   ]
 }
