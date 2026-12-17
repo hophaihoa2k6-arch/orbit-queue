@@ -35,6 +35,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-17T06:45:47Z",
       "status": "pending"
+    },
+    {
+      "id": "eden-funding-20261217-071500",
+      "text": "Từ 0,2255 xuống 0,058 mà short $EDEN vẫn trả funding -0,36%, long được nuôi hay sắp bị úp ae?\n\nBinance ghi $EDEN 0,0579, -13,1% 24h, vol spot 18,8 triệu USDT; OKX swap 0,0574, funding -0,361%, OI 2,85 triệu, unlock cuối tháng các tracker lệch 14,1-20,0 triệu coin.\n\nMình không short đuổi khi funding âm sâu, nghiêng chờ long nếu giữ 0,054 và lấy lại 0,064; thủng 0,054 kèm vol mình bỏ long vì unlock chưa rõ số.\n\nAe long ăn funding chờ squeeze hay short vì đỉnh 0,2255 là trap phân phối?",
+      "orbit_text": "Từ 0,2255 xuống 0,058 mà short $EDEN vẫn trả funding -0,36%, long được nuôi hay sắp bị úp ae?\n\nBinance ghi $EDEN 0,0579, -13,1% 24h, vol spot 18,8 triệu USDT; OKX swap 0,0574, funding -0,361%, OI 2,85 triệu, unlock cuối tháng các tracker lệch 14,1-20,0 triệu coin.\n\nMình không short đuổi khi funding âm sâu, nghiêng chờ long nếu giữ 0,054 và lấy lại 0,064; thủng 0,054 kèm vol mình bỏ long vì unlock chưa rõ số.\n\nAe long ăn funding chờ squeeze hay short vì đỉnh 0,2255 là trap phân phối?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/eden-funding-20261217-071500.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-17T07:17:08Z",
+      "status": "pending"
     }
   ]
 }
