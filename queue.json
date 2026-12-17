@@ -107,6 +107,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-17T11:01:18Z",
       "status": "pending"
+    },
+    {
+      "id": "ff-squeeze-20261217-183500",
+      "text": "63,7% tài khoản short mà $FF vẫn +19% dí sát đỉnh 0,0478, short đang nuôi squeeze hả ae?\n\nBinance ghi $FF 0,0460, +19,7% 24h, vol spot 12,1 triệu USDT; CoinGecko ghi vol toàn thị trường 43,4 triệu đô, vốn hoá 171 triệu, vẫn -94% từ đỉnh, chưa rõ tin kéo.\n\nMình nghiêng long khi giữ trên 0,043 vì funding Binance mới +0,005%, chưa nóng, short đông dễ bị ép qua 0,050; mất 0,041 kèm vol mình bỏ long.\n\nAe short vì -94% từ đỉnh là coin yếu, hay long vì đám đông short là nhiên liệu squeeze?",
+      "orbit_text": "63,7% tài khoản short mà $FF vẫn +19% dí sát đỉnh 0,0478, short đang nuôi squeeze hả ae?\n\nBinance ghi $FF 0,0460, +19,7% 24h, vol spot 12,1 triệu USDT; CoinGecko ghi vol toàn thị trường 43,4 triệu đô, vốn hoá 171 triệu, vẫn -94% từ đỉnh, chưa rõ tin kéo.\n\nMình nghiêng long khi giữ trên 0,043 vì funding Binance mới +0,005%, chưa nóng, short đông dễ bị ép qua 0,050; mất 0,041 kèm vol mình bỏ long.\n\nAe short vì -94% từ đỉnh là coin yếu, hay long vì đám đông short là nhiên liệu squeeze?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ff-squeeze-20261217-183500.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-17T11:38:37Z",
+      "status": "pending"
     }
   ]
 }
