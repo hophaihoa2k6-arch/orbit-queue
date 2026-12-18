@@ -224,6 +224,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-18T05:48:46Z",
       "status": "pending"
+    },
+    {
+      "id": "bank-oi-20261218-1306",
+      "text": "Vốn hoá chưa tới 10 triệu đô mà OI $BANK đã 7,3 triệu, short còn trả funding âm sâu, ép tới đâu ae?\n\nBinance ghi $BANK 0,0122, +13,0%, vol spot 1,7 triệu USDT, đỉnh 0,0129; CoinGecko ghi vol 10,6 triệu đô, vượt vốn hoá 9,4 triệu, chưa rõ tin kéo.\n\nMình nghiêng long khi giữ trên 0,0118 vì funding Binance âm -0,056% mỗi 4h, short trả tiền nuôi squeeze qua 0,0129; mất 0,0114 mình bỏ long.\n\nOI hơn 3/4 vốn hoá mà spot Binance chỉ 1,7 triệu, cú này đòn bẩy lái giá là chính ae ạ!",
+      "orbit_text": "Vốn hoá chưa tới 10 triệu đô mà OI $BANK đã 7,3 triệu, short còn trả funding âm sâu, ép tới đâu ae?\n\nBinance ghi $BANK 0,0122, +13,0%, vol spot 1,7 triệu USDT, đỉnh 0,0129; CoinGecko ghi vol 10,6 triệu đô, vượt vốn hoá 9,4 triệu, chưa rõ tin kéo.\n\nMình nghiêng long khi giữ trên 0,0118 vì funding Binance âm -0,056% mỗi 4h, short trả tiền nuôi squeeze qua 0,0129; mất 0,0114 mình bỏ long.\n\nOI hơn 3/4 vốn hoá mà spot Binance chỉ 1,7 triệu, cú này đòn bẩy lái giá là chính ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/bank-oi-20261218-1306.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-18T06:08:26Z",
+      "status": "pending"
     }
   ]
 }
