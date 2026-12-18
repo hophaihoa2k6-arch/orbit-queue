@@ -188,6 +188,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-18T04:04:48Z",
       "status": "pending"
+    },
+    {
+      "id": "eigen-elip21-20261218-1132",
+      "text": "Cắt phát hành 122,9 triệu coin/năm về 0, đốt gần 60 triệu mà $EIGEN mới +12%, thị trường chưa tin hả ae?\n\nBinance ghi $EIGEN 0,0742, +11,7%, vol spot 2,9 triệu USDT, đỉnh 0,0764; The Block ghi ELIP-21 nhắm dừng lạm phát 1/2/2027, lịch unlock cũ vẫn giữ nguyên.\n\nMình nghiêng long khi giữ trên 0,071 vì funding OKX chỉ +0,005%, OI 820k chưa nóng, qua 0,0764 short dễ bị ép; mất 0,0685 mình bỏ long.\n\nĐốt 60 triệu chỉ bằng 3,2% tổng cung, unlock còn nguyên thì đừng hô khan hiếm vội ae ạ!",
+      "orbit_text": "Cắt phát hành 122,9 triệu coin/năm về 0, đốt gần 60 triệu mà $EIGEN mới +12%, thị trường chưa tin hả ae?\n\nBinance ghi $EIGEN 0,0742, +11,7%, vol spot 2,9 triệu USDT, đỉnh 0,0764; The Block ghi ELIP-21 nhắm dừng lạm phát 1/2/2027, lịch unlock cũ vẫn giữ nguyên.\n\nMình nghiêng long khi giữ trên 0,071 vì funding OKX chỉ +0,005%, OI 820k chưa nóng, qua 0,0764 short dễ bị ép; mất 0,0685 mình bỏ long.\n\nĐốt 60 triệu chỉ bằng 3,2% tổng cung, unlock còn nguyên thì đừng hô khan hiếm vội ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/eigen-elip21-20261218-1132.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-18T04:34:51Z",
+      "status": "pending"
     }
   ]
 }
