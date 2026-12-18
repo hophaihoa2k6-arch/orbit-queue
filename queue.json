@@ -143,6 +143,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-18T01:23:42Z",
       "status": "pending"
+    },
+    {
+      "id": "nmr-buyback-20261218-085821",
+      "text": "Buyback chỉ 2 triệu đô mà $NMR +22% dí đỉnh 9,24, ai kéo trước lệnh mua quỹ ae?\n\nBinance ghi $NMR 9,19, +22,9%, vol spot 2,9 triệu USDT; CoinGecko ghi vol 21,6 triệu đô, vốn hoá 66,5 triệu, Numerai công bố mua lại 2 triệu đô qua Coinbase Institutional sắp tới.\n\nMình không long đuổi, nghiêng chờ short nếu mất 8,90 vì vol một ngày gấp 10 lần gói buyback, funding OKX âm -0,008%; đóng trên 9,24 kèm vol mình bỏ short.\n\nAe long vì quỹ sắp mua thật, hay short vì giá chạy trước buyback quá xa?",
+      "orbit_text": "Buyback chỉ 2 triệu đô mà $NMR +22% dí đỉnh 9,24, ai kéo trước lệnh mua quỹ ae?\n\nBinance ghi $NMR 9,19, +22,9%, vol spot 2,9 triệu USDT; CoinGecko ghi vol 21,6 triệu đô, vốn hoá 66,5 triệu, Numerai công bố mua lại 2 triệu đô qua Coinbase Institutional sắp tới.\n\nMình không long đuổi, nghiêng chờ short nếu mất 8,90 vì vol một ngày gấp 10 lần gói buyback, funding OKX âm -0,008%; đóng trên 9,24 kèm vol mình bỏ short.\n\nAe long vì quỹ sắp mua thật, hay short vì giá chạy trước buyback quá xa?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/nmr-buyback-20261218-085821.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-18T02:02:09Z",
+      "status": "pending"
     }
   ]
 }
