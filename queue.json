@@ -215,6 +215,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-18T05:27:34Z",
       "status": "pending"
+    },
+    {
+      "id": "zil-oi-20261218-1248",
+      "text": "Không rõ tin kéo mà $ZIL +20% dí đỉnh 0,000887, OI bằng 38% vốn hoá, ai gồng đòn bẩy ae?\n\nBinance ghi $ZIL 0,000871, +19,6%, vol spot chỉ 1,1 triệu USDT; CoinGlass ghi OI 6,75 triệu đô, tăng 25,6%, bằng 38,5% vốn hoá, short cháy 9,4k, long 4,6k.\n\nMình không long đuổi, nghiêng chờ short nếu mất 0,00084 vì funding OKX +0,005%, long trả tiền, spot quá mỏng so OI; đóng trên 0,000887 kèm vol mình bỏ short.\n\nAe long vì OI tăng cùng giá, hay short vì đòn bẩy phình nhanh hơn tiền spot thật?",
+      "orbit_text": "Không rõ tin kéo mà $ZIL +20% dí đỉnh 0,000887, OI bằng 38% vốn hoá, ai gồng đòn bẩy ae?\n\nBinance ghi $ZIL 0,000871, +19,6%, vol spot chỉ 1,1 triệu USDT; CoinGlass ghi OI 6,75 triệu đô, tăng 25,6%, bằng 38,5% vốn hoá, short cháy 9,4k, long 4,6k.\n\nMình không long đuổi, nghiêng chờ short nếu mất 0,00084 vì funding OKX +0,005%, long trả tiền, spot quá mỏng so OI; đóng trên 0,000887 kèm vol mình bỏ short.\n\nAe long vì OI tăng cùng giá, hay short vì đòn bẩy phình nhanh hơn tiền spot thật?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zil-oi-20261218-1248.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-18T05:48:46Z",
+      "status": "pending"
     }
   ]
 }
