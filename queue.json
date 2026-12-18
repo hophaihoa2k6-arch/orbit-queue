@@ -296,6 +296,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-18T11:01:08Z",
       "status": "pending"
+    },
+    {
+      "id": "eden-vol-20261218-1832",
+      "text": "Vol gấp 216,8% vốn hoá mà $EDEN +22,7% lên 0,0709, tiền quay vòng hay short bị ép ae?\n\nCoinMarketCap ghi vol 24h 63,32 triệu đô, vốn hoá 28,48 triệu; Binance ghi 0,0713, +23,5%, đỉnh 0,0733, vol spot 11,1 triệu, chưa rõ tin kéo.\n\nMình nghiêng long khi giữ trên 0,068 vì funding OKX âm -0,134%, short trả tiền nuôi squeeze về 0,0733, OI 3,31 triệu đô; mất 0,065 kèm vol mình bỏ long.\n\n7 ngày $EDEN -35,5% theo CoinGecko, ae long ăn cú hồi hay short vì vol gấp đôi vốn hoá dễ là phân phối?",
+      "orbit_text": "Vol gấp 216,8% vốn hoá mà $EDEN +22,7% lên 0,0709, tiền quay vòng hay short bị ép ae?\n\nCoinMarketCap ghi vol 24h 63,32 triệu đô, vốn hoá 28,48 triệu; Binance ghi 0,0713, +23,5%, đỉnh 0,0733, vol spot 11,1 triệu, chưa rõ tin kéo.\n\nMình nghiêng long khi giữ trên 0,068 vì funding OKX âm -0,134%, short trả tiền nuôi squeeze về 0,0733, OI 3,31 triệu đô; mất 0,065 kèm vol mình bỏ long.\n\n7 ngày $EDEN -35,5% theo CoinGecko, ae long ăn cú hồi hay short vì vol gấp đôi vốn hoá dễ là phân phối?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/eden-vol-20261218-1832.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-18T11:32:55Z",
+      "status": "pending"
     }
   ]
 }
