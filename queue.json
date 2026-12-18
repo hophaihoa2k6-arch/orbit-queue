@@ -278,6 +278,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-18T09:52:30Z",
       "status": "pending"
+    },
+    {
+      "id": "grvt-funding-20261218-1715",
+      "text": "Hôm qua -12%, nay $GRVT bật +6,8% dí đỉnh 0,1387 mà chưa rõ tin kéo, long gồng nổi không ae?\n\nOKX ghi $GRVT 0,1368, +6,8% 24h, vol spot 780k USDT; CoinGecko ghi vol 5,2 triệu đô, vốn hoá 15,7 triệu, lưu hành 114,3 triệu/1 tỷ coin.\n\nMình không long đuổi, nghiêng chờ short nếu mất 0,133 vì funding OKX +0,046%/4h, OI 2,36 triệu đô gấp 3 lần vol spot OKX; đóng trên 0,1387 kèm vol mình bỏ short.\n\nAe long vì mới lưu hành 11,4% cung, hay short vì long trả funding nóng mà giá chưa qua đỉnh?",
+      "orbit_text": "Hôm qua -12%, nay $GRVT bật +6,8% dí đỉnh 0,1387 mà chưa rõ tin kéo, long gồng nổi không ae?\n\nOKX ghi $GRVT 0,1368, +6,8% 24h, vol spot 780k USDT; CoinGecko ghi vol 5,2 triệu đô, vốn hoá 15,7 triệu, lưu hành 114,3 triệu/1 tỷ coin.\n\nMình không long đuổi, nghiêng chờ short nếu mất 0,133 vì funding OKX +0,046%/4h, OI 2,36 triệu đô gấp 3 lần vol spot OKX; đóng trên 0,1387 kèm vol mình bỏ short.\n\nAe long vì mới lưu hành 11,4% cung, hay short vì long trả funding nóng mà giá chưa qua đỉnh?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/grvt-funding-20261218-1715.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-18T10:17:33Z",
+      "status": "pending"
     }
   ]
 }
