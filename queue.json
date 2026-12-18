@@ -323,6 +323,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-18T12:22:16Z",
       "status": "pending"
+    },
+    {
+      "id": "parti-cliff-20261218-1939",
+      "text": "Rơi thẳng 0,0322 xuống 0,0290 không rõ tin xấu, $PARTI -11,9%, ai còn gồng long ae?\n\nBinance ghi $PARTI 0,0288, -11,9%, vol spot 697k USDT, đáy 0,0285; CoinMarketCap ghi vol 7,72 triệu đô, bằng 35,7% vốn hoá 19,74 triệu.\n\nMình không bắt đáy, nghiêng chờ short lúc hồi 0,031-0,032 vì funding OKX vẫn +0,005%, long trả tiền, OI 738k đô; đóng trên 0,0335 kèm vol mình bỏ short.\n\nFDV 29,04 triệu đô theo CoinMarketCap, vol hơn 1/3 vốn hoá mà rơi không tin, thanh khoản mỏng là trượt sâu ae ạ!",
+      "orbit_text": "Rơi thẳng 0,0322 xuống 0,0290 không rõ tin xấu, $PARTI -11,9%, ai còn gồng long ae?\n\nBinance ghi $PARTI 0,0288, -11,9%, vol spot 697k USDT, đáy 0,0285; CoinMarketCap ghi vol 7,72 triệu đô, bằng 35,7% vốn hoá 19,74 triệu.\n\nMình không bắt đáy, nghiêng chờ short lúc hồi 0,031-0,032 vì funding OKX vẫn +0,005%, long trả tiền, OI 738k đô; đóng trên 0,0335 kèm vol mình bỏ short.\n\nFDV 29,04 triệu đô theo CoinMarketCap, vol hơn 1/3 vốn hoá mà rơi không tin, thanh khoản mỏng là trượt sâu ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/parti-cliff-20261218-1939.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-18T12:37:53Z",
+      "status": "pending"
     }
   ]
 }
