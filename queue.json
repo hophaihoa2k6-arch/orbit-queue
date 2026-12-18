@@ -242,6 +242,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-18T06:36:47Z",
       "status": "pending"
+    },
+    {
+      "id": "cp-squeeze-20261218-1408",
+      "text": "Funding âm chạm trần -1% mà $CP mới +19%, short trả tiền gồng nổi không ae?\n\nOKX ghi $CP 0,00478, +18,8% 24h, đỉnh 0,0055, vol spot 1,66 triệu USDT; CoinMarketCap ghi +19,4%, vốn hoá 6,95 triệu đô, vol 17,16 triệu, chưa rõ tin kéo.\n\nMình nghiêng long khi giữ trên 0,00455 vì funding OKX -1,00%/4h, short trả tiền nuôi squeeze về 0,0055, OI 946k đô; mất 0,00430 kèm vol mình bỏ long.\n\nVol gấp 235% vốn hoá mà không rõ tin, đòn bẩy lái giá là chính, short gồng thêm là tự đốt tiền ae ạ!",
+      "orbit_text": "Funding âm chạm trần -1% mà $CP mới +19%, short trả tiền gồng nổi không ae?\n\nOKX ghi $CP 0,00478, +18,8% 24h, đỉnh 0,0055, vol spot 1,66 triệu USDT; CoinMarketCap ghi +19,4%, vốn hoá 6,95 triệu đô, vol 17,16 triệu, chưa rõ tin kéo.\n\nMình nghiêng long khi giữ trên 0,00455 vì funding OKX -1,00%/4h, short trả tiền nuôi squeeze về 0,0055, OI 946k đô; mất 0,00430 kèm vol mình bỏ long.\n\nVol gấp 235% vốn hoá mà không rõ tin, đòn bẩy lái giá là chính, short gồng thêm là tự đốt tiền ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/cp-squeeze-20261218-1408.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-18T07:09:03Z",
+      "status": "pending"
     }
   ]
 }
