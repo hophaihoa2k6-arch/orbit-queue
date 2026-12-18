@@ -269,6 +269,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-18T09:11:24Z",
       "status": "pending"
+    },
+    {
+      "id": "pros-oi-20261218-1652",
+      "text": "Không rõ tin xấu mà $PROS -17% về 0,580, OI perp 29,4 triệu đô bằng 37% vốn hoá, ai gồng ae?\n\nOKX ghi $PROS 0,580, -16,9% 24h, vol spot 1,32 triệu USDT, đáy 0,5765; CoinGecko ghi vốn hoá 78,9 triệu đô, OI perp 29,4 triệu, lưu hành 135,6 triệu/1 tỷ coin.\n\nMình không bắt đáy, nghiêng chờ short lúc hồi 0,62-0,65 vì funding OKX vẫn +0,005%, long trả tiền mà giá vẫn thủng; đóng trên 0,66 kèm vol mình bỏ short.\n\nMới lưu hành 13,6% cung mà OI đã 37% vốn hoá, đòn bẩy gồng nhau là chính ae ạ!",
+      "orbit_text": "Không rõ tin xấu mà $PROS -17% về 0,580, OI perp 29,4 triệu đô bằng 37% vốn hoá, ai gồng ae?\n\nOKX ghi $PROS 0,580, -16,9% 24h, vol spot 1,32 triệu USDT, đáy 0,5765; CoinGecko ghi vốn hoá 78,9 triệu đô, OI perp 29,4 triệu, lưu hành 135,6 triệu/1 tỷ coin.\n\nMình không bắt đáy, nghiêng chờ short lúc hồi 0,62-0,65 vì funding OKX vẫn +0,005%, long trả tiền mà giá vẫn thủng; đóng trên 0,66 kèm vol mình bỏ short.\n\nMới lưu hành 13,6% cung mà OI đã 37% vốn hoá, đòn bẩy gồng nhau là chính ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/pros-oi-20261218-1652.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-18T09:52:30Z",
+      "status": "pending"
     }
   ]
 }
