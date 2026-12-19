@@ -350,6 +350,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-19T01:27:33Z",
       "status": "pending"
+    },
+    {
+      "id": "virtual-vol-20261219-0852",
+      "text": "Vol tăng 86% mà $VIRTUAL mới +12,4% dí đỉnh 0,3211, tiền thật vào hay short bị ép ae?\n\nCoinMarketCap ghi vol 50,21 triệu đô, bằng 24,48% vốn hoá 202,21 triệu; Binance ghi 0,3077, +12,3%, vol spot chỉ 3,7 triệu USDT.\n\nMình nghiêng long khi giữ trên 0,30 vì funding OKX âm -0,006%, short trả tiền, OI OKX chỉ 1,33 triệu đô chưa nóng; mất 0,292 kèm vol mình bỏ long.\n\n7 ngày +19,0% theo CoinGecko, ae long tiếp vì vol/vốn hoá mới 24,5% hay short vì chưa qua 0,3211?",
+      "orbit_text": "Vol tăng 86% mà $VIRTUAL mới +12,4% dí đỉnh 0,3211, tiền thật vào hay short bị ép ae?\n\nCoinMarketCap ghi vol 50,21 triệu đô, bằng 24,48% vốn hoá 202,21 triệu; Binance ghi 0,3077, +12,3%, vol spot chỉ 3,7 triệu USDT.\n\nMình nghiêng long khi giữ trên 0,30 vì funding OKX âm -0,006%, short trả tiền, OI OKX chỉ 1,33 triệu đô chưa nóng; mất 0,292 kèm vol mình bỏ long.\n\n7 ngày +19,0% theo CoinGecko, ae long tiếp vì vol/vốn hoá mới 24,5% hay short vì chưa qua 0,3211?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/virtual-vol-20261219-0852.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-19T01:52:46Z",
+      "status": "pending"
     }
   ]
 }
