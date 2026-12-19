@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ar-thinvol-20261219-1537",
-      "text": "Vol chỉ 4,71% vốn hoá mà $AR +12,96% lên 2,13, dí đỉnh 2,155, kéo mỏng hay tiền thật ae?\n\nCoinMarketCap ghi vol 6,75 triệu đô +15,34%, vốn hoá 140,43 triệu; CapTicker ghi vol perp 7,8 triệu, gấp 1,9 lần spot 4,1 triệu, chưa rõ tin.\n\nMình nghiêng long ngắn trên 2,05 vì funding OKX +0,010% trung tính, OI OKX chỉ 0,70 triệu; mất 1,98 kèm vol mình bỏ long.\n\nLưu hành 65,65/66 triệu gần hết unlock, 7 ngày +11,7% CoinGecko ghi mà vẫn -97,6% từ đỉnh 89,24, vol mỏng dí đỉnh dễ quay đầu ae ạ!",
-      "orbit_text": "Vol chỉ 4,71% vốn hoá mà $AR +12,96% lên 2,13, dí đỉnh 2,155, kéo mỏng hay tiền thật ae?\n\nCoinMarketCap ghi vol 6,75 triệu đô +15,34%, vốn hoá 140,43 triệu; CapTicker ghi vol perp 7,8 triệu, gấp 1,9 lần spot 4,1 triệu, chưa rõ tin.\n\nMình nghiêng long ngắn trên 2,05 vì funding OKX +0,010% trung tính, OI OKX chỉ 0,70 triệu; mất 1,98 kèm vol mình bỏ long.\n\nLưu hành 65,65/66 triệu gần hết unlock, 7 ngày +11,7% CoinGecko ghi mà vẫn -97,6% từ đỉnh 89,24, vol mỏng dí đỉnh dễ quay đầu ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ar-thinvol-20261219-1537.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-19T08:37:32Z",
-      "status": "pending"
-    },
-    {
       "id": "sui-agentpay-20261219-1606",
       "text": "Agent AI trả tiền không cần cầm $SUI mà giá vẫn bật +11% lên 0,6214, token hưởng gì ae?\n\nBlockonomi ghi Sui Agent Payments mở beta hơn 50 dịch vụ, agent trả USDC, không cần giữ SUI; CoinMarketCap ghi vol 260,06 triệu đô, vốn hoá 2,58 tỷ.\n\nMình nghiêng long ngắn trên 0,605 vì funding OKX chỉ +0,010%, OI 16,65 triệu chưa nóng; mất 0,59 kèm vol mình bỏ long.\n\nLưu hành mới 4,15/10 tỷ, ae long vì hệ sinh thái chạy thật hay short vì sản phẩm không cần token, cung còn treo quá nửa?",
       "orbit_text": "Agent AI trả tiền không cần cầm $SUI mà giá vẫn bật +11% lên 0,6214, token hưởng gì ae?\n\nBlockonomi ghi Sui Agent Payments mở beta hơn 50 dịch vụ, agent trả USDC, không cần giữ SUI; CoinMarketCap ghi vol 260,06 triệu đô, vốn hoá 2,58 tỷ.\n\nMình nghiêng long ngắn trên 0,605 vì funding OKX chỉ +0,010%, OI 16,65 triệu chưa nóng; mất 0,59 kèm vol mình bỏ long.\n\nLưu hành mới 4,15/10 tỷ, ae long vì hệ sinh thái chạy thật hay short vì sản phẩm không cần token, cung còn treo quá nửa?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ondo-unlock-20261219-1728.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-19T10:29:42Z",
+      "status": "pending"
+    },
+    {
+      "id": "eth-etf-20261219-1801",
+      "text": "ETF vào ròng 92,2 triệu đô 2 phiên mà $ETH +8,88% lên 1k569, dí đỉnh 1k590, tiền thật hay short cháy kéo ae?\n\nFarside ghi 17/12 vào 49,2 triệu, 18/12 vào 43 triệu; CoinGlass ghi short cháy 146,25 triệu/24h, long chỉ 25,97 triệu.\n\nMình nghiêng long khi giữ trên 1k540 vì funding OKX chỉ +0,010%, OI 1,15 tỷ chưa nóng; mất 1k500 kèm vol mình bỏ long.\n\nETF 2 phiên vẫn nhỏ hơn tiền short cháy, ae long vì dòng tiền quay lại hay short vì squeeze xong hết lực đẩy?",
+      "orbit_text": "ETF vào ròng 92,2 triệu đô 2 phiên mà $ETH +8,88% lên 1k569, dí đỉnh 1k590, tiền thật hay short cháy kéo ae?\n\nFarside ghi 17/12 vào 49,2 triệu, 18/12 vào 43 triệu; CoinGlass ghi short cháy 146,25 triệu/24h, long chỉ 25,97 triệu.\n\nMình nghiêng long khi giữ trên 1k540 vì funding OKX chỉ +0,010%, OI 1,15 tỷ chưa nóng; mất 1k500 kèm vol mình bỏ long.\n\nETF 2 phiên vẫn nhỏ hơn tiền short cháy, ae long vì dòng tiền quay lại hay short vì squeeze xong hết lực đẩy?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/eth-etf-20261219-1801.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-19T11:01:35Z",
       "status": "pending"
     }
   ]
