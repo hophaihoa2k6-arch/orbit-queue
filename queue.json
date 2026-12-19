@@ -1,24 +1,6 @@
 {
   "jobs": [
     {
-      "id": "gala-bridge-20261219-0802",
-      "text": "Mint lậu 1,4 tỷ $GALA qua bridge, giá rơi 0,00114 xuống dưới 0,0009, dám bắt đáy không ae?\n\ncrypto.news ghi token mint lô 210 triệu sang ví mới; Binance ghi 0,000952, -15,4%, vol spot 5,6 triệu, Gala chưa xác nhận.\n\nMình không bắt đáy, chờ short lúc hồi 0,00102-0,00105, funding OKX âm -0,006%, long cháy 263k so short 88k theo CapTicker; qua 0,00115 mình bỏ short.\n\n1,4 tỷ bằng 2,7% cung 52,31 tỷ, CoinMarketCap ghi, ae long vì chỉ 1,3 triệu đô hay short vì mất niềm tin bridge?",
-      "orbit_text": "Mint lậu 1,4 tỷ $GALA qua bridge, giá rơi 0,00114 xuống dưới 0,0009, dám bắt đáy không ae?\n\ncrypto.news ghi token mint lô 210 triệu sang ví mới; Binance ghi 0,000952, -15,4%, vol spot 5,6 triệu, Gala chưa xác nhận.\n\nMình không bắt đáy, chờ short lúc hồi 0,00102-0,00105, funding OKX âm -0,006%, long cháy 263k so short 88k theo CapTicker; qua 0,00115 mình bỏ short.\n\n1,4 tỷ bằng 2,7% cung 52,31 tỷ, CoinMarketCap ghi, ae long vì chỉ 1,3 triệu đô hay short vì mất niềm tin bridge?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/gala-bridge-20261219-0802.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-19T01:03:20Z",
-      "status": "pending"
-    },
-    {
-      "id": "ol-squeeze-20261219-0827",
-      "text": "Vốn hoá chỉ 1,71 triệu đô mà $OL +26,8% dí đỉnh 0,002097, vol nhảy 322%, ai dám short ae?\n\nCoinMarketCap ghi $OL 0,002038, vol 965k đô bằng 55,3% vốn hoá; OKX ghi spot 0,002051, vol spot 309k USDT, chưa rõ tin kéo.\n\nMình nghiêng long khi giữ trên 0,00195 vì funding OKX âm -0,040%/4h, short trả tiền, OI 540k đô bằng gần 1/3 vốn hoá; mất 0,00185 mình bỏ long.\n\nLưu hành mới 839,7 triệu/5 tỷ coin theo CoinGecko, vốn hoá tí hon thế này long đuổi đỉnh là tự đưa cổ vào squeeze ngược ae ạ!",
-      "orbit_text": "Vốn hoá chỉ 1,71 triệu đô mà $OL +26,8% dí đỉnh 0,002097, vol nhảy 322%, ai dám short ae?\n\nCoinMarketCap ghi $OL 0,002038, vol 965k đô bằng 55,3% vốn hoá; OKX ghi spot 0,002051, vol spot 309k USDT, chưa rõ tin kéo.\n\nMình nghiêng long khi giữ trên 0,00195 vì funding OKX âm -0,040%/4h, short trả tiền, OI 540k đô bằng gần 1/3 vốn hoá; mất 0,00185 mình bỏ long.\n\nLưu hành mới 839,7 triệu/5 tỷ coin theo CoinGecko, vốn hoá tí hon thế này long đuổi đỉnh là tự đưa cổ vào squeeze ngược ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ol-squeeze-20261219-0827.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-19T01:27:33Z",
-      "status": "pending"
-    },
-    {
       "id": "virtual-vol-20261219-0852",
       "text": "Vol tăng 86% mà $VIRTUAL mới +12,4% dí đỉnh 0,3211, tiền thật vào hay short bị ép ae?\n\nCoinMarketCap ghi vol 50,21 triệu đô, bằng 24,48% vốn hoá 202,21 triệu; Binance ghi 0,3077, +12,3%, vol spot chỉ 3,7 triệu USDT.\n\nMình nghiêng long khi giữ trên 0,30 vì funding OKX âm -0,006%, short trả tiền, OI OKX chỉ 1,33 triệu đô chưa nóng; mất 0,292 kèm vol mình bỏ long.\n\n7 ngày +19,0% theo CoinGecko, ae long tiếp vì vol/vốn hoá mới 24,5% hay short vì chưa qua 0,3211?",
       "orbit_text": "Vol tăng 86% mà $VIRTUAL mới +12,4% dí đỉnh 0,3211, tiền thật vào hay short bị ép ae?\n\nCoinMarketCap ghi vol 50,21 triệu đô, bằng 24,48% vốn hoá 202,21 triệu; Binance ghi 0,3077, +12,3%, vol spot chỉ 3,7 triệu USDT.\n\nMình nghiêng long khi giữ trên 0,30 vì funding OKX âm -0,006%, short trả tiền, OI OKX chỉ 1,33 triệu đô chưa nóng; mất 0,292 kèm vol mình bỏ long.\n\n7 ngày +19,0% theo CoinGecko, ae long tiếp vì vol/vốn hoá mới 24,5% hay short vì chưa qua 0,3211?",
@@ -43,6 +25,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/stx-sbtc-20261219-0949.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-19T02:50:05Z",
+      "status": "pending"
+    },
+    {
+      "id": "morpho-midnight-20261219-1028",
+      "text": "Vault hơn 5 tỷ đô mở vay lãi cố định mà $MORPHO +9,3% lên 1,57, tiền thật hay chạy tin ae?\n\nBinance ghi $MORPHO 1,579, +9,2%, vol spot chỉ 1,34 triệu, đỉnh 1,591; CoinStats ghi vault hơn 5 tỷ đô mở sang Midnight 16/12.\n\nMình nghiêng long khi giữ trên 1,52 vì funding OKX chỉ +0,005%, OI 2,41 triệu chưa nóng, vay hoạt động 110,5 triệu đô theo Castle Labs; mất 1,46 bỏ long.\n\nCoinMarketCap ghi vol 13,21 triệu đô giảm 8,5%, chỉ 1,24% vốn hoá, giá chạy trước dòng tiền dễ bị chốt ngược ae ạ!",
+      "orbit_text": "Vault hơn 5 tỷ đô mở vay lãi cố định mà $MORPHO +9,3% lên 1,57, tiền thật hay chạy tin ae?\n\nBinance ghi $MORPHO 1,579, +9,2%, vol spot chỉ 1,34 triệu, đỉnh 1,591; CoinStats ghi vault hơn 5 tỷ đô mở sang Midnight 16/12.\n\nMình nghiêng long khi giữ trên 1,52 vì funding OKX chỉ +0,005%, OI 2,41 triệu chưa nóng, vay hoạt động 110,5 triệu đô theo Castle Labs; mất 1,46 bỏ long.\n\nCoinMarketCap ghi vol 13,21 triệu đô giảm 8,5%, chỉ 1,24% vốn hoá, giá chạy trước dòng tiền dễ bị chốt ngược ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/morpho-midnight-20261219-1028.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-19T03:28:16Z",
       "status": "pending"
     }
   ]
