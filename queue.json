@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "virtual-vol-20261219-0852",
-      "text": "Vol tăng 86% mà $VIRTUAL mới +12,4% dí đỉnh 0,3211, tiền thật vào hay short bị ép ae?\n\nCoinMarketCap ghi vol 50,21 triệu đô, bằng 24,48% vốn hoá 202,21 triệu; Binance ghi 0,3077, +12,3%, vol spot chỉ 3,7 triệu USDT.\n\nMình nghiêng long khi giữ trên 0,30 vì funding OKX âm -0,006%, short trả tiền, OI OKX chỉ 1,33 triệu đô chưa nóng; mất 0,292 kèm vol mình bỏ long.\n\n7 ngày +19,0% theo CoinGecko, ae long tiếp vì vol/vốn hoá mới 24,5% hay short vì chưa qua 0,3211?",
-      "orbit_text": "Vol tăng 86% mà $VIRTUAL mới +12,4% dí đỉnh 0,3211, tiền thật vào hay short bị ép ae?\n\nCoinMarketCap ghi vol 50,21 triệu đô, bằng 24,48% vốn hoá 202,21 triệu; Binance ghi 0,3077, +12,3%, vol spot chỉ 3,7 triệu USDT.\n\nMình nghiêng long khi giữ trên 0,30 vì funding OKX âm -0,006%, short trả tiền, OI OKX chỉ 1,33 triệu đô chưa nóng; mất 0,292 kèm vol mình bỏ long.\n\n7 ngày +19,0% theo CoinGecko, ae long tiếp vì vol/vốn hoá mới 24,5% hay short vì chưa qua 0,3211?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/virtual-vol-20261219-0852.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-19T01:52:46Z",
-      "status": "pending"
-    },
-    {
       "id": "pepe-vol-20261219-0920",
       "text": "Giá dựng đứng +11% dí đỉnh 0,00000423 mà vol giảm 25,9%, $PEPE kéo bằng gì ae?\n\nCoinMarketCap ghi 0,000004193, +10,97%, vol 286,15 triệu đô, giảm 25,91%, vốn hoá 1,73 tỷ; Binance ghi +10,61%, vol spot 31,8 triệu.\n\nMình không long đuổi, nghiêng chờ short nếu mất 0,00000405 vì funding OKX +0,010%, long trả tiền, OI 28,07 triệu đô; đóng trên 0,00000423 kèm vol mình bỏ short.\n\n7 ngày +16,5% theo CoinGecko mà vẫn -85,1% từ đỉnh lịch sử, vol co lúc giá dựng đứng là dễ xả ngược ae ạ!",
       "orbit_text": "Giá dựng đứng +11% dí đỉnh 0,00000423 mà vol giảm 25,9%, $PEPE kéo bằng gì ae?\n\nCoinMarketCap ghi 0,000004193, +10,97%, vol 286,15 triệu đô, giảm 25,91%, vốn hoá 1,73 tỷ; Binance ghi +10,61%, vol spot 31,8 triệu.\n\nMình không long đuổi, nghiêng chờ short nếu mất 0,00000405 vì funding OKX +0,010%, long trả tiền, OI 28,07 triệu đô; đóng trên 0,00000423 kèm vol mình bỏ short.\n\n7 ngày +16,5% theo CoinGecko mà vẫn -85,1% từ đỉnh lịch sử, vol co lúc giá dựng đứng là dễ xả ngược ae ạ!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/fil-squeeze-20261219-1043.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-19T03:43:53Z",
+      "status": "pending"
+    },
+    {
+      "id": "uni-fee-20261219-1113",
+      "text": "Phí v4 mở thêm 5 chain mà $UNI +11,5% lên 4,44, dí đỉnh 4,48, tiền thật hay chạy kỳ vọng đốt ae?\n\nCoinMarketCap ghi vol 303,79 triệu đô, tăng 45,06%, bằng 10,96% vốn hoá 2,76 tỷ; CoinStats ghi Proposal 104 chạy 17/12 trên 8 chain.\n\nMình nghiêng long khi giữ trên 4,35 vì funding OKX chỉ +0,010%, OI 23,43 triệu chưa nóng so vol; mất 4,20 kèm vol mình bỏ long.\n\n7 ngày +16,7% theo CoinGecko mà vẫn -90,2% từ đỉnh 44,92, phí chưa thành dòng đốt rõ thì đuổi đỉnh dễ bị chốt ngược ae ạ!",
+      "orbit_text": "Phí v4 mở thêm 5 chain mà $UNI +11,5% lên 4,44, dí đỉnh 4,48, tiền thật hay chạy kỳ vọng đốt ae?\n\nCoinMarketCap ghi vol 303,79 triệu đô, tăng 45,06%, bằng 10,96% vốn hoá 2,76 tỷ; CoinStats ghi Proposal 104 chạy 17/12 trên 8 chain.\n\nMình nghiêng long khi giữ trên 4,35 vì funding OKX chỉ +0,010%, OI 23,43 triệu chưa nóng so vol; mất 4,20 kèm vol mình bỏ long.\n\n7 ngày +16,7% theo CoinGecko mà vẫn -90,2% từ đỉnh 44,92, phí chưa thành dòng đốt rõ thì đuổi đỉnh dễ bị chốt ngược ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/uni-fee-20261219-1113.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-19T04:13:46Z",
       "status": "pending"
     }
   ]
