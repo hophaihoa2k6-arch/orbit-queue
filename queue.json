@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "pepe-vol-20261219-0920",
-      "text": "Giá dựng đứng +11% dí đỉnh 0,00000423 mà vol giảm 25,9%, $PEPE kéo bằng gì ae?\n\nCoinMarketCap ghi 0,000004193, +10,97%, vol 286,15 triệu đô, giảm 25,91%, vốn hoá 1,73 tỷ; Binance ghi +10,61%, vol spot 31,8 triệu.\n\nMình không long đuổi, nghiêng chờ short nếu mất 0,00000405 vì funding OKX +0,010%, long trả tiền, OI 28,07 triệu đô; đóng trên 0,00000423 kèm vol mình bỏ short.\n\n7 ngày +16,5% theo CoinGecko mà vẫn -85,1% từ đỉnh lịch sử, vol co lúc giá dựng đứng là dễ xả ngược ae ạ!",
-      "orbit_text": "Giá dựng đứng +11% dí đỉnh 0,00000423 mà vol giảm 25,9%, $PEPE kéo bằng gì ae?\n\nCoinMarketCap ghi 0,000004193, +10,97%, vol 286,15 triệu đô, giảm 25,91%, vốn hoá 1,73 tỷ; Binance ghi +10,61%, vol spot 31,8 triệu.\n\nMình không long đuổi, nghiêng chờ short nếu mất 0,00000405 vì funding OKX +0,010%, long trả tiền, OI 28,07 triệu đô; đóng trên 0,00000423 kèm vol mình bỏ short.\n\n7 ngày +16,5% theo CoinGecko mà vẫn -85,1% từ đỉnh lịch sử, vol co lúc giá dựng đứng là dễ xả ngược ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/pepe-vol-20261219-0920.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-19T02:21:00Z",
-      "status": "pending"
-    },
-    {
       "id": "stx-sbtc-20261219-0949",
       "text": "Roadmap 2027 chưa chạy mà $STX bật +8,5% lên 0,1993, trong khi sBTC đã giảm nửa, long ăn kỳ vọng hả ae?\n\nBinance ghi $STX 0,1993, +8,5%, vol spot 4,37 triệu USDT, đỉnh 0,2024; AInvest ghi sBTC còn 2.491 BTC, từ 4.983 BTC theo DefiLlama.\n\nMình nghiêng long ngắn khi giữ trên 0,194 vì funding OKX âm -0,042%, short trả tiền, OI 1,74 triệu đô; mất 0,187 kèm vol mình bỏ long.\n\nCoinMarketCap ghi vol 23,11 triệu đô, tăng 71,6%, ae long cú hồi từ 0,170 hay short vì 30 ngày vẫn -27,3%?",
       "orbit_text": "Roadmap 2027 chưa chạy mà $STX bật +8,5% lên 0,1993, trong khi sBTC đã giảm nửa, long ăn kỳ vọng hả ae?\n\nBinance ghi $STX 0,1993, +8,5%, vol spot 4,37 triệu USDT, đỉnh 0,2024; AInvest ghi sBTC còn 2.491 BTC, từ 4.983 BTC theo DefiLlama.\n\nMình nghiêng long ngắn khi giữ trên 0,194 vì funding OKX âm -0,042%, short trả tiền, OI 1,74 triệu đô; mất 0,187 kèm vol mình bỏ long.\n\nCoinMarketCap ghi vol 23,11 triệu đô, tăng 71,6%, ae long cú hồi từ 0,170 hay short vì 30 ngày vẫn -27,3%?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/uni-fee-20261219-1113.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-19T04:13:46Z",
+      "status": "pending"
+    },
+    {
+      "id": "vvv-lithos-20261219-1138",
+      "text": "Doanh thu hơn 200 triệu đô/năm mà $VVV +10,7% lên 28,52, dí kháng cự 28,4-28,6, phá thật hay bẫy ae?\n\nCoinMarketCap ghi vol 53,45 triệu đô, tăng 31,51%, vốn hoá 1,42 tỷ; ETHNews ghi Venice mua Lithos Computer 17/12.\n\nMình nghiêng long khi giữ trên 27,65 vì funding OKX chỉ +0,005%, OI OKX 9,57 triệu, phát hành giảm nửa về 1 triệu/năm tới 5/3/2027; mất 26,8 bỏ long.\n\n7 ngày +29,8% CoinGecko ghi, vẫn -17,3% từ đỉnh 34,53, ae long phá 29,5 hay short vì OI perp 124 triệu đô?",
+      "orbit_text": "Doanh thu hơn 200 triệu đô/năm mà $VVV +10,7% lên 28,52, dí kháng cự 28,4-28,6, phá thật hay bẫy ae?\n\nCoinMarketCap ghi vol 53,45 triệu đô, tăng 31,51%, vốn hoá 1,42 tỷ; ETHNews ghi Venice mua Lithos Computer 17/12.\n\nMình nghiêng long khi giữ trên 27,65 vì funding OKX chỉ +0,005%, OI OKX 9,57 triệu, phát hành giảm nửa về 1 triệu/năm tới 5/3/2027; mất 26,8 bỏ long.\n\n7 ngày +29,8% CoinGecko ghi, vẫn -17,3% từ đỉnh 34,53, ae long phá 29,5 hay short vì OI perp 124 triệu đô?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/vvv-lithos-20261219-1138.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-19T04:38:32Z",
       "status": "pending"
     }
   ]
