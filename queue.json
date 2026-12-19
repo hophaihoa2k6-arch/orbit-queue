@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "magic-thinvol-20261219-1504",
-      "text": "Vol Binance spot chỉ 551k mà $MAGIC +12,38% lên 0,07997, dí đỉnh 0,0809, kéo mỏng hay tiền thật ae?\n\nCoinMarketCap ghi vol 5,06 triệu đô +41,4%, bằng 18,64% vốn hoá 27,19 triệu; CapTicker ghi vol Binance 0,6 lần trung bình 7 ngày, chưa rõ tin.\n\nMình nghiêng long ngắn trên 0,0775, funding OKX +0,005%, OI 1,24 triệu chưa nóng; mất 0,075 kèm vol bỏ long.\n\nLưu hành 339,15/347,68 triệu gần hết unlock, 7 ngày +11,5% CoinGecko ghi, vẫn -98,7% từ đỉnh 6,32, ae long phá đỉnh hay short vol mỏng?",
-      "orbit_text": "Vol Binance spot chỉ 551k mà $MAGIC +12,38% lên 0,07997, dí đỉnh 0,0809, kéo mỏng hay tiền thật ae?\n\nCoinMarketCap ghi vol 5,06 triệu đô +41,4%, bằng 18,64% vốn hoá 27,19 triệu; CapTicker ghi vol Binance 0,6 lần trung bình 7 ngày, chưa rõ tin.\n\nMình nghiêng long ngắn trên 0,0775, funding OKX +0,005%, OI 1,24 triệu chưa nóng; mất 0,075 kèm vol bỏ long.\n\nLưu hành 339,15/347,68 triệu gần hết unlock, 7 ngày +11,5% CoinGecko ghi, vẫn -98,7% từ đỉnh 6,32, ae long phá đỉnh hay short vol mỏng?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/magic-thinvol-20261219-1504.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-19T08:04:58Z",
-      "status": "pending"
-    },
-    {
       "id": "ar-thinvol-20261219-1537",
       "text": "Vol chỉ 4,71% vốn hoá mà $AR +12,96% lên 2,13, dí đỉnh 2,155, kéo mỏng hay tiền thật ae?\n\nCoinMarketCap ghi vol 6,75 triệu đô +15,34%, vốn hoá 140,43 triệu; CapTicker ghi vol perp 7,8 triệu, gấp 1,9 lần spot 4,1 triệu, chưa rõ tin.\n\nMình nghiêng long ngắn trên 2,05 vì funding OKX +0,010% trung tính, OI OKX chỉ 0,70 triệu; mất 1,98 kèm vol mình bỏ long.\n\nLưu hành 65,65/66 triệu gần hết unlock, 7 ngày +11,7% CoinGecko ghi mà vẫn -97,6% từ đỉnh 89,24, vol mỏng dí đỉnh dễ quay đầu ae ạ!",
       "orbit_text": "Vol chỉ 4,71% vốn hoá mà $AR +12,96% lên 2,13, dí đỉnh 2,155, kéo mỏng hay tiền thật ae?\n\nCoinMarketCap ghi vol 6,75 triệu đô +15,34%, vốn hoá 140,43 triệu; CapTicker ghi vol perp 7,8 triệu, gấp 1,9 lần spot 4,1 triệu, chưa rõ tin.\n\nMình nghiêng long ngắn trên 2,05 vì funding OKX +0,010% trung tính, OI OKX chỉ 0,70 triệu; mất 1,98 kèm vol mình bỏ long.\n\nLưu hành 65,65/66 triệu gần hết unlock, 7 ngày +11,7% CoinGecko ghi mà vẫn -97,6% từ đỉnh 89,24, vol mỏng dí đỉnh dễ quay đầu ae ạ!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/pendle-tvl-20261219-1701.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-19T10:01:44Z",
+      "status": "pending"
+    },
+    {
+      "id": "ondo-unlock-20261219-1728",
+      "text": "Còn 29 ngày tới unlock 1,71 tỷ coin mà $ONDO vẫn +9,79% lên 0,2229, dí đỉnh 0,226, ae không sợ xả à?\n\nCoinMarketCap ghi vol 98,1 triệu đô tăng 38,13%, vốn hoá 1,08 tỷ, lưu hành 4,86/10 tỷ; DefiLlama ghi 17/1/2027 mở 1,71 tỷ, bằng 35% lưu hành.\n\nMình chỉ nghiêng long ngắn khi giữ trên 0,218 vì funding OKX +0,0035%, OI 6,30 triệu chưa nóng; mất 0,210 kèm vol mình bỏ long.\n\nUnlock trị giá khoảng 381 triệu đô, gần 4 lần vol ngày, giá càng dí đỉnh càng dễ bị chốt trước lịch mở khoá ae ạ!",
+      "orbit_text": "Còn 29 ngày tới unlock 1,71 tỷ coin mà $ONDO vẫn +9,79% lên 0,2229, dí đỉnh 0,226, ae không sợ xả à?\n\nCoinMarketCap ghi vol 98,1 triệu đô tăng 38,13%, vốn hoá 1,08 tỷ, lưu hành 4,86/10 tỷ; DefiLlama ghi 17/1/2027 mở 1,71 tỷ, bằng 35% lưu hành.\n\nMình chỉ nghiêng long ngắn khi giữ trên 0,218 vì funding OKX +0,0035%, OI 6,30 triệu chưa nóng; mất 0,210 kèm vol mình bỏ long.\n\nUnlock trị giá khoảng 381 triệu đô, gần 4 lần vol ngày, giá càng dí đỉnh càng dễ bị chốt trước lịch mở khoá ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ondo-unlock-20261219-1728.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-19T10:29:42Z",
       "status": "pending"
     }
   ]
