@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "pons-vol-20261219-1348",
-      "text": "Vol bằng 29,71% vốn hoá mà $PONS còn +9,99% ở 0,1486 sau đỉnh 0,1585, tiền thật hay xả đỉnh ae?\n\nCoinMarketCap ghi vol 29,54 triệu đô tăng 17,48%, vốn hoá 99,06 triệu; OKX ghi vol spot 4,47 triệu USDT, chưa rõ tin kéo.\n\nMình nghiêng long ngắn khi giữ trên 0,145 vì funding OKX chỉ +0,005%, OI 4,30 triệu đô chưa nóng so vol; mất 0,138 kèm vol mình bỏ long.\n\n7 ngày +13,0% theo CoinGecko mà vẫn -84,6% từ đỉnh 0,9683, vol gần 1/3 vốn hoá thế này đuổi lúc giá rời đỉnh là dễ ăn xả ngược ae ạ!",
-      "orbit_text": "Vol bằng 29,71% vốn hoá mà $PONS còn +9,99% ở 0,1486 sau đỉnh 0,1585, tiền thật hay xả đỉnh ae?\n\nCoinMarketCap ghi vol 29,54 triệu đô tăng 17,48%, vốn hoá 99,06 triệu; OKX ghi vol spot 4,47 triệu USDT, chưa rõ tin kéo.\n\nMình nghiêng long ngắn khi giữ trên 0,145 vì funding OKX chỉ +0,005%, OI 4,30 triệu đô chưa nóng so vol; mất 0,138 kèm vol mình bỏ long.\n\n7 ngày +13,0% theo CoinGecko mà vẫn -84,6% từ đỉnh 0,9683, vol gần 1/3 vốn hoá thế này đuổi lúc giá rời đỉnh là dễ ăn xả ngược ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/pons-vol-20261219-1348.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-19T06:49:30Z",
-      "status": "pending"
-    },
-    {
       "id": "allo-vol-20261219-1413",
       "text": "Vol bằng 71,86% vốn hoá mà $ALLO +11,91% lên 0,1681, tiền thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 24,22 triệu đô, tăng 125,7%, vốn hoá chỉ 33,7 triệu; Binance ghi +10,45%, vol spot 3,52 triệu, chưa rõ tin kéo.\n\nMình nghiêng long ngắn khi giữ trên 0,164 vì funding OKX chỉ +0,005%, OI 2,54 triệu chưa nóng so vol; mất 0,158 kèm vol mình bỏ long.\n\nLưu hành 200,5 triệu/1 tỷ coin, FDV 168,12 triệu gấp 5 lần vốn hoá, CoinMarketCap ghi, ae long vì vol bùng hay short vì cung chờ unlock dày?",
       "orbit_text": "Vol bằng 71,86% vốn hoá mà $ALLO +11,91% lên 0,1681, tiền thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 24,22 triệu đô, tăng 125,7%, vốn hoá chỉ 33,7 triệu; Binance ghi +10,45%, vol spot 3,52 triệu, chưa rõ tin kéo.\n\nMình nghiêng long ngắn khi giữ trên 0,164 vì funding OKX chỉ +0,005%, OI 2,54 triệu chưa nóng so vol; mất 0,158 kèm vol mình bỏ long.\n\nLưu hành 200,5 triệu/1 tỷ coin, FDV 168,12 triệu gấp 5 lần vốn hoá, CoinMarketCap ghi, ae long vì vol bùng hay short vì cung chờ unlock dày?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ar-thinvol-20261219-1537.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-19T08:37:32Z",
+      "status": "pending"
+    },
+    {
+      "id": "sui-agentpay-20261219-1606",
+      "text": "Agent AI trả tiền không cần cầm $SUI mà giá vẫn bật +11% lên 0,6214, token hưởng gì ae?\n\nBlockonomi ghi Sui Agent Payments mở beta hơn 50 dịch vụ, agent trả USDC, không cần giữ SUI; CoinMarketCap ghi vol 260,06 triệu đô, vốn hoá 2,58 tỷ.\n\nMình nghiêng long ngắn trên 0,605 vì funding OKX chỉ +0,010%, OI 16,65 triệu chưa nóng; mất 0,59 kèm vol mình bỏ long.\n\nLưu hành mới 4,15/10 tỷ, ae long vì hệ sinh thái chạy thật hay short vì sản phẩm không cần token, cung còn treo quá nửa?",
+      "orbit_text": "Agent AI trả tiền không cần cầm $SUI mà giá vẫn bật +11% lên 0,6214, token hưởng gì ae?\n\nBlockonomi ghi Sui Agent Payments mở beta hơn 50 dịch vụ, agent trả USDC, không cần giữ SUI; CoinMarketCap ghi vol 260,06 triệu đô, vốn hoá 2,58 tỷ.\n\nMình nghiêng long ngắn trên 0,605 vì funding OKX chỉ +0,010%, OI 16,65 triệu chưa nóng; mất 0,59 kèm vol mình bỏ long.\n\nLưu hành mới 4,15/10 tỷ, ae long vì hệ sinh thái chạy thật hay short vì sản phẩm không cần token, cung còn treo quá nửa?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/sui-agentpay-20261219-1606.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-19T09:07:22Z",
       "status": "pending"
     }
   ]
