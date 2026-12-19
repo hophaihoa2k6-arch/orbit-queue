@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ondo-unlock-20261219-1728",
-      "text": "Còn 29 ngày tới unlock 1,71 tỷ coin mà $ONDO vẫn +9,79% lên 0,2229, dí đỉnh 0,226, ae không sợ xả à?\n\nCoinMarketCap ghi vol 98,1 triệu đô tăng 38,13%, vốn hoá 1,08 tỷ, lưu hành 4,86/10 tỷ; DefiLlama ghi 17/1/2027 mở 1,71 tỷ, bằng 35% lưu hành.\n\nMình chỉ nghiêng long ngắn khi giữ trên 0,218 vì funding OKX +0,0035%, OI 6,30 triệu chưa nóng; mất 0,210 kèm vol mình bỏ long.\n\nUnlock trị giá khoảng 381 triệu đô, gần 4 lần vol ngày, giá càng dí đỉnh càng dễ bị chốt trước lịch mở khoá ae ạ!",
-      "orbit_text": "Còn 29 ngày tới unlock 1,71 tỷ coin mà $ONDO vẫn +9,79% lên 0,2229, dí đỉnh 0,226, ae không sợ xả à?\n\nCoinMarketCap ghi vol 98,1 triệu đô tăng 38,13%, vốn hoá 1,08 tỷ, lưu hành 4,86/10 tỷ; DefiLlama ghi 17/1/2027 mở 1,71 tỷ, bằng 35% lưu hành.\n\nMình chỉ nghiêng long ngắn khi giữ trên 0,218 vì funding OKX +0,0035%, OI 6,30 triệu chưa nóng; mất 0,210 kèm vol mình bỏ long.\n\nUnlock trị giá khoảng 381 triệu đô, gần 4 lần vol ngày, giá càng dí đỉnh càng dễ bị chốt trước lịch mở khoá ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ondo-unlock-20261219-1728.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-19T10:29:42Z",
-      "status": "pending"
-    },
-    {
       "id": "eth-etf-20261219-1801",
       "text": "ETF vào ròng 92,2 triệu đô 2 phiên mà $ETH +8,88% lên 1k569, dí đỉnh 1k590, tiền thật hay short cháy kéo ae?\n\nFarside ghi 17/12 vào 49,2 triệu, 18/12 vào 43 triệu; CoinGlass ghi short cháy 146,25 triệu/24h, long chỉ 25,97 triệu.\n\nMình nghiêng long khi giữ trên 1k540 vì funding OKX chỉ +0,010%, OI 1,15 tỷ chưa nóng; mất 1k500 kèm vol mình bỏ long.\n\nETF 2 phiên vẫn nhỏ hơn tiền short cháy, ae long vì dòng tiền quay lại hay short vì squeeze xong hết lực đẩy?",
       "orbit_text": "ETF vào ròng 92,2 triệu đô 2 phiên mà $ETH +8,88% lên 1k569, dí đỉnh 1k590, tiền thật hay short cháy kéo ae?\n\nFarside ghi 17/12 vào 49,2 triệu, 18/12 vào 43 triệu; CoinGlass ghi short cháy 146,25 triệu/24h, long chỉ 25,97 triệu.\n\nMình nghiêng long khi giữ trên 1k540 vì funding OKX chỉ +0,010%, OI 1,15 tỷ chưa nóng; mất 1k500 kèm vol mình bỏ long.\n\nETF 2 phiên vẫn nhỏ hơn tiền short cháy, ae long vì dòng tiền quay lại hay short vì squeeze xong hết lực đẩy?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/pieverse-unlock-20261219-1911.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-19T12:12:06Z",
+      "status": "pending"
+    },
+    {
+      "id": "river-retrace-20261219-1941",
+      "text": "Đỉnh 1,459 rơi hơn 20% về 1,15 mà bảng $RIVER vẫn xanh +14,73%, ae nhìn % xanh hay nhìn râu nến?\n\nCoinMarketCap ghi vol 18,08 triệu đô, bằng 37,68% vốn hoá 47,78 triệu, lưu hành 41,28/100 triệu; chưa rõ tin kéo riêng.\n\nMình không đuổi long, nghiêng chờ short khi hồi 1,25-1,28 vì funding OKX +0,0115%, OI 7,01 triệu; lấy lại 1,32 kèm vol mình bỏ short.\n\nFDV 115,76 triệu gấp 2,4 lần vốn hoá, gần 59 triệu coin còn chưa lưu hành, ae bắt đáy cú xả này hay chờ short nhịp hồi?",
+      "orbit_text": "Đỉnh 1,459 rơi hơn 20% về 1,15 mà bảng $RIVER vẫn xanh +14,73%, ae nhìn % xanh hay nhìn râu nến?\n\nCoinMarketCap ghi vol 18,08 triệu đô, bằng 37,68% vốn hoá 47,78 triệu, lưu hành 41,28/100 triệu; chưa rõ tin kéo riêng.\n\nMình không đuổi long, nghiêng chờ short khi hồi 1,25-1,28 vì funding OKX +0,0115%, OI 7,01 triệu; lấy lại 1,32 kèm vol mình bỏ short.\n\nFDV 115,76 triệu gấp 2,4 lần vốn hoá, gần 59 triệu coin còn chưa lưu hành, ae bắt đáy cú xả này hay chờ short nhịp hồi?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/river-retrace-20261219-1941.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-19T12:42:00Z",
       "status": "pending"
     }
   ]
