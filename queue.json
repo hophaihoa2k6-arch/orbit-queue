@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "uni-fee-20261219-1113",
-      "text": "Phí v4 mở thêm 5 chain mà $UNI +11,5% lên 4,44, dí đỉnh 4,48, tiền thật hay chạy kỳ vọng đốt ae?\n\nCoinMarketCap ghi vol 303,79 triệu đô, tăng 45,06%, bằng 10,96% vốn hoá 2,76 tỷ; CoinStats ghi Proposal 104 chạy 17/12 trên 8 chain.\n\nMình nghiêng long khi giữ trên 4,35 vì funding OKX chỉ +0,010%, OI 23,43 triệu chưa nóng so vol; mất 4,20 kèm vol mình bỏ long.\n\n7 ngày +16,7% theo CoinGecko mà vẫn -90,2% từ đỉnh 44,92, phí chưa thành dòng đốt rõ thì đuổi đỉnh dễ bị chốt ngược ae ạ!",
-      "orbit_text": "Phí v4 mở thêm 5 chain mà $UNI +11,5% lên 4,44, dí đỉnh 4,48, tiền thật hay chạy kỳ vọng đốt ae?\n\nCoinMarketCap ghi vol 303,79 triệu đô, tăng 45,06%, bằng 10,96% vốn hoá 2,76 tỷ; CoinStats ghi Proposal 104 chạy 17/12 trên 8 chain.\n\nMình nghiêng long khi giữ trên 4,35 vì funding OKX chỉ +0,010%, OI 23,43 triệu chưa nóng so vol; mất 4,20 kèm vol mình bỏ long.\n\n7 ngày +16,7% theo CoinGecko mà vẫn -90,2% từ đỉnh 44,92, phí chưa thành dòng đốt rõ thì đuổi đỉnh dễ bị chốt ngược ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/uni-fee-20261219-1113.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-19T04:13:46Z",
-      "status": "pending"
-    },
-    {
       "id": "vvv-lithos-20261219-1138",
       "text": "Doanh thu hơn 200 triệu đô/năm mà $VVV +10,7% lên 28,52, dí kháng cự 28,4-28,6, phá thật hay bẫy ae?\n\nCoinMarketCap ghi vol 53,45 triệu đô, tăng 31,51%, vốn hoá 1,42 tỷ; ETHNews ghi Venice mua Lithos Computer 17/12.\n\nMình nghiêng long khi giữ trên 27,65 vì funding OKX chỉ +0,005%, OI OKX 9,57 triệu, phát hành giảm nửa về 1 triệu/năm tới 5/3/2027; mất 26,8 bỏ long.\n\n7 ngày +29,8% CoinGecko ghi, vẫn -17,3% từ đỉnh 34,53, ae long phá 29,5 hay short vì OI perp 124 triệu đô?",
       "orbit_text": "Doanh thu hơn 200 triệu đô/năm mà $VVV +10,7% lên 28,52, dí kháng cự 28,4-28,6, phá thật hay bẫy ae?\n\nCoinMarketCap ghi vol 53,45 triệu đô, tăng 31,51%, vốn hoá 1,42 tỷ; ETHNews ghi Venice mua Lithos Computer 17/12.\n\nMình nghiêng long khi giữ trên 27,65 vì funding OKX chỉ +0,005%, OI OKX 9,57 triệu, phát hành giảm nửa về 1 triệu/năm tới 5/3/2027; mất 26,8 bỏ long.\n\n7 ngày +29,8% CoinGecko ghi, vẫn -17,3% từ đỉnh 34,53, ae long phá 29,5 hay short vì OI perp 124 triệu đô?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/bat-thinvol-20261219-1258.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-19T05:58:58Z",
+      "status": "pending"
+    },
+    {
+      "id": "night-thinvol-20261219-1323",
+      "text": "Vol chỉ 4,02% vốn hoá mà $NIGHT +11,9% lên 0,03941, dí đỉnh 0,03987, tiền thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 26,26 triệu đô tăng 49,55%, vốn hoá 654,53 triệu; Binance ghi +12,1%, vol spot chỉ 2,50 triệu USDT, chưa rõ tin kéo.\n\nMình nghiêng long ngắn khi giữ trên 0,0385 vì funding OKX âm -0,010%, short trả tiền, OI OKX 2,88 triệu chưa nóng; mất 0,0372 kèm vol mình bỏ long.\n\nLưu hành 16,6/24 tỷ coin, 7 ngày vẫn -2,1% theo CoinGecko, ae long cú hồi này hay short vì vol/vốn hoá quá mỏng?",
+      "orbit_text": "Vol chỉ 4,02% vốn hoá mà $NIGHT +11,9% lên 0,03941, dí đỉnh 0,03987, tiền thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 26,26 triệu đô tăng 49,55%, vốn hoá 654,53 triệu; Binance ghi +12,1%, vol spot chỉ 2,50 triệu USDT, chưa rõ tin kéo.\n\nMình nghiêng long ngắn khi giữ trên 0,0385 vì funding OKX âm -0,010%, short trả tiền, OI OKX 2,88 triệu chưa nóng; mất 0,0372 kèm vol mình bỏ long.\n\nLưu hành 16,6/24 tỷ coin, 7 ngày vẫn -2,1% theo CoinGecko, ae long cú hồi này hay short vì vol/vốn hoá quá mỏng?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/night-thinvol-20261219-1323.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-19T06:23:19Z",
       "status": "pending"
     }
   ]
