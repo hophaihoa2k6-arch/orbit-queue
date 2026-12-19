@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "aero-buyback-20261219-1636",
-      "text": "Quỹ mua lại lớn nhất kỷ nguyên Aero gom 847k $AERO quanh 0,32 mà giá +11,3% lên 0,3918, quỹ đỡ thật hay ae đuổi theo?\n\nBSCN ghi quỹ chi 271k đô mua 847k2 AERO ngày 16/12, chỉ bằng 12,5% phát hành 6,8 triệu coin tuần 10/12, chưa thấy đốt.\n\nMình nghiêng long ngắn trên 0,38 vì funding OKX gần 0%, OI 3,10 triệu chưa nóng; mất 0,365 kèm vol mình bỏ long.\n\nCoinMarketCap ghi vol 50,39 triệu giảm 27,5%, bằng 15,24% vốn hoá 330,58 triệu, giá chạy vol co dí đỉnh 0,3934 dễ bị chốt ngược ae ạ!",
-      "orbit_text": "Quỹ mua lại lớn nhất kỷ nguyên Aero gom 847k $AERO quanh 0,32 mà giá +11,3% lên 0,3918, quỹ đỡ thật hay ae đuổi theo?\n\nBSCN ghi quỹ chi 271k đô mua 847k2 AERO ngày 16/12, chỉ bằng 12,5% phát hành 6,8 triệu coin tuần 10/12, chưa thấy đốt.\n\nMình nghiêng long ngắn trên 0,38 vì funding OKX gần 0%, OI 3,10 triệu chưa nóng; mất 0,365 kèm vol mình bỏ long.\n\nCoinMarketCap ghi vol 50,39 triệu giảm 27,5%, bằng 15,24% vốn hoá 330,58 triệu, giá chạy vol co dí đỉnh 0,3934 dễ bị chốt ngược ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/aero-buyback-20261219-1636.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-19T09:37:18Z",
-      "status": "pending"
-    },
-    {
       "id": "pendle-tvl-20261219-1701",
       "text": "TVL 450,76 triệu gấp 2,7 lần vốn hoá mà $PENDLE mới +10,07% lên 0,9432, rẻ thật hay bẫy hồi ae?\n\nCoinMarketCap ghi vol 19,88 triệu đô tăng 6,69%, bằng 12,08% vốn hoá 164,28 triệu, tỷ lệ vốn hoá/TVL chỉ 0,3648; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn trên 0,92 vì funding OKX chỉ +0,005%, OI 2,02 triệu chưa nóng; mất 0,89 kèm vol mình bỏ long.\n\nLưu hành 174,16/281,52 triệu, FDV 265,81 triệu cao hơn vốn hoá hơn 100 triệu, ae long vì TVL dày hay short vì cung chờ còn 107 triệu coin?",
       "orbit_text": "TVL 450,76 triệu gấp 2,7 lần vốn hoá mà $PENDLE mới +10,07% lên 0,9432, rẻ thật hay bẫy hồi ae?\n\nCoinMarketCap ghi vol 19,88 triệu đô tăng 6,69%, bằng 12,08% vốn hoá 164,28 triệu, tỷ lệ vốn hoá/TVL chỉ 0,3648; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn trên 0,92 vì funding OKX chỉ +0,005%, OI 2,02 triệu chưa nóng; mất 0,89 kèm vol mình bỏ long.\n\nLưu hành 174,16/281,52 triệu, FDV 265,81 triệu cao hơn vốn hoá hơn 100 triệu, ae long vì TVL dày hay short vì cung chờ còn 107 triệu coin?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/doge-squeeze-20261219-1826.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-19T11:26:39Z",
+      "status": "pending"
+    },
+    {
+      "id": "velo-bridge-20261219-1846",
+      "text": "Cầu bị rút 829,2 triệu coin mà $VELO vẫn +12,18% lên 0,001781, tin xấu mua hết hay chưa ai dám xả ae?\n\nVelo Labs ghi 17/12 khoảng 829,2 triệu VELO bị chuyển trái phép từ ví đối tác cầu, đã tạm dừng cầu; CoinMarketCap ghi vol 6,55 triệu, giảm 47,49%.\n\nMình không đuổi long, chỉ chờ hồi giữ 0,00165 mới tính long ngắn vì vol co sau tin hack; mất 0,00158 kèm vol bỏ hẳn.\n\nSố bị rút bằng 4,7% lưu hành 17,56 tỷ, vốn hoá 31,29 triệu, ae long vì cầu đã khoá hay short vì chưa đối soát dự trữ?",
+      "orbit_text": "Cầu bị rút 829,2 triệu coin mà $VELO vẫn +12,18% lên 0,001781, tin xấu mua hết hay chưa ai dám xả ae?\n\nVelo Labs ghi 17/12 khoảng 829,2 triệu VELO bị chuyển trái phép từ ví đối tác cầu, đã tạm dừng cầu; CoinMarketCap ghi vol 6,55 triệu, giảm 47,49%.\n\nMình không đuổi long, chỉ chờ hồi giữ 0,00165 mới tính long ngắn vì vol co sau tin hack; mất 0,00158 kèm vol bỏ hẳn.\n\nSố bị rút bằng 4,7% lưu hành 17,56 tỷ, vốn hoá 31,29 triệu, ae long vì cầu đã khoá hay short vì chưa đối soát dự trữ?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/velo-bridge-20261219-1846.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-19T11:46:53Z",
       "status": "pending"
     }
   ]
