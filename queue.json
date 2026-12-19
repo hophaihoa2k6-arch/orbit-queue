@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "night-thinvol-20261219-1323",
-      "text": "Vol chỉ 4,02% vốn hoá mà $NIGHT +11,9% lên 0,03941, dí đỉnh 0,03987, tiền thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 26,26 triệu đô tăng 49,55%, vốn hoá 654,53 triệu; Binance ghi +12,1%, vol spot chỉ 2,50 triệu USDT, chưa rõ tin kéo.\n\nMình nghiêng long ngắn khi giữ trên 0,0385 vì funding OKX âm -0,010%, short trả tiền, OI OKX 2,88 triệu chưa nóng; mất 0,0372 kèm vol mình bỏ long.\n\nLưu hành 16,6/24 tỷ coin, 7 ngày vẫn -2,1% theo CoinGecko, ae long cú hồi này hay short vì vol/vốn hoá quá mỏng?",
-      "orbit_text": "Vol chỉ 4,02% vốn hoá mà $NIGHT +11,9% lên 0,03941, dí đỉnh 0,03987, tiền thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 26,26 triệu đô tăng 49,55%, vốn hoá 654,53 triệu; Binance ghi +12,1%, vol spot chỉ 2,50 triệu USDT, chưa rõ tin kéo.\n\nMình nghiêng long ngắn khi giữ trên 0,0385 vì funding OKX âm -0,010%, short trả tiền, OI OKX 2,88 triệu chưa nóng; mất 0,0372 kèm vol mình bỏ long.\n\nLưu hành 16,6/24 tỷ coin, 7 ngày vẫn -2,1% theo CoinGecko, ae long cú hồi này hay short vì vol/vốn hoá quá mỏng?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/night-thinvol-20261219-1323.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-19T06:23:19Z",
-      "status": "pending"
-    },
-    {
       "id": "pons-vol-20261219-1348",
       "text": "Vol bằng 29,71% vốn hoá mà $PONS còn +9,99% ở 0,1486 sau đỉnh 0,1585, tiền thật hay xả đỉnh ae?\n\nCoinMarketCap ghi vol 29,54 triệu đô tăng 17,48%, vốn hoá 99,06 triệu; OKX ghi vol spot 4,47 triệu USDT, chưa rõ tin kéo.\n\nMình nghiêng long ngắn khi giữ trên 0,145 vì funding OKX chỉ +0,005%, OI 4,30 triệu đô chưa nóng so vol; mất 0,138 kèm vol mình bỏ long.\n\n7 ngày +13,0% theo CoinGecko mà vẫn -84,6% từ đỉnh 0,9683, vol gần 1/3 vốn hoá thế này đuổi lúc giá rời đỉnh là dễ ăn xả ngược ae ạ!",
       "orbit_text": "Vol bằng 29,71% vốn hoá mà $PONS còn +9,99% ở 0,1486 sau đỉnh 0,1585, tiền thật hay xả đỉnh ae?\n\nCoinMarketCap ghi vol 29,54 triệu đô tăng 17,48%, vốn hoá 99,06 triệu; OKX ghi vol spot 4,47 triệu USDT, chưa rõ tin kéo.\n\nMình nghiêng long ngắn khi giữ trên 0,145 vì funding OKX chỉ +0,005%, OI 4,30 triệu đô chưa nóng so vol; mất 0,138 kèm vol mình bỏ long.\n\n7 ngày +13,0% theo CoinGecko mà vẫn -84,6% từ đỉnh 0,9683, vol gần 1/3 vốn hoá thế này đuổi lúc giá rời đỉnh là dễ ăn xả ngược ae ạ!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/magic-thinvol-20261219-1504.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-19T08:04:58Z",
+      "status": "pending"
+    },
+    {
+      "id": "ar-thinvol-20261219-1537",
+      "text": "Vol chỉ 4,71% vốn hoá mà $AR +12,96% lên 2,13, dí đỉnh 2,155, kéo mỏng hay tiền thật ae?\n\nCoinMarketCap ghi vol 6,75 triệu đô +15,34%, vốn hoá 140,43 triệu; CapTicker ghi vol perp 7,8 triệu, gấp 1,9 lần spot 4,1 triệu, chưa rõ tin.\n\nMình nghiêng long ngắn trên 2,05 vì funding OKX +0,010% trung tính, OI OKX chỉ 0,70 triệu; mất 1,98 kèm vol mình bỏ long.\n\nLưu hành 65,65/66 triệu gần hết unlock, 7 ngày +11,7% CoinGecko ghi mà vẫn -97,6% từ đỉnh 89,24, vol mỏng dí đỉnh dễ quay đầu ae ạ!",
+      "orbit_text": "Vol chỉ 4,71% vốn hoá mà $AR +12,96% lên 2,13, dí đỉnh 2,155, kéo mỏng hay tiền thật ae?\n\nCoinMarketCap ghi vol 6,75 triệu đô +15,34%, vốn hoá 140,43 triệu; CapTicker ghi vol perp 7,8 triệu, gấp 1,9 lần spot 4,1 triệu, chưa rõ tin.\n\nMình nghiêng long ngắn trên 2,05 vì funding OKX +0,010% trung tính, OI OKX chỉ 0,70 triệu; mất 1,98 kèm vol mình bỏ long.\n\nLưu hành 65,65/66 triệu gần hết unlock, 7 ngày +11,7% CoinGecko ghi mà vẫn -97,6% từ đỉnh 89,24, vol mỏng dí đỉnh dễ quay đầu ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ar-thinvol-20261219-1537.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-19T08:37:32Z",
       "status": "pending"
     }
   ]
