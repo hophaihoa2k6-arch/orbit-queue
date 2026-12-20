@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "river-pump-20261220-1632",
-      "text": "30 ngày gần gấp đôi, nay $RIVER lại +16,29% lên 1,31, sóng còn chạy hay long đã đông quá ae?\n\nCoinMarketCap ghi vol 12,18 triệu đô giảm 34,45%, bằng 22,62% vốn hoá 54,08 triệu, holders 57,16k; chưa rõ tin kéo riêng.\n\nMình không đuổi long sát đỉnh 1,3499, chờ hồi giữ 1,26 mới tính long ngắn vì funding OKX +0,015%, OI 8,58 triệu; mất 1,22 kèm vol bỏ long.\n\nLưu hành 41,28/100 triệu, FDV 131,01 triệu, 30 ngày +98,81% theo CoinGecko mà vol nguội, dí đỉnh không qua là râu dài ae ạ!",
-      "orbit_text": "30 ngày gần gấp đôi, nay $RIVER lại +16,29% lên 1,31, sóng còn chạy hay long đã đông quá ae?\n\nCoinMarketCap ghi vol 12,18 triệu đô giảm 34,45%, bằng 22,62% vốn hoá 54,08 triệu, holders 57,16k; chưa rõ tin kéo riêng.\n\nMình không đuổi long sát đỉnh 1,3499, chờ hồi giữ 1,26 mới tính long ngắn vì funding OKX +0,015%, OI 8,58 triệu; mất 1,22 kèm vol bỏ long.\n\nLưu hành 41,28/100 triệu, FDV 131,01 triệu, 30 ngày +98,81% theo CoinGecko mà vol nguội, dí đỉnh không qua là râu dài ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/river-pump-20261220-1632.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-20T09:32:06Z",
-      "status": "pending"
-    },
-    {
       "id": "woo-dump-20261220-1702",
       "text": "Một ngày mất gần 1/3 giá, $WOO -29,36% về 0,008836 sát đáy 0,008643, bắt dao hay chờ xả cạn ae?\n\nCoinMarketCap ghi vol 25,4 triệu đô tăng 641,1%, bằng 152,26% vốn hoá 16,68 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy dù funding OKX -0,135% short đang trả tiền, OI chỉ 0,55 triệu; chờ lấy lại 0,0092 kèm vol mới tính long ngắn, thủng 0,0086 bỏ hẳn.\n\nLưu hành 1,88 tỷ, 7 ngày -28,24% theo CoinGecko mà vol vẫn bùng, ae long vì short đông dễ bị ép hay né vì xả chưa thấy đáy?",
       "orbit_text": "Một ngày mất gần 1/3 giá, $WOO -29,36% về 0,008836 sát đáy 0,008643, bắt dao hay chờ xả cạn ae?\n\nCoinMarketCap ghi vol 25,4 triệu đô tăng 641,1%, bằng 152,26% vốn hoá 16,68 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy dù funding OKX -0,135% short đang trả tiền, OI chỉ 0,55 triệu; chờ lấy lại 0,0092 kèm vol mới tính long ngắn, thủng 0,0086 bỏ hẳn.\n\nLưu hành 1,88 tỷ, 7 ngày -28,24% theo CoinGecko mà vol vẫn bùng, ae long vì short đông dễ bị ép hay né vì xả chưa thấy đáy?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/sent-fdv-20261220-1812.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-20T11:12:58Z",
+      "status": "pending"
+    },
+    {
+      "id": "nes-funding-20261220-1840",
+      "text": "Short trả funding -0,221% mà $NES vẫn -6,15% về 0,05975, ép vậy giá chưa bật thì ai đang xả ae?\n\nCoinMarketCap ghi vol 2,08 triệu đô giảm 14,38%, bằng 11,39% vốn hoá 18,27 triệu, thanh khoản chỉ 0,97% vốn hoá; chưa rõ tin kéo.\n\nMình chưa bắt đáy dù short trả tiền, chờ lấy lại 0,062 kèm vol mới long ngắn vì OI OKX chỉ 0,43 triệu; thủng 0,0586 mình bỏ hẳn.\n\nLưu hành 305,81/1.040 triệu, FDV 62,55 triệu, 30 ngày -78,79% rồi, ae long vì funding âm sâu hay né vì thanh khoản mỏng?",
+      "orbit_text": "Short trả funding -0,221% mà $NES vẫn -6,15% về 0,05975, ép vậy giá chưa bật thì ai đang xả ae?\n\nCoinMarketCap ghi vol 2,08 triệu đô giảm 14,38%, bằng 11,39% vốn hoá 18,27 triệu, thanh khoản chỉ 0,97% vốn hoá; chưa rõ tin kéo.\n\nMình chưa bắt đáy dù short trả tiền, chờ lấy lại 0,062 kèm vol mới long ngắn vì OI OKX chỉ 0,43 triệu; thủng 0,0586 mình bỏ hẳn.\n\nLưu hành 305,81/1.040 triệu, FDV 62,55 triệu, 30 ngày -78,79% rồi, ae long vì funding âm sâu hay né vì thanh khoản mỏng?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/nes-funding-20261220-1840.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-20T11:42:04Z",
       "status": "pending"
     }
   ]
