@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "xdp-fdv-20261220-1322",
-      "text": "Vol giảm mà giá vẫn leo, $XDP +8,58% lên 0,01057, lực mua thật hay cung mỏng kéo giá ae?\n\nCoinMarketCap ghi vol 3,99 triệu đô giảm 1,15%, bằng 28,66% vốn hoá 13,93 triệu, holders 17,04k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,01035 vì funding OKX +0,020%, OI chỉ 0,63 triệu chưa nóng; mất 0,0101 kèm vol mình bỏ long.\n\nLưu hành 1,31/10 tỷ, FDV 105,72 triệu gấp 7,6 lần vốn hoá, 7 ngày mới +1,63% theo CoinGecko, ae long vì chart chưa nóng hay né cung chờ quá dày?",
-      "orbit_text": "Vol giảm mà giá vẫn leo, $XDP +8,58% lên 0,01057, lực mua thật hay cung mỏng kéo giá ae?\n\nCoinMarketCap ghi vol 3,99 triệu đô giảm 1,15%, bằng 28,66% vốn hoá 13,93 triệu, holders 17,04k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,01035 vì funding OKX +0,020%, OI chỉ 0,63 triệu chưa nóng; mất 0,0101 kèm vol mình bỏ long.\n\nLưu hành 1,31/10 tỷ, FDV 105,72 triệu gấp 7,6 lần vốn hoá, 7 ngày mới +1,63% theo CoinGecko, ae long vì chart chưa nóng hay né cung chờ quá dày?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/xdp-fdv-20261220-1322.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-20T06:22:05Z",
-      "status": "pending"
-    },
-    {
       "id": "edge-atl-20261220-1338",
       "text": "Đáy lịch sử 0,1456 mới 5/12, nay $EDGE đã +8% lên 0,2093, 15 ngày hồi 41,15% là gom thật hay short bị ép ae?\n\nCoinMarketCap ghi vol 3,02 triệu đô tăng 62,58%, chỉ 4,19% vốn hoá 73,27 triệu, holders 16,55k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,205 vì funding OKX +0,005%, OI 1,40 triệu chưa nóng; mất 0,198 kèm vol mình bỏ long.\n\nLưu hành 350/1.000 triệu, FDV 205,59 triệu, vẫn -86,65% từ đỉnh 1,54, dí đỉnh ngày 0,215 không qua là râu dài ae ạ!",
       "orbit_text": "Đáy lịch sử 0,1456 mới 5/12, nay $EDGE đã +8% lên 0,2093, 15 ngày hồi 41,15% là gom thật hay short bị ép ae?\n\nCoinMarketCap ghi vol 3,02 triệu đô tăng 62,58%, chỉ 4,19% vốn hoá 73,27 triệu, holders 16,55k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,205 vì funding OKX +0,005%, OI 1,40 triệu chưa nóng; mất 0,198 kèm vol mình bỏ long.\n\nLưu hành 350/1.000 triệu, FDV 205,59 triệu, vẫn -86,65% từ đỉnh 1,54, dí đỉnh ngày 0,215 không qua là râu dài ae ạ!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/dgai-dump-20261220-1507.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-20T08:07:52Z",
+      "status": "pending"
+    },
+    {
+      "id": "eigen-atl-20261220-1536",
+      "text": "Đáy lịch sử 0,061 mới 14/12, nay $EIGEN đã +13,43% lên 0,08733, 7 ngày +32,92% là đảo chiều hay short bị ép ae?\n\nCoinMarketCap ghi vol 26,47 triệu đô tăng 46,5%, bằng 27,61% vốn hoá 93,41 triệu, TVL tới 3,27 tỷ; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,085 vì funding OKX -0,017%, OI 1,10 triệu chưa nóng; mất 0,082 kèm vol mình bỏ long.\n\nLưu hành 1,06/1,87 tỷ, FDV 163,77 triệu, vẫn -98,45% từ đỉnh 5,65, dí đỉnh ngày 0,0895 không qua là râu dài ae ạ!",
+      "orbit_text": "Đáy lịch sử 0,061 mới 14/12, nay $EIGEN đã +13,43% lên 0,08733, 7 ngày +32,92% là đảo chiều hay short bị ép ae?\n\nCoinMarketCap ghi vol 26,47 triệu đô tăng 46,5%, bằng 27,61% vốn hoá 93,41 triệu, TVL tới 3,27 tỷ; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,085 vì funding OKX -0,017%, OI 1,10 triệu chưa nóng; mất 0,082 kèm vol mình bỏ long.\n\nLưu hành 1,06/1,87 tỷ, FDV 163,77 triệu, vẫn -98,45% từ đỉnh 5,65, dí đỉnh ngày 0,0895 không qua là râu dài ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/eigen-atl-20261220-1536.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-20T08:38:23Z",
       "status": "pending"
     }
   ]
