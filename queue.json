@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "shell-vol-20261220-1253",
-      "text": "7 ngày $SHELL gần như đi ngang, vậy mà 24h nay nhảy +7,48% lên 0,03142, tiền mới vào hay chỉ đảo hàng ae?\n\nCoinMarketCap ghi vol 13,23 triệu đô tăng 43,12%, bằng 86% vốn hoá 15,4 triệu, holders 51,69k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,0308 vì funding OKX +0,010%, OI chỉ 0,35 triệu chưa nóng; mất 0,0298 kèm vol mình bỏ long.\n\nLưu hành 490,22/1.000 triệu, FDV 31,42 triệu gấp đôi vốn hoá, thanh khoản mỏng kiểu này dí đỉnh 0,0328 không qua là râu dài ae ạ!",
-      "orbit_text": "7 ngày $SHELL gần như đi ngang, vậy mà 24h nay nhảy +7,48% lên 0,03142, tiền mới vào hay chỉ đảo hàng ae?\n\nCoinMarketCap ghi vol 13,23 triệu đô tăng 43,12%, bằng 86% vốn hoá 15,4 triệu, holders 51,69k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,0308 vì funding OKX +0,010%, OI chỉ 0,35 triệu chưa nóng; mất 0,0298 kèm vol mình bỏ long.\n\nLưu hành 490,22/1.000 triệu, FDV 31,42 triệu gấp đôi vốn hoá, thanh khoản mỏng kiểu này dí đỉnh 0,0328 không qua là râu dài ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/shell-vol-20261220-1253.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-20T05:53:26Z",
-      "status": "pending"
-    },
-    {
       "id": "xdp-fdv-20261220-1322",
       "text": "Vol giảm mà giá vẫn leo, $XDP +8,58% lên 0,01057, lực mua thật hay cung mỏng kéo giá ae?\n\nCoinMarketCap ghi vol 3,99 triệu đô giảm 1,15%, bằng 28,66% vốn hoá 13,93 triệu, holders 17,04k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,01035 vì funding OKX +0,020%, OI chỉ 0,63 triệu chưa nóng; mất 0,0101 kèm vol mình bỏ long.\n\nLưu hành 1,31/10 tỷ, FDV 105,72 triệu gấp 7,6 lần vốn hoá, 7 ngày mới +1,63% theo CoinGecko, ae long vì chart chưa nóng hay né cung chờ quá dày?",
       "orbit_text": "Vol giảm mà giá vẫn leo, $XDP +8,58% lên 0,01057, lực mua thật hay cung mỏng kéo giá ae?\n\nCoinMarketCap ghi vol 3,99 triệu đô giảm 1,15%, bằng 28,66% vốn hoá 13,93 triệu, holders 17,04k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,01035 vì funding OKX +0,020%, OI chỉ 0,63 triệu chưa nóng; mất 0,0101 kèm vol mình bỏ long.\n\nLưu hành 1,31/10 tỷ, FDV 105,72 triệu gấp 7,6 lần vốn hoá, 7 ngày mới +1,63% theo CoinGecko, ae long vì chart chưa nóng hay né cung chờ quá dày?",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/soon-dump-20261220-1445.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-20T07:43:58Z",
+      "status": "pending"
+    },
+    {
+      "id": "dgai-dump-20261220-1507",
+      "text": "7 ngày -16,85% mà $DGAI vẫn -7,88% về 0,7138 sát đáy 0,7036, xả chưa xong hay chỉ rũ long ae?\n\nCoinMarketCap ghi vol 25,65 triệu đô giảm 30,4%, bằng 21,61% vốn hoá 118,58 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,73-0,74 vì funding OKX +0,005%, OI 0,79 triệu, long vẫn trả tiền; lấy lại 0,75 kèm vol mình bỏ short.\n\nLưu hành 166,12/1.000 triệu, FDV 714,01 triệu gấp 6 lần vốn hoá, holders 12,83k ví, ae long vì vol xả đang nguội hay né vì cung chờ quá dày?",
+      "orbit_text": "7 ngày -16,85% mà $DGAI vẫn -7,88% về 0,7138 sát đáy 0,7036, xả chưa xong hay chỉ rũ long ae?\n\nCoinMarketCap ghi vol 25,65 triệu đô giảm 30,4%, bằng 21,61% vốn hoá 118,58 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,73-0,74 vì funding OKX +0,005%, OI 0,79 triệu, long vẫn trả tiền; lấy lại 0,75 kèm vol mình bỏ short.\n\nLưu hành 166,12/1.000 triệu, FDV 714,01 triệu gấp 6 lần vốn hoá, holders 12,83k ví, ae long vì vol xả đang nguội hay né vì cung chờ quá dày?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/dgai-dump-20261220-1507.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-20T08:07:52Z",
       "status": "pending"
     }
   ]
