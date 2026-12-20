@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "woo-dump-20261220-0802",
-      "text": "Vol gấp 1,32 lần vốn hoá trong một ngày mà $WOO vẫn rơi -25,4% về 0,008933, ai xả quyết liệt vậy ae?\n\nCoinMarketCap ghi vol 22,48 triệu đô tăng 458,6%, bằng 132,47% vốn hoá 16,87 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, nghiêng chờ short nhịp hồi 0,0098-0,0102 vì funding OKX âm sâu -0,074%, short đông dễ squeeze; lấy lại 0,0108 kèm vol mình bỏ short.\n\n7 ngày -27,0% theo CoinGecko, vẫn -99,64% từ đỉnh 2,48, ae bắt đáy vì funding âm hay đứng ngoài chờ vol xả cạn?",
-      "orbit_text": "Vol gấp 1,32 lần vốn hoá trong một ngày mà $WOO vẫn rơi -25,4% về 0,008933, ai xả quyết liệt vậy ae?\n\nCoinMarketCap ghi vol 22,48 triệu đô tăng 458,6%, bằng 132,47% vốn hoá 16,87 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, nghiêng chờ short nhịp hồi 0,0098-0,0102 vì funding OKX âm sâu -0,074%, short đông dễ squeeze; lấy lại 0,0108 kèm vol mình bỏ short.\n\n7 ngày -27,0% theo CoinGecko, vẫn -99,64% từ đỉnh 2,48, ae bắt đáy vì funding âm hay đứng ngoài chờ vol xả cạn?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/woo-dump-20261220-0802.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-20T01:03:02Z",
-      "status": "pending"
-    },
-    {
       "id": "bard-funding-20261220-0828",
       "text": "Funding âm -0,66% mà $BARD vẫn +22,4% lên 0,09525, short trả tiền mệt nghỉ ae?\n\nCoinMarketCap ghi vol 42,24 triệu đô tăng 491,2%, bằng 99,13% vốn hoá 42,11 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,092 vì OI trên OKX chỉ 1,83 triệu, short đông dễ bị squeeze tiếp; mất 0,088 kèm vol mình bỏ long.\n\nLưu hành 442,18 triệu/1 tỷ coin, FDV 95,25 triệu gấp 2,26 lần vốn hoá, vol gần bằng vốn hoá một ngày mà dí đỉnh 0,099, chốt lời ập tới là râu dài ae ạ!",
       "orbit_text": "Funding âm -0,66% mà $BARD vẫn +22,4% lên 0,09525, short trả tiền mệt nghỉ ae?\n\nCoinMarketCap ghi vol 42,24 triệu đô tăng 491,2%, bằng 99,13% vốn hoá 42,11 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,092 vì OI trên OKX chỉ 1,83 triệu, short đông dễ bị squeeze tiếp; mất 0,088 kèm vol mình bỏ long.\n\nLưu hành 442,18 triệu/1 tỷ coin, FDV 95,25 triệu gấp 2,26 lần vốn hoá, vol gần bằng vốn hoá một ngày mà dí đỉnh 0,099, chốt lời ập tới là râu dài ae ạ!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/jellyjelly-crash-20261220-0951.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-20T02:51:04Z",
+      "status": "pending"
+    },
+    {
+      "id": "btw-supply-20261220-1007",
+      "text": "Cáo buộc một người nắm 99% cung chưa có kết luận mà $BTW -13,08% về 3,22, đáy ngày 2,82, ae tin ai?\n\nCoinMarketCap ghi vol 10,33 triệu đô tăng 65,83%, chỉ 0,1026% vốn hoá 10,04 tỷ, FDV 32,24 tỷ, lưu hành 3,11/10 tỷ.\n\nMình không bắt đáy, chờ short hồi 3,45-3,55 vì funding OKX âm sâu -0,243%, OI 8,73 triệu, short đông dễ squeeze; lấy lại 3,65 kèm vol mình bỏ short.\n\nZachXBT đưa cáo buộc hôm 12/12, unlock 2/1/2027 còn 101,63 triệu coin, ae long vì funding âm hay né cung tập trung chưa rõ?",
+      "orbit_text": "Cáo buộc một người nắm 99% cung chưa có kết luận mà $BTW -13,08% về 3,22, đáy ngày 2,82, ae tin ai?\n\nCoinMarketCap ghi vol 10,33 triệu đô tăng 65,83%, chỉ 0,1026% vốn hoá 10,04 tỷ, FDV 32,24 tỷ, lưu hành 3,11/10 tỷ.\n\nMình không bắt đáy, chờ short hồi 3,45-3,55 vì funding OKX âm sâu -0,243%, OI 8,73 triệu, short đông dễ squeeze; lấy lại 3,65 kèm vol mình bỏ short.\n\nZachXBT đưa cáo buộc hôm 12/12, unlock 2/1/2027 còn 101,63 triệu coin, ae long vì funding âm hay né cung tập trung chưa rõ?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/btw-supply-20261220-1007.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-20T03:14:52Z",
       "status": "pending"
     }
   ]
