@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "egld-funding-20261220-1147",
-      "text": "Funding âm -0,115% mà $EGLD vẫn +6,74% lên 2,75, 7 ngày +45,26%, short trả tiền mệt chưa ae?\n\nCoinMarketCap ghi vol 20,01 triệu đô giảm 62,7%, bằng 23,21% vốn hoá 85,86 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 2,68 vì OI OKX chỉ 1,28 triệu, short đông dễ squeeze; mất 2,58 kèm vol mình bỏ long.\n\nLưu hành 31,42 triệu, vẫn -99,5% từ đỉnh 542,58, đáy lịch sử 1,65 mới 15 ngày trước, ae long cú squeeze hay chờ short vì vol đang nguội?",
-      "orbit_text": "Funding âm -0,115% mà $EGLD vẫn +6,74% lên 2,75, 7 ngày +45,26%, short trả tiền mệt chưa ae?\n\nCoinMarketCap ghi vol 20,01 triệu đô giảm 62,7%, bằng 23,21% vốn hoá 85,86 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 2,68 vì OI OKX chỉ 1,28 triệu, short đông dễ squeeze; mất 2,58 kèm vol mình bỏ long.\n\nLưu hành 31,42 triệu, vẫn -99,5% từ đỉnh 542,58, đáy lịch sử 1,65 mới 15 ngày trước, ae long cú squeeze hay chờ short vì vol đang nguội?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/egld-funding-20261220-1147.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-20T04:47:35Z",
-      "status": "pending"
-    },
-    {
       "id": "apr-atl-20261220-1202",
       "text": "Đáy lịch sử 0,01629 mới 18/12, nay $APR đã +17,41% lên 0,02230, hồi thật hay chỉ là cú nảy xác ae?\n\nCoinMarketCap ghi vol 5,16 triệu đô tăng 32,63%, bằng 55,85% vốn hoá 8,97 triệu, TVL chỉ 90,9k; chưa rõ tin kéo riêng.\n\nMình không đuổi long dí đỉnh 0,02296, chờ hồi giữ 0,0212 mới tính long ngắn vì funding OKX +0,043%, OI 0,95 triệu; mất 0,0204 kèm vol bỏ hẳn.\n\nLưu hành 402,08/1.000 triệu, FDV 22,3 triệu, vốn hoá gấp 99 lần TVL mà vol hơn nửa vốn hoá, chốt lời ập tới là râu dài ae ạ!",
       "orbit_text": "Đáy lịch sử 0,01629 mới 18/12, nay $APR đã +17,41% lên 0,02230, hồi thật hay chỉ là cú nảy xác ae?\n\nCoinMarketCap ghi vol 5,16 triệu đô tăng 32,63%, bằng 55,85% vốn hoá 8,97 triệu, TVL chỉ 90,9k; chưa rõ tin kéo riêng.\n\nMình không đuổi long dí đỉnh 0,02296, chờ hồi giữ 0,0212 mới tính long ngắn vì funding OKX +0,043%, OI 0,95 triệu; mất 0,0204 kèm vol bỏ hẳn.\n\nLưu hành 402,08/1.000 triệu, FDV 22,3 triệu, vốn hoá gấp 99 lần TVL mà vol hơn nửa vốn hoá, chốt lời ập tới là râu dài ae ạ!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/edge-atl-20261220-1338.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-20T06:38:30Z",
+      "status": "pending"
+    },
+    {
+      "id": "fet-dump-20261220-1400",
+      "text": "$FET -7,6% về 0,08393, sát đáy ngày 0,08337 mà vol một ngày đã vượt vốn hoá, đáy chưa ae?\n\nCoinMarketCap ghi vol 237,3 triệu đô tăng 6,47%, bằng 111,12% vốn hoá 213,61 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,087-0,089 vì funding OKX +0,005%, OI 1,45 triệu chưa nóng để squeeze; lấy lại 0,091 kèm vol mình bỏ short.\n\nLưu hành 2,54/2,71 tỷ, FDV 228,25 triệu, vẫn -97,58% từ đỉnh 3,47, ae long vì vol xả cạn hay chờ thủng 0,0833?",
+      "orbit_text": "$FET -7,6% về 0,08393, sát đáy ngày 0,08337 mà vol một ngày đã vượt vốn hoá, đáy chưa ae?\n\nCoinMarketCap ghi vol 237,3 triệu đô tăng 6,47%, bằng 111,12% vốn hoá 213,61 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,087-0,089 vì funding OKX +0,005%, OI 1,45 triệu chưa nóng để squeeze; lấy lại 0,091 kèm vol mình bỏ short.\n\nLưu hành 2,54/2,71 tỷ, FDV 228,25 triệu, vẫn -97,58% từ đỉnh 3,47, ae long vì vol xả cạn hay chờ thủng 0,0833?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/fet-dump-20261220-1400.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-20T07:01:01Z",
       "status": "pending"
     }
   ]
