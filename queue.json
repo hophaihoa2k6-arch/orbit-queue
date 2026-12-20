@@ -17,6 +17,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-20T01:29:04Z",
       "status": "pending"
+    },
+    {
+      "id": "prompt-vol-20261220-0848",
+      "text": "Đỉnh 0,01076 rơi hơn 11% về 0,009525 mà $PROMPT vẫn +20,92%, ae nhìn % xanh hay nhìn râu nến?\n\nCoinMarketCap ghi vol 7,19 triệu đô tăng 38,22%, bằng 116,78% vốn hoá 6,17 triệu; chưa rõ tin kéo riêng.\n\nMình không đuổi long, chờ hồi giữ 0,0092 mới tính long ngắn vì OKX chưa có futures cho phe short đỡ; mất 0,0088 kèm vol bỏ hẳn.\n\nLưu hành 647,86 triệu/1 tỷ coin, FDV 9,52 triệu, 7 ngày +39,45% theo CoinGecko, ae long vì vol vượt vốn hoá hay né râu đỉnh?",
+      "orbit_text": "Đỉnh 0,01076 rơi hơn 11% về 0,009525 mà $PROMPT vẫn +20,92%, ae nhìn % xanh hay nhìn râu nến?\n\nCoinMarketCap ghi vol 7,19 triệu đô tăng 38,22%, bằng 116,78% vốn hoá 6,17 triệu; chưa rõ tin kéo riêng.\n\nMình không đuổi long, chờ hồi giữ 0,0092 mới tính long ngắn vì OKX chưa có futures cho phe short đỡ; mất 0,0088 kèm vol bỏ hẳn.\n\nLưu hành 647,86 triệu/1 tỷ coin, FDV 9,52 triệu, 7 ngày +39,45% theo CoinGecko, ae long vì vol vượt vốn hoá hay né râu đỉnh?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/prompt-vol-20261220-0848.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-20T01:49:02Z",
+      "status": "pending"
     }
   ]
 }
