@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "resolv-atl-20261220-1059",
-      "text": "4 tiếng trước đáy lịch sử 0,00875, giờ $RESOLV +12,18% lên 0,01081, bắt đáy hay short bị ép đóng ae?\n\nCoinMarketCap ghi vol 9,72 triệu tăng 209,5%, bằng 150,02% vốn hoá 5,6 triệu, TVL 6,05 triệu hơn vốn hoá; chưa rõ tin kéo.\n\nMình không đuổi long dí đỉnh 0,01104, chờ hồi giữ 0,0102 tính long ngắn vì funding OKX +0,005%, OI 0,95 triệu; mất 0,0098 bỏ hẳn.\n\nLưu hành 517,91/1.000 triệu, holders 18,08k ví, vẫn -97,22% từ đỉnh 0,4108, ae long cú hồi hay chờ short vì vol gấp rưỡi vốn hoá?",
-      "orbit_text": "4 tiếng trước đáy lịch sử 0,00875, giờ $RESOLV +12,18% lên 0,01081, bắt đáy hay short bị ép đóng ae?\n\nCoinMarketCap ghi vol 9,72 triệu tăng 209,5%, bằng 150,02% vốn hoá 5,6 triệu, TVL 6,05 triệu hơn vốn hoá; chưa rõ tin kéo.\n\nMình không đuổi long dí đỉnh 0,01104, chờ hồi giữ 0,0102 tính long ngắn vì funding OKX +0,005%, OI 0,95 triệu; mất 0,0098 bỏ hẳn.\n\nLưu hành 517,91/1.000 triệu, holders 18,08k ví, vẫn -97,22% từ đỉnh 0,4108, ae long cú hồi hay chờ short vì vol gấp rưỡi vốn hoá?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/resolv-atl-20261220-1059.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-20T04:01:04Z",
-      "status": "pending"
-    },
-    {
       "id": "ena-usde-20261220-1128",
       "text": "USDe chỉ tăng cung khoảng 1% trong tuần mà $ENA +32,62% 7 ngày lên 0,1293, tiền chạy trước số liệu ae?\n\nCoinMarketCap ghi vol 433,82 triệu đô tăng 56,94%, vốn hoá 1,75 tỷ, TVL 5,1 tỷ; DefiLlama ghi cung USDe 4,72 lên 4,76 tỷ.\n\nMình nghiêng long ngắn khi giữ trên 0,126 vì funding OKX +0,010%, OI 15,24 triệu chưa nóng; mất 0,121 kèm vol mình bỏ long.\n\nKhoá ENA 6 tháng lấy hạng thẻ từ 17/12 có thể hút cung, nhưng đỉnh ngày 0,139 đã bị xả, dí lại không qua là râu dài ae ạ!",
       "orbit_text": "USDe chỉ tăng cung khoảng 1% trong tuần mà $ENA +32,62% 7 ngày lên 0,1293, tiền chạy trước số liệu ae?\n\nCoinMarketCap ghi vol 433,82 triệu đô tăng 56,94%, vốn hoá 1,75 tỷ, TVL 5,1 tỷ; DefiLlama ghi cung USDe 4,72 lên 4,76 tỷ.\n\nMình nghiêng long ngắn khi giữ trên 0,126 vì funding OKX +0,010%, OI 15,24 triệu chưa nóng; mất 0,121 kèm vol mình bỏ long.\n\nKhoá ENA 6 tháng lấy hạng thẻ từ 17/12 có thể hút cung, nhưng đỉnh ngày 0,139 đã bị xả, dí lại không qua là râu dài ae ạ!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/shell-vol-20261220-1253.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-20T05:53:26Z",
+      "status": "pending"
+    },
+    {
+      "id": "xdp-fdv-20261220-1322",
+      "text": "Vol giảm mà giá vẫn leo, $XDP +8,58% lên 0,01057, lực mua thật hay cung mỏng kéo giá ae?\n\nCoinMarketCap ghi vol 3,99 triệu đô giảm 1,15%, bằng 28,66% vốn hoá 13,93 triệu, holders 17,04k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,01035 vì funding OKX +0,020%, OI chỉ 0,63 triệu chưa nóng; mất 0,0101 kèm vol mình bỏ long.\n\nLưu hành 1,31/10 tỷ, FDV 105,72 triệu gấp 7,6 lần vốn hoá, 7 ngày mới +1,63% theo CoinGecko, ae long vì chart chưa nóng hay né cung chờ quá dày?",
+      "orbit_text": "Vol giảm mà giá vẫn leo, $XDP +8,58% lên 0,01057, lực mua thật hay cung mỏng kéo giá ae?\n\nCoinMarketCap ghi vol 3,99 triệu đô giảm 1,15%, bằng 28,66% vốn hoá 13,93 triệu, holders 17,04k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,01035 vì funding OKX +0,020%, OI chỉ 0,63 triệu chưa nóng; mất 0,0101 kèm vol mình bỏ long.\n\nLưu hành 1,31/10 tỷ, FDV 105,72 triệu gấp 7,6 lần vốn hoá, 7 ngày mới +1,63% theo CoinGecko, ae long vì chart chưa nóng hay né cung chờ quá dày?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/xdp-fdv-20261220-1322.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-20T06:22:05Z",
       "status": "pending"
     }
   ]
