@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "o-ath-20261220-1226",
-      "text": "Đỉnh lịch sử 1,36 mới 17/12, nay $O đã -19,73% về 0,5366, mới 3 ngày bay 60,68% từ đỉnh ae?\n\nCoinMarketCap ghi vol 146,96 triệu đô, bằng 171,64% vốn hoá 85,86 triệu; chưa rõ tin kéo riêng cho cú xả này.\n\nMình không bắt đáy, nghiêng chờ short nhịp hồi 0,57-0,59 vì funding OKX âm sâu -0,321%, OI 2,76 triệu, short đông dễ squeeze; lấy lại 0,62 kèm vol mình bỏ short.\n\nLưu hành 160/1.000 triệu, FDV 536,66 triệu gấp 6,25 lần vốn hoá, ae long vì funding âm sâu hay đứng ngoài chờ vol xả cạn?",
-      "orbit_text": "Đỉnh lịch sử 1,36 mới 17/12, nay $O đã -19,73% về 0,5366, mới 3 ngày bay 60,68% từ đỉnh ae?\n\nCoinMarketCap ghi vol 146,96 triệu đô, bằng 171,64% vốn hoá 85,86 triệu; chưa rõ tin kéo riêng cho cú xả này.\n\nMình không bắt đáy, nghiêng chờ short nhịp hồi 0,57-0,59 vì funding OKX âm sâu -0,321%, OI 2,76 triệu, short đông dễ squeeze; lấy lại 0,62 kèm vol mình bỏ short.\n\nLưu hành 160/1.000 triệu, FDV 536,66 triệu gấp 6,25 lần vốn hoá, ae long vì funding âm sâu hay đứng ngoài chờ vol xả cạn?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/o-ath-20261220-1226.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-20T05:29:12Z",
-      "status": "pending"
-    },
-    {
       "id": "shell-vol-20261220-1253",
       "text": "7 ngày $SHELL gần như đi ngang, vậy mà 24h nay nhảy +7,48% lên 0,03142, tiền mới vào hay chỉ đảo hàng ae?\n\nCoinMarketCap ghi vol 13,23 triệu đô tăng 43,12%, bằng 86% vốn hoá 15,4 triệu, holders 51,69k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,0308 vì funding OKX +0,010%, OI chỉ 0,35 triệu chưa nóng; mất 0,0298 kèm vol mình bỏ long.\n\nLưu hành 490,22/1.000 triệu, FDV 31,42 triệu gấp đôi vốn hoá, thanh khoản mỏng kiểu này dí đỉnh 0,0328 không qua là râu dài ae ạ!",
       "orbit_text": "7 ngày $SHELL gần như đi ngang, vậy mà 24h nay nhảy +7,48% lên 0,03142, tiền mới vào hay chỉ đảo hàng ae?\n\nCoinMarketCap ghi vol 13,23 triệu đô tăng 43,12%, bằng 86% vốn hoá 15,4 triệu, holders 51,69k; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi giữ trên 0,0308 vì funding OKX +0,010%, OI chỉ 0,35 triệu chưa nóng; mất 0,0298 kèm vol mình bỏ long.\n\nLưu hành 490,22/1.000 triệu, FDV 31,42 triệu gấp đôi vốn hoá, thanh khoản mỏng kiểu này dí đỉnh 0,0328 không qua là râu dài ae ạ!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/mmt-funding-20261220-1420.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-20T07:22:10Z",
+      "status": "pending"
+    },
+    {
+      "id": "soon-dump-20261220-1445",
+      "text": "Vốn hoá 138,29 triệu mà TVL chỉ 285k, $SOON -8,4% về 0,2081 sát đáy 0,2074, định giá này quá tay không ae?\n\nCoinMarketCap ghi vol 8,8 triệu đô giảm 5,88%, bằng 6,36% vốn hoá, mcap/TVL 485,89 lần; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,215-0,22 vì funding OKX +0,009%, OI 2,13 triệu, long vẫn trả tiền; lấy lại 0,228 kèm vol mình bỏ short.\n\nLưu hành 664,53/998,46 triệu, FDV 207,78 triệu, vẫn -95,17% từ đỉnh 4,30 theo CoinGecko, thủng đáy là râu đỏ dài ae ạ!",
+      "orbit_text": "Vốn hoá 138,29 triệu mà TVL chỉ 285k, $SOON -8,4% về 0,2081 sát đáy 0,2074, định giá này quá tay không ae?\n\nCoinMarketCap ghi vol 8,8 triệu đô giảm 5,88%, bằng 6,36% vốn hoá, mcap/TVL 485,89 lần; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,215-0,22 vì funding OKX +0,009%, OI 2,13 triệu, long vẫn trả tiền; lấy lại 0,228 kèm vol mình bỏ short.\n\nLưu hành 664,53/998,46 triệu, FDV 207,78 triệu, vẫn -95,17% từ đỉnh 4,30 theo CoinGecko, thủng đáy là râu đỏ dài ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/soon-dump-20261220-1445.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-20T07:43:58Z",
       "status": "pending"
     }
   ]
