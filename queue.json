@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "up-dump-20261221-0909",
-      "text": "Vol tăng 341,8% mà $UP vẫn -5,24% về 0,03656, perp rẻ hơn spot gần 5%, ai đang xả vậy ae?\n\nCoinMarketCap ghi vol 5,81 triệu đô, bằng 61,95% vốn hoá 9,51 triệu, thanh khoản chỉ 4,28% vốn hoá; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,0375-0,038 vì funding OKX +0,005%, OI 0,34 triệu, perp 0,0348 chưa lấp chênh lệch; lấy lại 0,039 kèm vol mình bỏ short.\n\nLưu hành 260,23/1.000 triệu, FDV 36,56 triệu gấp 3,84 lần vốn hoá, thủng đáy perp 0,0331 là râu đỏ còn dài ae ạ!",
-      "orbit_text": "Vol tăng 341,8% mà $UP vẫn -5,24% về 0,03656, perp rẻ hơn spot gần 5%, ai đang xả vậy ae?\n\nCoinMarketCap ghi vol 5,81 triệu đô, bằng 61,95% vốn hoá 9,51 triệu, thanh khoản chỉ 4,28% vốn hoá; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,0375-0,038 vì funding OKX +0,005%, OI 0,34 triệu, perp 0,0348 chưa lấp chênh lệch; lấy lại 0,039 kèm vol mình bỏ short.\n\nLưu hành 260,23/1.000 triệu, FDV 36,56 triệu gấp 3,84 lần vốn hoá, thủng đáy perp 0,0331 là râu đỏ còn dài ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/up-dump-20261221-0909.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-21T02:12:16Z",
-      "status": "pending"
-    },
-    {
       "id": "strn-funding-20261221-0931",
       "text": "Funding -0,216% mà $STRN vẫn -8,56% về 0,05734, short trả tiền cỡ này sao giá chưa bật ae?\n\nCoinMarketCap ghi vol 759,15 triệu đô, bằng 8.499,76% vốn hoá 8,88 triệu, 7 ngày -20,21%; chưa rõ tin kéo riêng.\n\nMình chưa long vội, chỉ canh long khi lấy lại 0,06 vì OI OKX 0,91 triệu, perp 0,05677 còn rẻ hơn spot; mất 0,0557 kèm vol mình bỏ ý long.\n\nLưu hành 155/1.000 triệu, FDV 57,34 triệu gấp 6,46 lần vốn hoá, holders 23,28k ví, ae long vì funding âm sâu hay chờ thủng đáy lịch sử 0,0536?",
       "orbit_text": "Funding -0,216% mà $STRN vẫn -8,56% về 0,05734, short trả tiền cỡ này sao giá chưa bật ae?\n\nCoinMarketCap ghi vol 759,15 triệu đô, bằng 8.499,76% vốn hoá 8,88 triệu, 7 ngày -20,21%; chưa rõ tin kéo riêng.\n\nMình chưa long vội, chỉ canh long khi lấy lại 0,06 vì OI OKX 0,91 triệu, perp 0,05677 còn rẻ hơn spot; mất 0,0557 kèm vol mình bỏ ý long.\n\nLưu hành 155/1.000 triệu, FDV 57,34 triệu gấp 6,46 lần vốn hoá, holders 23,28k ví, ae long vì funding âm sâu hay chờ thủng đáy lịch sử 0,0536?",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/not-funding-20261221-1105.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-21T04:02:42Z",
+      "status": "pending"
+    },
+    {
+      "id": "pha-pump-20261221-1127",
+      "text": "Đỉnh ngày 0,03044 rồi lùi về 0,02771, $PHA vẫn +13,41% mà vol gấp 1,4 lần vốn hoá, ai mua đuổi ae?\n\nCoinMarketCap ghi vol 34,14 triệu đô tăng 222,9%, bằng 140,08% vốn hoá 24,38 triệu, thanh khoản chỉ 0,85%; chưa rõ tin kéo.\n\nMình chưa đuổi long sau râu đỉnh, canh hồi giữ 0,0265-0,027 mới tính long ngắn, giá OKX còn xa đáy ngày 0,02439; mất 0,0258 kèm vol mình bỏ.\n\nLưu hành 879,84/1.000 triệu, FDV 27,73 triệu, holders 37,7k ví, chưa phá lại 0,03044 thì đuổi sát đỉnh dễ ăn râu ae ạ!",
+      "orbit_text": "Đỉnh ngày 0,03044 rồi lùi về 0,02771, $PHA vẫn +13,41% mà vol gấp 1,4 lần vốn hoá, ai mua đuổi ae?\n\nCoinMarketCap ghi vol 34,14 triệu đô tăng 222,9%, bằng 140,08% vốn hoá 24,38 triệu, thanh khoản chỉ 0,85%; chưa rõ tin kéo.\n\nMình chưa đuổi long sau râu đỉnh, canh hồi giữ 0,0265-0,027 mới tính long ngắn, giá OKX còn xa đáy ngày 0,02439; mất 0,0258 kèm vol mình bỏ.\n\nLưu hành 879,84/1.000 triệu, FDV 27,73 triệu, holders 37,7k ví, chưa phá lại 0,03044 thì đuổi sát đỉnh dễ ăn râu ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/pha-pump-20261221-1127.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-21T04:29:25Z",
       "status": "pending"
     }
   ]
