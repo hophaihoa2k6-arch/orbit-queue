@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "0g-atl-20261221-0802",
-      "text": "Đáy lịch sử 0,06413 mới lập vài tiếng trước, $0G -9,28% về 0,06799 mà vol gấp gần 3 lần vốn hoá, xả cạn chưa ae?\n\nCoinMarketCap ghi vol 116,8 triệu đô tăng 4,62%, bằng 285,37% vốn hoá 40,8 triệu, holders chỉ 462 ví; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,070-0,0715 vì funding OKX +0,005%, OI 0,27 triệu chưa ép short; lấy lại 0,073 kèm vol mình bỏ short.\n\nLưu hành 600,07/1.090 triệu, FDV 74,11 triệu, vẫn -99,07% từ đỉnh 7,31, ae long vì đáy lịch sử hay chờ thủng 0,0641?",
-      "orbit_text": "Đáy lịch sử 0,06413 mới lập vài tiếng trước, $0G -9,28% về 0,06799 mà vol gấp gần 3 lần vốn hoá, xả cạn chưa ae?\n\nCoinMarketCap ghi vol 116,8 triệu đô tăng 4,62%, bằng 285,37% vốn hoá 40,8 triệu, holders chỉ 462 ví; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,070-0,0715 vì funding OKX +0,005%, OI 0,27 triệu chưa ép short; lấy lại 0,073 kèm vol mình bỏ short.\n\nLưu hành 600,07/1.090 triệu, FDV 74,11 triệu, vẫn -99,07% từ đỉnh 7,31, ae long vì đáy lịch sử hay chờ thủng 0,0641?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/0g-atl-20261221-0802.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-21T01:02:32Z",
-      "status": "pending"
-    },
-    {
       "id": "init-halt-20261221-0821",
       "text": "Chain dừng từ 16/12 sau vụ khai thác 3,5 triệu đô, vậy mà $INIT +17,35% lên 0,3283, short đang bị ép cỡ nào ae?\n\nCoinMarketCap ghi vol 57,88 triệu đô giảm 58,31%, bằng 80,03% vốn hoá 72,77 triệu, FDV 326,16 triệu.\n\nMình không đuổi long sát đỉnh ngày 0,3305, chờ hồi giữ 0,31 mới tính long ngắn vì funding OKX -0,294% short trả rất đắt, OI 7,18 triệu; mất 0,30 mình bỏ long.\n\nLưu hành 221,68/1.000 triệu, chain chưa chạy lại mà giá cứ dí đỉnh, short chưa cắt là còn bị ép dài ae ạ!",
       "orbit_text": "Chain dừng từ 16/12 sau vụ khai thác 3,5 triệu đô, vậy mà $INIT +17,35% lên 0,3283, short đang bị ép cỡ nào ae?\n\nCoinMarketCap ghi vol 57,88 triệu đô giảm 58,31%, bằng 80,03% vốn hoá 72,77 triệu, FDV 326,16 triệu.\n\nMình không đuổi long sát đỉnh ngày 0,3305, chờ hồi giữ 0,31 mới tính long ngắn vì funding OKX -0,294% short trả rất đắt, OI 7,18 triệu; mất 0,30 mình bỏ long.\n\nLưu hành 221,68/1.000 triệu, chain chưa chạy lại mà giá cứ dí đỉnh, short chưa cắt là còn bị ép dài ae ạ!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/luna-wick-20261221-0953.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-21T02:53:38Z",
+      "status": "pending"
+    },
+    {
+      "id": "strk-pump-20261221-1016",
+      "text": "Vol tăng 128,8% trong một ngày, $STRK +22,44% lên 0,05407 dí sát đỉnh 0,05545, ai đang mua đuổi vậy ae?\n\nCoinMarketCap ghi vol 270,43 triệu đô, bằng 62,67% vốn hoá 436,66 triệu, FDV 544,87 triệu; chưa rõ tin kéo riêng.\n\nMình chưa đuổi long sát đỉnh, chỉ canh hồi giữ 0,051-0,052 mới tính long ngắn vì funding OKX -0,035% short vẫn trả tiền, OI 16,45 triệu; mất 0,0495 kèm vol mình bỏ long.\n\nLưu hành 8,07/10,2 tỷ, holders 54,32k ví, ae chờ phá 0,0555 mới đuổi hay canh short ngay đỉnh này?",
+      "orbit_text": "Vol tăng 128,8% trong một ngày, $STRK +22,44% lên 0,05407 dí sát đỉnh 0,05545, ai đang mua đuổi vậy ae?\n\nCoinMarketCap ghi vol 270,43 triệu đô, bằng 62,67% vốn hoá 436,66 triệu, FDV 544,87 triệu; chưa rõ tin kéo riêng.\n\nMình chưa đuổi long sát đỉnh, chỉ canh hồi giữ 0,051-0,052 mới tính long ngắn vì funding OKX -0,035% short vẫn trả tiền, OI 16,45 triệu; mất 0,0495 kèm vol mình bỏ long.\n\nLưu hành 8,07/10,2 tỷ, holders 54,32k ví, ae chờ phá 0,0555 mới đuổi hay canh short ngay đỉnh này?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/strk-pump-20261221-1016.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-21T03:16:41Z",
       "status": "pending"
     }
   ]
