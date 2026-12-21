@@ -1,14 +1,5 @@
 [
   {
-    "id": "zora-dump-20261221-1726",
-    "text": "Holders 1,12 triệu ví mà $ZORA vẫn -5,68% về 0,003405, sát đáy ngày 0,003384, ai còn đỡ long ae?\n\nCoinMarketCap ghi vol 10,36 triệu đô tăng 10,34%, bằng 67,99% vốn hoá 15,22 triệu, FDV 34,05 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,00345-0,00350 vì funding OKX +0,005%, OI chỉ 0,21 triệu, long chưa bị ép; lấy lại 0,00356 kèm vol mình bỏ short.\n\nLưu hành 4,46/10 tỷ, vẫn -97,66% từ đỉnh 0,1456, ae long vì vol quay 68% vốn hoá hay chờ thủng 0,00338?",
-    "orbit_text": "Holders 1,12 triệu ví mà $ZORA vẫn -5,68% về 0,003405, sát đáy ngày 0,003384, ai còn đỡ long ae?\n\nCoinMarketCap ghi vol 10,36 triệu đô tăng 10,34%, bằng 67,99% vốn hoá 15,22 triệu, FDV 34,05 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,00345-0,00350 vì funding OKX +0,005%, OI chỉ 0,21 triệu, long chưa bị ép; lấy lại 0,00356 kèm vol mình bỏ short.\n\nLưu hành 4,46/10 tỷ, vẫn -97,66% từ đỉnh 0,1456, ae long vì vol quay 68% vốn hoá hay chờ thủng 0,00338?",
-    "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zora-dump-20261221-1726.png",
-    "square_url": "orbit-only",
-    "queued_at": "2026-12-21T10:26:53Z",
-    "status": "pending"
-  },
-  {
     "id": "algo-dump-20261221-1743",
     "text": "Đỉnh ngày 0,116 rồi rơi về 0,1013, $ALGO -8,86% trong khi 30 ngày vẫn +40,24%, chốt lời sau nhịp kéo ae?\n\nCoinMarketCap ghi vol 118,66 triệu đô tăng 52,01%, bằng 12,89% vốn hoá 920,82 triệu, FDV 1,01 tỷ; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,104-0,106 vì funding OKX -0,003%, OI 6,52 triệu, perp 0,1015 chưa ép short; lấy lại 0,108 kèm vol mình bỏ short.\n\nLưu hành 9,08/10 tỷ, vẫn -96,91% từ đỉnh 3,28, thủng đáy ngày 0,1003 là râu đỏ còn dài ae ạ!",
     "orbit_text": "Đỉnh ngày 0,116 rồi rơi về 0,1013, $ALGO -8,86% trong khi 30 ngày vẫn +40,24%, chốt lời sau nhịp kéo ae?\n\nCoinMarketCap ghi vol 118,66 triệu đô tăng 52,01%, bằng 12,89% vốn hoá 920,82 triệu, FDV 1,01 tỷ; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,104-0,106 vì funding OKX -0,003%, OI 6,52 triệu, perp 0,1015 chưa ép short; lấy lại 0,108 kèm vol mình bỏ short.\n\nLưu hành 9,08/10 tỷ, vẫn -96,91% từ đỉnh 3,28, thủng đáy ngày 0,1003 là râu đỏ còn dài ae ạ!",
@@ -42,6 +33,15 @@
     "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zil-dump-20261221-1904.png",
     "square_url": "orbit-only",
     "queued_at": "2026-12-21T12:04:52Z",
+    "status": "pending"
+  },
+  {
+    "id": "kat-funding-20261221-1933",
+    "text": "Funding âm -0,53% mà $KAT vẫn dựng cột +13,22% lên 0,002447, short trả tiền này gồng sao nổi ae?\n\nCoinMarketCap ghi vol 12,47 triệu đô tăng 336,6%, bằng 145,72% vốn hoá 8,61 triệu, FDV 24,47 triệu; chưa rõ tin kéo.\n\nMình không đuổi long sát đỉnh 0,002574, canh hồi giữ 0,00235-0,00238 mới tính long ngắn vì perp OKX 0,002304 rẻ hơn spot, OI 0,64 triệu; mất 0,00228 mình bỏ.\n\nLưu hành 3,52/10 tỷ, holders chỉ 2,25k ví, vol gấp rưỡi vốn hoá mà funding âm sâu thì râu hai đầu đều đau ae ạ!",
+    "orbit_text": "Funding âm -0,53% mà $KAT vẫn dựng cột +13,22% lên 0,002447, short trả tiền này gồng sao nổi ae?\n\nCoinMarketCap ghi vol 12,47 triệu đô tăng 336,6%, bằng 145,72% vốn hoá 8,61 triệu, FDV 24,47 triệu; chưa rõ tin kéo.\n\nMình không đuổi long sát đỉnh 0,002574, canh hồi giữ 0,00235-0,00238 mới tính long ngắn vì perp OKX 0,002304 rẻ hơn spot, OI 0,64 triệu; mất 0,00228 mình bỏ.\n\nLưu hành 3,52/10 tỷ, holders chỉ 2,25k ví, vol gấp rưỡi vốn hoá mà funding âm sâu thì râu hai đầu đều đau ae ạ!",
+    "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/kat-funding-20261221-1933.png",
+    "square_url": "orbit-only",
+    "queued_at": "2026-12-21T12:33:12Z",
     "status": "pending"
   }
 ]
