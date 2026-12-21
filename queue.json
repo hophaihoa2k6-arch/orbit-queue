@@ -1,14 +1,5 @@
 [
   {
-    "id": "zk-upgrade-20261221-1421",
-    "text": "Đỉnh ngày 0,007065 rồi lùi về 0,006547, $ZK vẫn +6,64% trước giờ nâng cấp mạng tối nay, ai đang ép short vậy ae?\n\nCoinMarketCap ghi vol 21,65 triệu đô tăng 563,6%, bằng 26,16% vốn hoá 76,09 triệu, FDV 140,76 triệu.\n\nMình chưa đuổi long sau râu đỉnh, canh hồi giữ 0,00635-0,00645 mới tính long ngắn vì funding OKX -0,092%, OI 2,41 triệu; mất 0,0062 mình bỏ.\n\nLưu hành 11,62/21 tỷ, holders 174,18k ví, vẫn -97,99% từ đỉnh 0,3285, ae long vì nâng cấp hay chờ phá lại 0,007?",
-    "orbit_text": "Đỉnh ngày 0,007065 rồi lùi về 0,006547, $ZK vẫn +6,64% trước giờ nâng cấp mạng tối nay, ai đang ép short vậy ae?\n\nCoinMarketCap ghi vol 21,65 triệu đô tăng 563,6%, bằng 26,16% vốn hoá 76,09 triệu, FDV 140,76 triệu.\n\nMình chưa đuổi long sau râu đỉnh, canh hồi giữ 0,00635-0,00645 mới tính long ngắn vì funding OKX -0,092%, OI 2,41 triệu; mất 0,0062 mình bỏ.\n\nLưu hành 11,62/21 tỷ, holders 174,18k ví, vẫn -97,99% từ đỉnh 0,3285, ae long vì nâng cấp hay chờ phá lại 0,007?",
-    "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zk-upgrade-20261221-1421.png",
-    "square_url": "orbit-only",
-    "queued_at": "2026-12-21T07:21:59Z",
-    "status": "pending"
-  },
-  {
     "id": "meme-dump-20261221-1447",
     "text": "Holders 706,99k ví mà $MEME vẫn -4,29% về 0,0003380 sát đáy ngày, long bắt đáy trả giá sao ae?\n\nCoinMarketCap ghi vol 6,18 triệu đô giảm 1,41%, bằng 27,75% vốn hoá 22,17 triệu, thanh khoản 0,82%; chưa rõ tin kéo.\n\nMình chưa bắt đáy, canh long ngắn khi lấy lại 0,000345 vì funding OKX -0,024%, OI 0,93 triệu, perp 0,000333 rẻ hơn spot; mất 0,000332 mình bỏ.\n\nLưu hành 65,58/69 tỷ, FDV 23,32 triệu, vẫn -99,4% từ đỉnh 0,056324, short trả funding âm mà giá chưa bật thì đừng gồng long ae ạ!",
     "orbit_text": "Holders 706,99k ví mà $MEME vẫn -4,29% về 0,0003380 sát đáy ngày, long bắt đáy trả giá sao ae?\n\nCoinMarketCap ghi vol 6,18 triệu đô giảm 1,41%, bằng 27,75% vốn hoá 22,17 triệu, thanh khoản 0,82%; chưa rõ tin kéo.\n\nMình chưa bắt đáy, canh long ngắn khi lấy lại 0,000345 vì funding OKX -0,024%, OI 0,93 triệu, perp 0,000333 rẻ hơn spot; mất 0,000332 mình bỏ.\n\nLưu hành 65,58/69 tỷ, FDV 23,32 triệu, vẫn -99,4% từ đỉnh 0,056324, short trả funding âm mà giá chưa bật thì đừng gồng long ae ạ!",
@@ -51,6 +42,15 @@
     "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/prove-atl-20261221-1618.png",
     "square_url": "orbit-only",
     "queued_at": "2026-12-21T09:19:28Z",
+    "status": "pending"
+  },
+  {
+    "id": "ssv-tvl-20261221-1635",
+    "text": "TVL 8,21 tỷ mà vốn hoá $SSV chỉ 29,19 triệu, nay còn -6,89% về 1,72, ae thấy rẻ hay bẫy thanh khoản?\n\nCoinMarketCap ghi vol 5,84 triệu đô giảm 15,2%, bằng 19,97% vốn hoá, thanh khoản chỉ 0,82%, mcap/TVL 0,003552; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 1,75-1,77 vì funding OKX +0,01%, OI 0,48 triệu, long vẫn trả tiền; lấy lại 1,79 kèm vol mình bỏ short.\n\nLưu hành 16,89/17,36 triệu, FDV 30 triệu, holders 7,68k ví, ae long vì TVL gấp 281 lần vốn hoá hay chờ thủng 1,72?",
+    "orbit_text": "TVL 8,21 tỷ mà vốn hoá $SSV chỉ 29,19 triệu, nay còn -6,89% về 1,72, ae thấy rẻ hay bẫy thanh khoản?\n\nCoinMarketCap ghi vol 5,84 triệu đô giảm 15,2%, bằng 19,97% vốn hoá, thanh khoản chỉ 0,82%, mcap/TVL 0,003552; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 1,75-1,77 vì funding OKX +0,01%, OI 0,48 triệu, long vẫn trả tiền; lấy lại 1,79 kèm vol mình bỏ short.\n\nLưu hành 16,89/17,36 triệu, FDV 30 triệu, holders 7,68k ví, ae long vì TVL gấp 281 lần vốn hoá hay chờ thủng 1,72?",
+    "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ssv-tvl-20261221-1635.png",
+    "square_url": "orbit-only",
+    "queued_at": "2026-12-21T09:34:55Z",
     "status": "pending"
   }
 ]
