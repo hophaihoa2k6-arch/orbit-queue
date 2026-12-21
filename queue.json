@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "strn-funding-20261221-0931",
-      "text": "Funding -0,216% mà $STRN vẫn -8,56% về 0,05734, short trả tiền cỡ này sao giá chưa bật ae?\n\nCoinMarketCap ghi vol 759,15 triệu đô, bằng 8.499,76% vốn hoá 8,88 triệu, 7 ngày -20,21%; chưa rõ tin kéo riêng.\n\nMình chưa long vội, chỉ canh long khi lấy lại 0,06 vì OI OKX 0,91 triệu, perp 0,05677 còn rẻ hơn spot; mất 0,0557 kèm vol mình bỏ ý long.\n\nLưu hành 155/1.000 triệu, FDV 57,34 triệu gấp 6,46 lần vốn hoá, holders 23,28k ví, ae long vì funding âm sâu hay chờ thủng đáy lịch sử 0,0536?",
-      "orbit_text": "Funding -0,216% mà $STRN vẫn -8,56% về 0,05734, short trả tiền cỡ này sao giá chưa bật ae?\n\nCoinMarketCap ghi vol 759,15 triệu đô, bằng 8.499,76% vốn hoá 8,88 triệu, 7 ngày -20,21%; chưa rõ tin kéo riêng.\n\nMình chưa long vội, chỉ canh long khi lấy lại 0,06 vì OI OKX 0,91 triệu, perp 0,05677 còn rẻ hơn spot; mất 0,0557 kèm vol mình bỏ ý long.\n\nLưu hành 155/1.000 triệu, FDV 57,34 triệu gấp 6,46 lần vốn hoá, holders 23,28k ví, ae long vì funding âm sâu hay chờ thủng đáy lịch sử 0,0536?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/strn-funding-20261221-0931.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-21T02:31:46Z",
-      "status": "pending"
-    },
-    {
       "id": "luna-wick-20261221-0953",
       "text": "Đáy lịch sử 0,0238 mới 05/12, đêm qua $LUNA vọt 0,0346 rồi nay còn 0,02953, clip Do Kwon viral kéo được cỡ này sao ae?\n\nCoinMarketCap ghi +7,77% 24h, vol 30,52 triệu đô tăng 2.375%, bằng 145,24% vốn hoá 20,96 triệu; chưa có tin chính thức.\n\nMình chưa đuổi long, chỉ canh khi lấy lại 0,031 vì funding OKX -0,036%, OI 0,70 triệu; mất 0,0283 kèm vol mình đứng ngoài.\n\nLưu hành 709,98/1.180 triệu, FDV 35,04 triệu, vẫn -99,84% từ đỉnh 18,87, chưa qua râu 0,0346 thì đuổi long là nộp tiền ae ạ!",
       "orbit_text": "Đáy lịch sử 0,0238 mới 05/12, đêm qua $LUNA vọt 0,0346 rồi nay còn 0,02953, clip Do Kwon viral kéo được cỡ này sao ae?\n\nCoinMarketCap ghi +7,77% 24h, vol 30,52 triệu đô tăng 2.375%, bằng 145,24% vốn hoá 20,96 triệu; chưa có tin chính thức.\n\nMình chưa đuổi long, chỉ canh khi lấy lại 0,031 vì funding OKX -0,036%, OI 0,70 triệu; mất 0,0283 kèm vol mình đứng ngoài.\n\nLưu hành 709,98/1.180 triệu, FDV 35,04 triệu, vẫn -99,84% từ đỉnh 18,87, chưa qua râu 0,0346 thì đuổi long là nộp tiền ae ạ!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/pha-pump-20261221-1127.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-21T04:29:25Z",
+      "status": "pending"
+    },
+    {
+      "id": "ondo-court-20261221-1142",
+      "text": "Mẹ nhà sáng lập thắng kiện ghế CEO, $ONDO -13,67% về 0,1888, tranh quyền kiểm soát mà token gánh hết sao ae?\n\nCoinMarketCap ghi vol 235,12 triệu đô tăng 281,1%, bằng 25,58% vốn hoá 919,36 triệu, đáy ngày 0,1823.\n\nMình chưa bắt đáy vội, chỉ canh long ngắn khi lấy lại 0,195 vì funding OKX -0,108%, OI 7,19 triệu, short trả rất đắt; mất 0,1816 mình bỏ.\n\nDi sản còn hoá đơn thuế khoảng 400 triệu đô hạn 2/2027, lưu hành 4,86/10 tỷ, ae long ép short hay chờ vụ kiện tiếp?",
+      "orbit_text": "Mẹ nhà sáng lập thắng kiện ghế CEO, $ONDO -13,67% về 0,1888, tranh quyền kiểm soát mà token gánh hết sao ae?\n\nCoinMarketCap ghi vol 235,12 triệu đô tăng 281,1%, bằng 25,58% vốn hoá 919,36 triệu, đáy ngày 0,1823.\n\nMình chưa bắt đáy vội, chỉ canh long ngắn khi lấy lại 0,195 vì funding OKX -0,108%, OI 7,19 triệu, short trả rất đắt; mất 0,1816 mình bỏ.\n\nDi sản còn hoá đơn thuế khoảng 400 triệu đô hạn 2/2027, lưu hành 4,86/10 tỷ, ae long ép short hay chờ vụ kiện tiếp?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ondo-court-20261221-1142.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-21T04:42:50Z",
       "status": "pending"
     }
   ]
