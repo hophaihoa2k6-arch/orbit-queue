@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "near-dump-20261222-1213",
-      "text": "Rơi một mạch từ 2,326 xuống 2,13, $NEAR -7,6% trong 24h chưa thấy nhịp hồi tử tế, đáy 2,133 giữ nổi không ae?\n\nCoinMarketCap ghi vol 230,16 triệu đô giảm 25,42%, bằng 8,15% vốn hoá 2,8 tỷ; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ lấy lại 2,18-2,20 giữ được mới long ngắn vì funding OKX -0,011%, OI 27,36 triệu, short đang trả tiền; thủng 2,12 kèm vol mình bỏ.\n\nLưu hành 1,31 tỷ, holders 17,56k ví, ae cược funding âm ép short cover hay chờ mất 2,12 short tiếp?",
-      "orbit_text": "Rơi một mạch từ 2,326 xuống 2,13, $NEAR -7,6% trong 24h chưa thấy nhịp hồi tử tế, đáy 2,133 giữ nổi không ae?\n\nCoinMarketCap ghi vol 230,16 triệu đô giảm 25,42%, bằng 8,15% vốn hoá 2,8 tỷ; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ lấy lại 2,18-2,20 giữ được mới long ngắn vì funding OKX -0,011%, OI 27,36 triệu, short đang trả tiền; thủng 2,12 kèm vol mình bỏ.\n\nLưu hành 1,31 tỷ, holders 17,56k ví, ae cược funding âm ép short cover hay chờ mất 2,12 short tiếp?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/near-dump-20261222-1213.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T05:14:00Z",
-      "status": "pending"
-    },
-    {
       "id": "gala-funding-20261222-1242",
       "text": "Bridge bị hack 4,5 triệu đô hôm 18/12, nay $GALA vẫn -7,12% về 0,0008456 sát đáy 0,00084, short còn đè nữa không ae?\n\nCoinMarketCap ghi vol 78,22 triệu đô tăng 87,11%, bằng 177,42% vốn hoá 44,23 triệu, holders 209,31k ví.\n\nMình chưa bắt đáy, chờ lấy lại 0,00087-0,00088 mới long ngắn vì funding OKX -0,046%, OI 0,84 triệu, short trả tiền khá gắt; thủng 0,00083 kèm vol mình bỏ.\n\nLưu hành 52,31 tỷ, FDV 44,23 triệu, vol gấp gần đôi vốn hoá mà giá vẫn cắm đầu thì ae cẩn thận râu hai chiều!",
       "orbit_text": "Bridge bị hack 4,5 triệu đô hôm 18/12, nay $GALA vẫn -7,12% về 0,0008456 sát đáy 0,00084, short còn đè nữa không ae?\n\nCoinMarketCap ghi vol 78,22 triệu đô tăng 87,11%, bằng 177,42% vốn hoá 44,23 triệu, holders 209,31k ví.\n\nMình chưa bắt đáy, chờ lấy lại 0,00087-0,00088 mới long ngắn vì funding OKX -0,046%, OI 0,84 triệu, short trả tiền khá gắt; thủng 0,00083 kèm vol mình bỏ.\n\nLưu hành 52,31 tỷ, FDV 44,23 triệu, vol gấp gần đôi vốn hoá mà giá vẫn cắm đầu thì ae cẩn thận râu hai chiều!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/bigtime-atl-20261222-1418.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-22T07:13:46Z",
+      "status": "pending"
+    },
+    {
+      "id": "ldo-tvl-20261222-1443",
+      "text": "TVL 14,31 tỷ đô mà $LDO chỉ còn vốn hoá 160,47 triệu, nay rơi -8,58% về 0,1950 sát đáy ngày ae?\n\nCoinMarketCap ghi vol 25,21 triệu đô giảm 8,62%, bằng 15,7% vốn hoá, thanh khoản 0,91%; chưa rõ tin xấu riêng kéo cú rơi.\n\nMình chưa bắt đáy dù funding OKX -0,047% short đang trả tiền, OI 1,65 triệu, chờ lấy lại 0,20-0,202 mới tính long ngắn; thủng 0,194 mình bỏ.\n\nLưu hành 822,92 triệu/1 tỷ, FDV 195,28 triệu, holders 85,4k ví, từ đỉnh 7,3 đô bay 97,33% thì ae short tiếp hay chờ squeeze?",
+      "orbit_text": "TVL 14,31 tỷ đô mà $LDO chỉ còn vốn hoá 160,47 triệu, nay rơi -8,58% về 0,1950 sát đáy ngày ae?\n\nCoinMarketCap ghi vol 25,21 triệu đô giảm 8,62%, bằng 15,7% vốn hoá, thanh khoản 0,91%; chưa rõ tin xấu riêng kéo cú rơi.\n\nMình chưa bắt đáy dù funding OKX -0,047% short đang trả tiền, OI 1,65 triệu, chờ lấy lại 0,20-0,202 mới tính long ngắn; thủng 0,194 mình bỏ.\n\nLưu hành 822,92 triệu/1 tỷ, FDV 195,28 triệu, holders 85,4k ví, từ đỉnh 7,3 đô bay 97,33% thì ae short tiếp hay chờ squeeze?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ldo-tvl-20261222-1443.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-22T07:43:46Z",
       "status": "pending"
     }
   ]
