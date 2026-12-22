@@ -1,15 +1,6 @@
 {
  "jobs": [
   {
-   "id": "zec-dump-20261222-0912",
-   "text": "Long cháy 2,4 triệu đô/24h mà short chỉ 194k, $ZEC -8,29% về 606,99 sát đáy 605,01 thì bắt đáy nổi không ae?\n\nCoinMarketCap ghi vol 373,23 triệu đô giảm 13,14%, bằng 3,6% vốn hoá 10,33 tỷ, FDV 12,74 tỷ; ZEC rơi sâu hơn thị trường.\n\nMình chưa bắt đáy, chờ lấy lại 625-630 giữ được mới long ngắn vì funding OKX +0,0047%, OI 106,72 triệu; mất 600 kèm vol mình bỏ.\n\nLưu hành 17,02/21 triệu, 30 ngày -22,06% theo CoinGecko, ae chờ thủng 600 short tiếp hay cược quét long xong sẽ bật?",
-   "orbit_text": "Long cháy 2,4 triệu đô/24h mà short chỉ 194k, $ZEC -8,29% về 606,99 sát đáy 605,01 thì bắt đáy nổi không ae?\n\nCoinMarketCap ghi vol 373,23 triệu đô giảm 13,14%, bằng 3,6% vốn hoá 10,33 tỷ, FDV 12,74 tỷ; ZEC rơi sâu hơn thị trường.\n\nMình chưa bắt đáy, chờ lấy lại 625-630 giữ được mới long ngắn vì funding OKX +0,0047%, OI 106,72 triệu; mất 600 kèm vol mình bỏ.\n\nLưu hành 17,02/21 triệu, 30 ngày -22,06% theo CoinGecko, ae chờ thủng 600 short tiếp hay cược quét long xong sẽ bật?",
-   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zec-dump-20261222-0912.png",
-   "square_url": "orbit-only",
-   "queued_at": "2026-12-22T02:13:37Z",
-   "status": "pending"
-  },
-  {
    "id": "edge-pump-20261222-0935",
    "text": "Thanh khoản chỉ 0,95% vốn hoá mà $EDGE +20,87% lên 0,2454 sát đỉnh ngày, kéo không tin riêng thì ai đang đỡ giá ae?\n\nCoinMarketCap ghi vol 5,3 triệu đô tăng 127,7%, bằng 6,1% vốn hoá 85,92 triệu; chưa rõ tin kéo riêng.\n\nMình không đuổi long sát 0,247, chờ hồi 0,238-0,24 giữ được mới long ngắn vì funding OKX +0,005%, OI 2,23 triệu; mất 0,232 mình bỏ.\n\nLưu hành 350/1.000 triệu, FDV 245,48 triệu gấp 2,86 lần vốn hoá, holders 16,6k ví, đuổi đỉnh thanh khoản mỏng là dễ ăn râu ae ạ!",
    "orbit_text": "Thanh khoản chỉ 0,95% vốn hoá mà $EDGE +20,87% lên 0,2454 sát đỉnh ngày, kéo không tin riêng thì ai đang đỡ giá ae?\n\nCoinMarketCap ghi vol 5,3 triệu đô tăng 127,7%, bằng 6,1% vốn hoá 85,92 triệu; chưa rõ tin kéo riêng.\n\nMình không đuổi long sát 0,247, chờ hồi 0,238-0,24 giữ được mới long ngắn vì funding OKX +0,005%, OI 2,23 triệu; mất 0,232 mình bỏ.\n\nLưu hành 350/1.000 triệu, FDV 245,48 triệu gấp 2,86 lần vốn hoá, holders 16,6k ví, đuổi đỉnh thanh khoản mỏng là dễ ăn râu ae ạ!",
@@ -43,6 +34,15 @@
    "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/cnpy-dump-20261222-1103.png",
    "square_url": "orbit-only",
    "queued_at": "2026-12-22T04:03:43Z",
+   "status": "pending"
+  },
+  {
+   "id": "blend-funding-20261222-1126",
+   "text": "Funding -0,165% mà $BLEND vẫn +10,64% lên 0,03930, short đang trả phí để giữ lệnh ngược sóng à ae?\n\nCoinMarketCap ghi vol 6,7 triệu đô tăng 230,8%, bằng 84,79% vốn hoá 7,86 triệu, FDV 39,3 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long squeeze khi còn trên 0,0370 vì OI OKX chỉ 0,15 triệu, short mỏng dễ bị ép; thủng 0,0370 kèm vol mình bỏ long.\n\nLưu hành 200/1.000 triệu, holders mới 8,05k ví, ae long theo funding âm hay chờ giá nguội dưới 0,0380?",
+   "orbit_text": "Funding -0,165% mà $BLEND vẫn +10,64% lên 0,03930, short đang trả phí để giữ lệnh ngược sóng à ae?\n\nCoinMarketCap ghi vol 6,7 triệu đô tăng 230,8%, bằng 84,79% vốn hoá 7,86 triệu, FDV 39,3 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long squeeze khi còn trên 0,0370 vì OI OKX chỉ 0,15 triệu, short mỏng dễ bị ép; thủng 0,0370 kèm vol mình bỏ long.\n\nLưu hành 200/1.000 triệu, holders mới 8,05k ví, ae long theo funding âm hay chờ giá nguội dưới 0,0380?",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/blend-funding-20261222-1126.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T04:27:14Z",
    "status": "pending"
   }
  ]
