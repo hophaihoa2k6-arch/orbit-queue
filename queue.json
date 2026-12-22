@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ub-unlock-20261222-1712",
-      "text": "Unlock mỗi tháng 312,5 triệu coin, khoảng 22,5 triệu đô, mà vol ngày $UB chỉ 3,08 triệu, long đỡ kiểu gì ae?\n\nCoinMarketCap ghi $UB -9,89% về 0,07188, vốn hoá 179,71 triệu, FDV 718,84 triệu, lưu hành 2,5/10 tỷ; Tokenomist ghi đợt 12/12 unlock 312,5 triệu, bằng 12,5% lưu hành.\n\nMình nghiêng short chừng nào chưa lấy lại 0,076, vì cung mới gấp 7,3 lần vol ngày; qua mốc đó mình bỏ kèo.\n\nFunding +0,005%, OI 0,37 triệu mà giá cứ trượt, xả thật hay rũ hàng ae!",
-      "orbit_text": "Unlock mỗi tháng 312,5 triệu coin, khoảng 22,5 triệu đô, mà vol ngày $UB chỉ 3,08 triệu, long đỡ kiểu gì ae?\n\nCoinMarketCap ghi $UB -9,89% về 0,07188, vốn hoá 179,71 triệu, FDV 718,84 triệu, lưu hành 2,5/10 tỷ; Tokenomist ghi đợt 12/12 unlock 312,5 triệu, bằng 12,5% lưu hành.\n\nMình nghiêng short chừng nào chưa lấy lại 0,076, vì cung mới gấp 7,3 lần vol ngày; qua mốc đó mình bỏ kèo.\n\nFunding +0,005%, OI 0,37 triệu mà giá cứ trượt, xả thật hay rũ hàng ae!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ub-unlock-20261222-1712.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T10:08:05Z",
-      "status": "pending"
-    },
-    {
       "id": "mmt-squeeze-20261222-1735",
       "text": "Short đang trả funding -0,0515% mà $MMT vẫn -15,81% về 0,1321, đông short thế này có dễ bị squeeze ngược không ae?\n\nCoinMarketCap ghi vol 57,32 triệu đô giảm 19,62%, bằng 212,83% vốn hoá 26,96 triệu, FDV 132,27 triệu, lưu hành 204,09/1.000 triệu.\n\nMình chưa short đuổi sát đáy 0,1276, chờ hồi 0,138-0,14 bị từ chối mới short ngắn vì OI OKX còn 3,09 triệu; lấy lại 0,145 giữ được mình bỏ kèo.\n\nThanh khoản chỉ 0,66% vốn hoá, ae cược short đông sẽ bị quét lên hay giá còn thủng 0,1276 nữa?",
       "orbit_text": "Short đang trả funding -0,0515% mà $MMT vẫn -15,81% về 0,1321, đông short thế này có dễ bị squeeze ngược không ae?\n\nCoinMarketCap ghi vol 57,32 triệu đô giảm 19,62%, bằng 212,83% vốn hoá 26,96 triệu, FDV 132,27 triệu, lưu hành 204,09/1.000 triệu.\n\nMình chưa short đuổi sát đáy 0,1276, chờ hồi 0,138-0,14 bị từ chối mới short ngắn vì OI OKX còn 3,09 triệu; lấy lại 0,145 giữ được mình bỏ kèo.\n\nThanh khoản chỉ 0,66% vốn hoá, ae cược short đông sẽ bị quét lên hay giá còn thủng 0,1276 nữa?",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/arb-return-20261222-1902.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-22T12:03:05Z",
+      "status": "pending"
+    },
+    {
+      "id": "gala-bridge-20261222-1927",
+      "text": "Mint trái phép gần 188 tỷ $GALA qua cầu nối, cả chuỗi bị đóng băng luôn!\n\nCoinMarketCap ghi $GALA còn 0,0008390, giảm 7,8% trong 24h, vol 75,21 triệu đô tăng 76,92%, bằng 171,35% vốn hoá 43,89 triệu; CryptoSlate nói vụ việc rút khoảng 5,8 triệu đô.\n\nMình chưa long bắt đáy vì funding OKX -0,031%, short vẫn đông mà OI chỉ 0,82 triệu; mình chờ hồi 0,00086-0,00088 để short tiếp, đóng trên 0,00090 mình bỏ.\n\nLưu hành 52,31 tỷ, holders 209,32k ví, bắt đáy lúc cầu nối chưa mở lại là liều!",
+      "orbit_text": "Mint trái phép gần 188 tỷ $GALA qua cầu nối, cả chuỗi bị đóng băng luôn!\n\nCoinMarketCap ghi $GALA còn 0,0008390, giảm 7,8% trong 24h, vol 75,21 triệu đô tăng 76,92%, bằng 171,35% vốn hoá 43,89 triệu; CryptoSlate nói vụ việc rút khoảng 5,8 triệu đô.\n\nMình chưa long bắt đáy vì funding OKX -0,031%, short vẫn đông mà OI chỉ 0,82 triệu; mình chờ hồi 0,00086-0,00088 để short tiếp, đóng trên 0,00090 mình bỏ.\n\nLưu hành 52,31 tỷ, holders 209,32k ví, bắt đáy lúc cầu nối chưa mở lại là liều!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/gala-bridge-20261222-1927.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-22T12:27:05Z",
       "status": "pending"
     }
   ]
