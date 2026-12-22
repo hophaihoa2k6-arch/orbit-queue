@@ -1,15 +1,6 @@
 {
  "jobs": [
   {
-   "id": "wlfi-atl-20261222-0835",
-   "text": "Đáy lịch sử 0,006056 mới 16/12, nay $WLFI lại -9,76% về 0,006017 thủng cả đáy đó, ai còn dám bắt ae?\n\nCoinMarketCap ghi vol 19,65 triệu đô giảm 24,77%, bằng 12,13% vốn hoá 160,51 triệu, FDV 601,78 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,00615-0,00625 vì funding OKX +0,002%, OI 3,11 triệu, long chưa bị ép; lấy lại 0,00635 kèm vol mình bỏ short.\n\nLưu hành 26,67/100 tỷ, holders 154,69k ví, vẫn -98,16% từ đỉnh 0,3313, ae long vì sát đáy lịch sử hay chờ xả cạn?",
-   "orbit_text": "Đáy lịch sử 0,006056 mới 16/12, nay $WLFI lại -9,76% về 0,006017 thủng cả đáy đó, ai còn dám bắt ae?\n\nCoinMarketCap ghi vol 19,65 triệu đô giảm 24,77%, bằng 12,13% vốn hoá 160,51 triệu, FDV 601,78 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,00615-0,00625 vì funding OKX +0,002%, OI 3,11 triệu, long chưa bị ép; lấy lại 0,00635 kèm vol mình bỏ short.\n\nLưu hành 26,67/100 tỷ, holders 154,69k ví, vẫn -98,16% từ đỉnh 0,3313, ae long vì sát đáy lịch sử hay chờ xả cạn?",
-   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/wlfi-atl-20261222-0835.png",
-   "square_url": "orbit-only",
-   "queued_at": "2026-12-22T01:31:59Z",
-   "status": "pending"
-  },
-  {
    "id": "fogo-vol-20261222-0855",
    "text": "Vốn hoá 7,23 triệu mà vol một ngày 10,54 triệu, $FOGO +10,63% lên 0,001309 kiểu này long còn chen được không ae?\n\nCoinMarketCap ghi vol tăng 234,5%, bằng 141,97% vốn hoá, FDV 12,93 triệu; chưa rõ tin kéo riêng.\n\nMình không đuổi long sát đỉnh ngày 0,001354, chờ hồi 0,00125-0,00127 giữ được mới long ngắn vì funding OKX +0,005%, OI chỉ 0,37 triệu; mất 0,00122 mình bỏ.\n\nLưu hành 5,52/9,87 tỷ, vẫn -97,91% từ đỉnh 0,062549, vol gấp rưỡi vốn hoá thì đừng gồng short ngược sóng ae ạ!",
    "orbit_text": "Vốn hoá 7,23 triệu mà vol một ngày 10,54 triệu, $FOGO +10,63% lên 0,001309 kiểu này long còn chen được không ae?\n\nCoinMarketCap ghi vol tăng 234,5%, bằng 141,97% vốn hoá, FDV 12,93 triệu; chưa rõ tin kéo riêng.\n\nMình không đuổi long sát đỉnh ngày 0,001354, chờ hồi 0,00125-0,00127 giữ được mới long ngắn vì funding OKX +0,005%, OI chỉ 0,37 triệu; mất 0,00122 mình bỏ.\n\nLưu hành 5,52/9,87 tỷ, vẫn -97,91% từ đỉnh 0,062549, vol gấp rưỡi vốn hoá thì đừng gồng short ngược sóng ae ạ!",
@@ -43,6 +34,15 @@
    "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/cc-usdc-20261222-1023.png",
    "square_url": "orbit-only",
    "queued_at": "2026-12-22T03:25:20Z",
+   "status": "pending"
+  },
+  {
+   "id": "grvt-funding-20261222-1045",
+   "text": "Funding long trả +0,029% mà $GRVT vẫn +8,75% lên 0,1277, long chen nhau thế này còn thơm không ae?\n\nCoinMarketCap ghi vol 6,1 triệu đô tăng 11,83%, bằng 41,43% vốn hoá 14,6 triệu, thanh khoản 3,47%; chưa rõ tin kéo.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,124-0,125 giữ được mới long ngắn vì OI OKX 2,22 triệu, funding cao dễ bị quét; mất 0,122 mình bỏ.\n\nLưu hành 114,31/1.000 triệu, FDV 127,74 triệu gấp 8,75 lần vốn hoá, holders 31,26k ví, đuổi đỉnh lúc funding căng dễ ăn râu ae ạ!",
+   "orbit_text": "Funding long trả +0,029% mà $GRVT vẫn +8,75% lên 0,1277, long chen nhau thế này còn thơm không ae?\n\nCoinMarketCap ghi vol 6,1 triệu đô tăng 11,83%, bằng 41,43% vốn hoá 14,6 triệu, thanh khoản 3,47%; chưa rõ tin kéo.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,124-0,125 giữ được mới long ngắn vì OI OKX 2,22 triệu, funding cao dễ bị quét; mất 0,122 mình bỏ.\n\nLưu hành 114,31/1.000 triệu, FDV 127,74 triệu gấp 8,75 lần vốn hoá, holders 31,26k ví, đuổi đỉnh lúc funding căng dễ ăn râu ae ạ!",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/grvt-funding-20261222-1045.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T03:46:23Z",
    "status": "pending"
   }
  ]
