@@ -1,15 +1,6 @@
 {
  "jobs": [
   {
-   "id": "fogo-vol-20261222-0855",
-   "text": "Vốn hoá 7,23 triệu mà vol một ngày 10,54 triệu, $FOGO +10,63% lên 0,001309 kiểu này long còn chen được không ae?\n\nCoinMarketCap ghi vol tăng 234,5%, bằng 141,97% vốn hoá, FDV 12,93 triệu; chưa rõ tin kéo riêng.\n\nMình không đuổi long sát đỉnh ngày 0,001354, chờ hồi 0,00125-0,00127 giữ được mới long ngắn vì funding OKX +0,005%, OI chỉ 0,37 triệu; mất 0,00122 mình bỏ.\n\nLưu hành 5,52/9,87 tỷ, vẫn -97,91% từ đỉnh 0,062549, vol gấp rưỡi vốn hoá thì đừng gồng short ngược sóng ae ạ!",
-   "orbit_text": "Vốn hoá 7,23 triệu mà vol một ngày 10,54 triệu, $FOGO +10,63% lên 0,001309 kiểu này long còn chen được không ae?\n\nCoinMarketCap ghi vol tăng 234,5%, bằng 141,97% vốn hoá, FDV 12,93 triệu; chưa rõ tin kéo riêng.\n\nMình không đuổi long sát đỉnh ngày 0,001354, chờ hồi 0,00125-0,00127 giữ được mới long ngắn vì funding OKX +0,005%, OI chỉ 0,37 triệu; mất 0,00122 mình bỏ.\n\nLưu hành 5,52/9,87 tỷ, vẫn -97,91% từ đỉnh 0,062549, vol gấp rưỡi vốn hoá thì đừng gồng short ngược sóng ae ạ!",
-   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/fogo-vol-20261222-0855.png",
-   "square_url": "orbit-only",
-   "queued_at": "2026-12-22T01:56:55Z",
-   "status": "pending"
-  },
-  {
    "id": "zec-dump-20261222-0912",
    "text": "Long cháy 2,4 triệu đô/24h mà short chỉ 194k, $ZEC -8,29% về 606,99 sát đáy 605,01 thì bắt đáy nổi không ae?\n\nCoinMarketCap ghi vol 373,23 triệu đô giảm 13,14%, bằng 3,6% vốn hoá 10,33 tỷ, FDV 12,74 tỷ; ZEC rơi sâu hơn thị trường.\n\nMình chưa bắt đáy, chờ lấy lại 625-630 giữ được mới long ngắn vì funding OKX +0,0047%, OI 106,72 triệu; mất 600 kèm vol mình bỏ.\n\nLưu hành 17,02/21 triệu, 30 ngày -22,06% theo CoinGecko, ae chờ thủng 600 short tiếp hay cược quét long xong sẽ bật?",
    "orbit_text": "Long cháy 2,4 triệu đô/24h mà short chỉ 194k, $ZEC -8,29% về 606,99 sát đáy 605,01 thì bắt đáy nổi không ae?\n\nCoinMarketCap ghi vol 373,23 triệu đô giảm 13,14%, bằng 3,6% vốn hoá 10,33 tỷ, FDV 12,74 tỷ; ZEC rơi sâu hơn thị trường.\n\nMình chưa bắt đáy, chờ lấy lại 625-630 giữ được mới long ngắn vì funding OKX +0,0047%, OI 106,72 triệu; mất 600 kèm vol mình bỏ.\n\nLưu hành 17,02/21 triệu, 30 ngày -22,06% theo CoinGecko, ae chờ thủng 600 short tiếp hay cược quét long xong sẽ bật?",
@@ -43,6 +34,15 @@
    "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/grvt-funding-20261222-1045.png",
    "square_url": "orbit-only",
    "queued_at": "2026-12-22T03:46:23Z",
+   "status": "pending"
+  },
+  {
+   "id": "cnpy-dump-20261222-1103",
+   "text": "30 ngày mất gần 60%, nay $CNPY lại rơi -13,61% về 0,03804, đáy này còn đáy nữa không ae?\n\nCoinMarketCap ghi vol 2,68 triệu đô giảm 21,56% nhưng vẫn bằng 105,24% vốn hoá 2,55 triệu, thanh khoản 35,02%; chưa rõ tin riêng.\n\nMình chưa long, chờ short hồi 0,0395-0,0400 vì funding OKX +0,005%, OI chỉ 0,26 triệu, đáy ngày 0,03545 chưa xa; đóng trên 0,0410 mình bỏ short.\n\nLưu hành 67,12/264,79 triệu, FDV 21,3 triệu gấp 8,35 lần vốn hoá, holders 14,72k ví, ae dám bắt dao lúc này không?",
+   "orbit_text": "30 ngày mất gần 60%, nay $CNPY lại rơi -13,61% về 0,03804, đáy này còn đáy nữa không ae?\n\nCoinMarketCap ghi vol 2,68 triệu đô giảm 21,56% nhưng vẫn bằng 105,24% vốn hoá 2,55 triệu, thanh khoản 35,02%; chưa rõ tin riêng.\n\nMình chưa long, chờ short hồi 0,0395-0,0400 vì funding OKX +0,005%, OI chỉ 0,26 triệu, đáy ngày 0,03545 chưa xa; đóng trên 0,0410 mình bỏ short.\n\nLưu hành 67,12/264,79 triệu, FDV 21,3 triệu gấp 8,35 lần vốn hoá, holders 14,72k ví, ae dám bắt dao lúc này không?",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/cnpy-dump-20261222-1103.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T04:03:43Z",
    "status": "pending"
   }
  ]
