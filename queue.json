@@ -44,6 +44,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-22T11:46:53Z",
       "status": "pending"
+    },
+    {
+      "id": "arb-return-20261222-1902",
+      "text": "74,56 triệu $ARB đóng băng vừa được trả lại hôm 21/12 mà giá vẫn -4,94% về 0,1007, tin tốt sao giá không ngóc lên ae?\n\nCoinMarketCap ghi vol 83,94 triệu đô giảm 15,55%, bằng 11,53% vốn hoá 725,7 triệu, lưu hành 7,2/10 tỷ token.\n\nMình không đuổi short sát đáy 0,1005 vì funding OKX -0,0066%, short đang trả long, OI 7,98 triệu; giữ được 0,1005 mình mới long ngắn, mất 0,0998 mình bỏ.\n\nFDV 1 tỷ đô gấp 1,38 lần vốn hoá, ae thấy vùng 0,10 là đáy để gom dần hay còn một nhịp quét nữa?",
+      "orbit_text": "74,56 triệu $ARB đóng băng vừa được trả lại hôm 21/12 mà giá vẫn -4,94% về 0,1007, tin tốt sao giá không ngóc lên ae?\n\nCoinMarketCap ghi vol 83,94 triệu đô giảm 15,55%, bằng 11,53% vốn hoá 725,7 triệu, lưu hành 7,2/10 tỷ token.\n\nMình không đuổi short sát đáy 0,1005 vì funding OKX -0,0066%, short đang trả long, OI 7,98 triệu; giữ được 0,1005 mình mới long ngắn, mất 0,0998 mình bỏ.\n\nFDV 1 tỷ đô gấp 1,38 lần vốn hoá, ae thấy vùng 0,10 là đáy để gom dần hay còn một nhịp quét nữa?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/arb-return-20261222-1902.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-22T12:03:05Z",
+      "status": "pending"
     }
   ]
 }
