@@ -1,24 +1,6 @@
 {
  "jobs": [
   {
-   "id": "recall-winddown-20261222-1605",
-   "text": "Dự án đóng cửa, app read-only từ 30/11 mà $RECALL +10,51% lên 0,01492, long vì burn hay thanh khoản mỏng ae?\n\nCoinMarketCap ghi vol 604,86k đô tăng 54,89%, bằng 19,71% vốn hoá 3,04 triệu, thanh khoản 0,07%; foundation đốt 358,6 triệu, không buyback, holder không được chia.\n\nMình không đuổi long, canh short hồi 0,0155-0,0158 vì funding OKX +0,0078%, OI 0,12 triệu; vượt 0,01584 kèm vol mình bỏ.\n\nLưu hành 203,96 triệu, -98,22% từ đỉnh 0,8448, ae cược squeeze hay chờ xả về đáy 0,0133?",
-   "orbit_text": "Dự án đóng cửa, app read-only từ 30/11 mà $RECALL +10,51% lên 0,01492, long vì burn hay thanh khoản mỏng ae?\n\nCoinMarketCap ghi vol 604,86k đô tăng 54,89%, bằng 19,71% vốn hoá 3,04 triệu, thanh khoản 0,07%; foundation đốt 358,6 triệu, không buyback, holder không được chia.\n\nMình không đuổi long, canh short hồi 0,0155-0,0158 vì funding OKX +0,0078%, OI 0,12 triệu; vượt 0,01584 kèm vol mình bỏ.\n\nLưu hành 203,96 triệu, -98,22% từ đỉnh 0,8448, ae cược squeeze hay chờ xả về đáy 0,0133?",
-   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/recall-winddown-20261222-1605.png",
-   "square_url": "orbit-only",
-   "queued_at": "2026-12-22T09:03:11Z",
-   "status": "pending"
-  },
-  {
-   "id": "la-squeeze-20261222-1623",
-   "text": "Funding âm -0,042% mà $LA vẫn +8,61% lên 0,03176, short đang trả tiền cho long mà giá không chịu xuống ae ạ!\n\nCoinMarketCap ghi vol 5,64 triệu đô tăng 172,2%, bằng 53,92% vốn hoá 10,42 triệu, FDV 31,76 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi hồi 0,0308-0,0311 giữ được, vì OI OKX 0,47 triệu còn nhỏ, squeeze chưa hết; mất 0,0302 kèm vol mình bỏ long.\n\nLưu hành 328,28 triệu/1 tỷ, holders chỉ 4,23k ví, thanh khoản mỏng kiểu này short ngược funding dễ bị quét lắm ae!",
-   "orbit_text": "Funding âm -0,042% mà $LA vẫn +8,61% lên 0,03176, short đang trả tiền cho long mà giá không chịu xuống ae ạ!\n\nCoinMarketCap ghi vol 5,64 triệu đô tăng 172,2%, bằng 53,92% vốn hoá 10,42 triệu, FDV 31,76 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi hồi 0,0308-0,0311 giữ được, vì OI OKX 0,47 triệu còn nhỏ, squeeze chưa hết; mất 0,0302 kèm vol mình bỏ long.\n\nLưu hành 328,28 triệu/1 tỷ, holders chỉ 4,23k ví, thanh khoản mỏng kiểu này short ngược funding dễ bị quét lắm ae!",
-   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/la-squeeze-20261222-1623.png",
-   "square_url": "orbit-only",
-   "queued_at": "2026-12-22T09:23:01Z",
-   "status": "pending"
-  },
-  {
    "id": "wld-funding-20261222-1643",
    "text": "Đáy lịch sử 0,1761 mới 5/12, nay $WLD đã +6,79% lên 0,2552, cách đáy 44,83% mà short vẫn chưa chịu rút ae?\n\nCoinMarketCap ghi vol 151,12 triệu tăng 8,84%, vốn hoá 980,75 triệu, FDV 2,56 tỷ; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi hồi giữ 0,248-0,250 vì funding OKX -0,031%, OI 19,43 triệu, short trả tiền nuôi squeeze; mất 0,242 mình bỏ long.\n\nLưu hành 3,84/10 tỷ, holders 1,33 triệu ví, vẫn -97,84% từ đỉnh 11,82, ae ép short tiếp hay chờ chốt quanh đỉnh ngày 0,2592?",
    "orbit_text": "Đáy lịch sử 0,1761 mới 5/12, nay $WLD đã +6,79% lên 0,2552, cách đáy 44,83% mà short vẫn chưa chịu rút ae?\n\nCoinMarketCap ghi vol 151,12 triệu tăng 8,84%, vốn hoá 980,75 triệu, FDV 2,56 tỷ; chưa rõ tin kéo riêng.\n\nMình nghiêng long ngắn khi hồi giữ 0,248-0,250 vì funding OKX -0,031%, OI 19,43 triệu, short trả tiền nuôi squeeze; mất 0,242 mình bỏ long.\n\nLưu hành 3,84/10 tỷ, holders 1,33 triệu ví, vẫn -97,84% từ đỉnh 11,82, ae ép short tiếp hay chờ chốt quanh đỉnh ngày 0,2592?",
@@ -52,6 +34,15 @@
    "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/imx-atl-20261222-1802.png",
    "square_url": "orbit-only",
    "queued_at": "2026-12-22T11:02:49Z",
+   "status": "pending"
+  },
+  {
+   "id": "scr-migration-20261222-1832",
+   "text": "Chain sắp bỏ DeFi, $SCR lại +7,42% lên 0,01663, mua vì chuyển nhà hay vốn hoá chỉ 3,16 triệu ae?\n\nCoinMarketCap ghi vol 1,29 triệu tăng 121%, bằng 40,8% vốn hoá, FDV 16,63 triệu; Scroll chuyển token sang Ethereum 1:1, sàn mục tiêu xong 31/12, DeFi rút trước 1/1/2027.\n\nMình không đuổi sát đỉnh 0,01687, chờ hồi 0,0160-0,0162 giữ được mới mua ngắn, lưu hành 190/1.000 triệu; mất 0,0158 mình bỏ.\n\nVẫn -98,85% từ đỉnh 1,45, ae cược chuyển nhà cứu được $SCR hay chỉ sóng vol trên vốn hoá mỏng?",
+   "orbit_text": "Chain sắp bỏ DeFi, $SCR lại +7,42% lên 0,01663, mua vì chuyển nhà hay vốn hoá chỉ 3,16 triệu ae?\n\nCoinMarketCap ghi vol 1,29 triệu tăng 121%, bằng 40,8% vốn hoá, FDV 16,63 triệu; Scroll chuyển token sang Ethereum 1:1, sàn mục tiêu xong 31/12, DeFi rút trước 1/1/2027.\n\nMình không đuổi sát đỉnh 0,01687, chờ hồi 0,0160-0,0162 giữ được mới mua ngắn, lưu hành 190/1.000 triệu; mất 0,0158 mình bỏ.\n\nVẫn -98,85% từ đỉnh 1,45, ae cược chuyển nhà cứu được $SCR hay chỉ sóng vol trên vốn hoá mỏng?",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/scr-migration-20261222-1832.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T11:32:14Z",
    "status": "pending"
   }
  ]
