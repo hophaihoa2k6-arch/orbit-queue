@@ -1,15 +1,6 @@
 {
  "jobs": [
   {
-   "id": "cc-usdc-20261222-1023",
-   "text": "USDC native mới lên mạng 18/12, $CC đã +8,31% lên 0,08231 phá đỉnh ngày 0,08154, tiền tổ chức vào thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 12,72 triệu đô tăng 100,5%, chỉ bằng 0,3856% vốn hoá 3,28 tỷ, FDV 3,28 tỷ.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,080-0,081 giữ được mới long ngắn vì funding OKX -0,005%, OI 2,74 triệu, short đang trả tiền; mất 0,0785 mình bỏ.\n\nLưu hành đủ 40,26 tỷ, vẫn -57,91% từ đỉnh 0,1943, ae long theo câu chuyện tổ chức hay chờ vol dày hơn mới vào?",
-   "orbit_text": "USDC native mới lên mạng 18/12, $CC đã +8,31% lên 0,08231 phá đỉnh ngày 0,08154, tiền tổ chức vào thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 12,72 triệu đô tăng 100,5%, chỉ bằng 0,3856% vốn hoá 3,28 tỷ, FDV 3,28 tỷ.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,080-0,081 giữ được mới long ngắn vì funding OKX -0,005%, OI 2,74 triệu, short đang trả tiền; mất 0,0785 mình bỏ.\n\nLưu hành đủ 40,26 tỷ, vẫn -57,91% từ đỉnh 0,1943, ae long theo câu chuyện tổ chức hay chờ vol dày hơn mới vào?",
-   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/cc-usdc-20261222-1023.png",
-   "square_url": "orbit-only",
-   "queued_at": "2026-12-22T03:25:20Z",
-   "status": "pending"
-  },
-  {
    "id": "grvt-funding-20261222-1045",
    "text": "Funding long trả +0,029% mà $GRVT vẫn +8,75% lên 0,1277, long chen nhau thế này còn thơm không ae?\n\nCoinMarketCap ghi vol 6,1 triệu đô tăng 11,83%, bằng 41,43% vốn hoá 14,6 triệu, thanh khoản 3,47%; chưa rõ tin kéo.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,124-0,125 giữ được mới long ngắn vì OI OKX 2,22 triệu, funding cao dễ bị quét; mất 0,122 mình bỏ.\n\nLưu hành 114,31/1.000 triệu, FDV 127,74 triệu gấp 8,75 lần vốn hoá, holders 31,26k ví, đuổi đỉnh lúc funding căng dễ ăn râu ae ạ!",
    "orbit_text": "Funding long trả +0,029% mà $GRVT vẫn +8,75% lên 0,1277, long chen nhau thế này còn thơm không ae?\n\nCoinMarketCap ghi vol 6,1 triệu đô tăng 11,83%, bằng 41,43% vốn hoá 14,6 triệu, thanh khoản 3,47%; chưa rõ tin kéo.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,124-0,125 giữ được mới long ngắn vì OI OKX 2,22 triệu, funding cao dễ bị quét; mất 0,122 mình bỏ.\n\nLưu hành 114,31/1.000 triệu, FDV 127,74 triệu gấp 8,75 lần vốn hoá, holders 31,26k ví, đuổi đỉnh lúc funding căng dễ ăn râu ae ạ!",
@@ -52,6 +43,15 @@
    "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/near-dump-20261222-1213.png",
    "square_url": "orbit-only",
    "queued_at": "2026-12-22T05:14:00Z",
+   "status": "pending"
+  },
+  {
+   "id": "gala-funding-20261222-1242",
+   "text": "Bridge bị hack 4,5 triệu đô hôm 18/12, nay $GALA vẫn -7,12% về 0,0008456 sát đáy 0,00084, short còn đè nữa không ae?\n\nCoinMarketCap ghi vol 78,22 triệu đô tăng 87,11%, bằng 177,42% vốn hoá 44,23 triệu, holders 209,31k ví.\n\nMình chưa bắt đáy, chờ lấy lại 0,00087-0,00088 mới long ngắn vì funding OKX -0,046%, OI 0,84 triệu, short trả tiền khá gắt; thủng 0,00083 kèm vol mình bỏ.\n\nLưu hành 52,31 tỷ, FDV 44,23 triệu, vol gấp gần đôi vốn hoá mà giá vẫn cắm đầu thì ae cẩn thận râu hai chiều!",
+   "orbit_text": "Bridge bị hack 4,5 triệu đô hôm 18/12, nay $GALA vẫn -7,12% về 0,0008456 sát đáy 0,00084, short còn đè nữa không ae?\n\nCoinMarketCap ghi vol 78,22 triệu đô tăng 87,11%, bằng 177,42% vốn hoá 44,23 triệu, holders 209,31k ví.\n\nMình chưa bắt đáy, chờ lấy lại 0,00087-0,00088 mới long ngắn vì funding OKX -0,046%, OI 0,84 triệu, short trả tiền khá gắt; thủng 0,00083 kèm vol mình bỏ.\n\nLưu hành 52,31 tỷ, FDV 44,23 triệu, vol gấp gần đôi vốn hoá mà giá vẫn cắm đầu thì ae cẩn thận râu hai chiều!",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/gala-funding-20261222-1242.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T05:44:12Z",
    "status": "pending"
   }
  ]
