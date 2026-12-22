@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ldo-tvl-20261222-1443",
-      "text": "TVL 14,31 tỷ đô mà $LDO chỉ còn vốn hoá 160,47 triệu, nay rơi -8,58% về 0,1950 sát đáy ngày ae?\n\nCoinMarketCap ghi vol 25,21 triệu đô giảm 8,62%, bằng 15,7% vốn hoá, thanh khoản 0,91%; chưa rõ tin xấu riêng kéo cú rơi.\n\nMình chưa bắt đáy dù funding OKX -0,047% short đang trả tiền, OI 1,65 triệu, chờ lấy lại 0,20-0,202 mới tính long ngắn; thủng 0,194 mình bỏ.\n\nLưu hành 822,92 triệu/1 tỷ, FDV 195,28 triệu, holders 85,4k ví, từ đỉnh 7,3 đô bay 97,33% thì ae short tiếp hay chờ squeeze?",
-      "orbit_text": "TVL 14,31 tỷ đô mà $LDO chỉ còn vốn hoá 160,47 triệu, nay rơi -8,58% về 0,1950 sát đáy ngày ae?\n\nCoinMarketCap ghi vol 25,21 triệu đô giảm 8,62%, bằng 15,7% vốn hoá, thanh khoản 0,91%; chưa rõ tin xấu riêng kéo cú rơi.\n\nMình chưa bắt đáy dù funding OKX -0,047% short đang trả tiền, OI 1,65 triệu, chờ lấy lại 0,20-0,202 mới tính long ngắn; thủng 0,194 mình bỏ.\n\nLưu hành 822,92 triệu/1 tỷ, FDV 195,28 triệu, holders 85,4k ví, từ đỉnh 7,3 đô bay 97,33% thì ae short tiếp hay chờ squeeze?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ldo-tvl-20261222-1443.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T07:43:46Z",
-      "status": "pending"
-    },
-    {
       "id": "xtz-tether-20261222-1507",
       "text": "Tether ngừng phát hành USDT mới trên Tezos mà $XTZ rơi -7,95% về 0,1808, vốn hoá 199,79 triệu còn bị rút niềm tin ae?\n\nCoinMarketCap ghi vol 9,93 triệu đô tăng 51,89%, bằng 4,97% vốn hoá; tiền gửi ứng dụng chỉ 4 triệu, giảm 10% trong tuần.\n\nMình chưa long bắt đáy dù funding OKX -0,012% short đang trả tiền, OI 0,84 triệu, chờ lấy lại 0,185-0,19 mới tính; thủng 0,178 mình bỏ.\n\nLưu hành 1,1/1,12 tỷ, từ đỉnh 9,12 đô bay 98,01%, thanh khoản mỏng vậy ae đừng vội bắt đáy nhé!",
       "orbit_text": "Tether ngừng phát hành USDT mới trên Tezos mà $XTZ rơi -7,95% về 0,1808, vốn hoá 199,79 triệu còn bị rút niềm tin ae?\n\nCoinMarketCap ghi vol 9,93 triệu đô tăng 51,89%, bằng 4,97% vốn hoá; tiền gửi ứng dụng chỉ 4 triệu, giảm 10% trong tuần.\n\nMình chưa long bắt đáy dù funding OKX -0,012% short đang trả tiền, OI 0,84 triệu, chờ lấy lại 0,185-0,19 mới tính; thủng 0,178 mình bỏ.\n\nLưu hành 1,1/1,12 tỷ, từ đỉnh 9,12 đô bay 98,01%, thanh khoản mỏng vậy ae đừng vội bắt đáy nhé!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/wld-funding-20261222-1643.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-22T09:42:59Z",
+      "status": "pending"
+    },
+    {
+      "id": "ub-unlock-20261222-1712",
+      "text": "Unlock mỗi tháng 312,5 triệu coin, khoảng 22,5 triệu đô, mà vol ngày $UB chỉ 3,08 triệu, long đỡ kiểu gì ae?\n\nCoinMarketCap ghi $UB -9,89% về 0,07188, vốn hoá 179,71 triệu, FDV 718,84 triệu, lưu hành 2,5/10 tỷ; Tokenomist ghi đợt 12/12 unlock 312,5 triệu, bằng 12,5% lưu hành.\n\nMình nghiêng short chừng nào chưa lấy lại 0,076, vì cung mới gấp 7,3 lần vol ngày; qua mốc đó mình bỏ kèo.\n\nFunding +0,005%, OI 0,37 triệu mà giá cứ trượt, xả thật hay rũ hàng ae!",
+      "orbit_text": "Unlock mỗi tháng 312,5 triệu coin, khoảng 22,5 triệu đô, mà vol ngày $UB chỉ 3,08 triệu, long đỡ kiểu gì ae?\n\nCoinMarketCap ghi $UB -9,89% về 0,07188, vốn hoá 179,71 triệu, FDV 718,84 triệu, lưu hành 2,5/10 tỷ; Tokenomist ghi đợt 12/12 unlock 312,5 triệu, bằng 12,5% lưu hành.\n\nMình nghiêng short chừng nào chưa lấy lại 0,076, vì cung mới gấp 7,3 lần vol ngày; qua mốc đó mình bỏ kèo.\n\nFunding +0,005%, OI 0,37 triệu mà giá cứ trượt, xả thật hay rũ hàng ae!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ub-unlock-20261222-1712.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-22T10:08:05Z",
       "status": "pending"
     }
   ]
