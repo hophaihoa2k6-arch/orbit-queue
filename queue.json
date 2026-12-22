@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "mmt-squeeze-20261222-1735",
-      "text": "Short đang trả funding -0,0515% mà $MMT vẫn -15,81% về 0,1321, đông short thế này có dễ bị squeeze ngược không ae?\n\nCoinMarketCap ghi vol 57,32 triệu đô giảm 19,62%, bằng 212,83% vốn hoá 26,96 triệu, FDV 132,27 triệu, lưu hành 204,09/1.000 triệu.\n\nMình chưa short đuổi sát đáy 0,1276, chờ hồi 0,138-0,14 bị từ chối mới short ngắn vì OI OKX còn 3,09 triệu; lấy lại 0,145 giữ được mình bỏ kèo.\n\nThanh khoản chỉ 0,66% vốn hoá, ae cược short đông sẽ bị quét lên hay giá còn thủng 0,1276 nữa?",
-      "orbit_text": "Short đang trả funding -0,0515% mà $MMT vẫn -15,81% về 0,1321, đông short thế này có dễ bị squeeze ngược không ae?\n\nCoinMarketCap ghi vol 57,32 triệu đô giảm 19,62%, bằng 212,83% vốn hoá 26,96 triệu, FDV 132,27 triệu, lưu hành 204,09/1.000 triệu.\n\nMình chưa short đuổi sát đáy 0,1276, chờ hồi 0,138-0,14 bị từ chối mới short ngắn vì OI OKX còn 3,09 triệu; lấy lại 0,145 giữ được mình bỏ kèo.\n\nThanh khoản chỉ 0,66% vốn hoá, ae cược short đông sẽ bị quét lên hay giá còn thủng 0,1276 nữa?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/mmt-squeeze-20261222-1735.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T10:34:50Z",
-      "status": "pending"
-    },
-    {
       "id": "imx-atl-20261222-1802",
       "text": "Đáy lịch sử mới 0,0657 lập chiều nay, $IMX -7,09% về 0,06594, 0h đêm nay một sàn lớn còn dừng cặp IMX-USDT ae!\n\nCoinMarketCap ghi vol 13,12 triệu đô giảm 36,26%, bằng 9,95% vốn hoá 131,9 triệu, holders 97,11k ví.\n\nMình chưa bắt đáy, chờ hồi 0,067-0,068 bị từ chối mới short ngắn vì funding OKX +0,005%, OI 1,03 triệu; lấy lại 0,069 giữ được mình bỏ kèo.\n\nTừ đỉnh 9,52 bay 99,31%, 30 ngày -24,72%, gaming một thời giờ dò đáy lịch sử thì đừng vội gồng long ae ạ!",
       "orbit_text": "Đáy lịch sử mới 0,0657 lập chiều nay, $IMX -7,09% về 0,06594, 0h đêm nay một sàn lớn còn dừng cặp IMX-USDT ae!\n\nCoinMarketCap ghi vol 13,12 triệu đô giảm 36,26%, bằng 9,95% vốn hoá 131,9 triệu, holders 97,11k ví.\n\nMình chưa bắt đáy, chờ hồi 0,067-0,068 bị từ chối mới short ngắn vì funding OKX +0,005%, OI 1,03 triệu; lấy lại 0,069 giữ được mình bỏ kèo.\n\nTừ đỉnh 9,52 bay 99,31%, 30 ngày -24,72%, gaming một thời giờ dò đáy lịch sử thì đừng vội gồng long ae ạ!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/gala-bridge-20261222-1927.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-22T12:27:05Z",
+      "status": "pending"
+    },
+    {
+      "id": "o-dump-20261222-1946",
+      "text": "7 ngày mất hơn 3/4 giá, nay $O lại rơi -28,67% về 0,2665, short còn dám đu đáy này không ae?\n\nCoinMarketCap ghi vol 80,71 triệu đô giảm 35,67% nhưng vẫn bằng 187,64% vốn hoá 42,64 triệu, FDV 268,61 triệu; chưa rõ tin riêng kéo cú rơi.\n\nMình chưa short đuổi vì funding OKX -0,430% quá âm, OI chỉ 1,82 triệu, short đông dễ bị squeeze; mình chờ hồi 0,285-0,295 mới tính short, đóng trên 0,305 mình bỏ.\n\nLưu hành mới 160/1.000 triệu, holders 52,88k ví, ae bắt đáy hay chờ funding nguội bớt?",
+      "orbit_text": "7 ngày mất hơn 3/4 giá, nay $O lại rơi -28,67% về 0,2665, short còn dám đu đáy này không ae?\n\nCoinMarketCap ghi vol 80,71 triệu đô giảm 35,67% nhưng vẫn bằng 187,64% vốn hoá 42,64 triệu, FDV 268,61 triệu; chưa rõ tin riêng kéo cú rơi.\n\nMình chưa short đuổi vì funding OKX -0,430% quá âm, OI chỉ 1,82 triệu, short đông dễ bị squeeze; mình chờ hồi 0,285-0,295 mới tính short, đóng trên 0,305 mình bỏ.\n\nLưu hành mới 160/1.000 triệu, holders 52,88k ví, ae bắt đáy hay chờ funding nguội bớt?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/o-dump-20261222-1946.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-22T12:47:15Z",
       "status": "pending"
     }
   ]
