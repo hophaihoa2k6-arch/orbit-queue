@@ -1,49 +1,58 @@
 {
-  "jobs": [
-    {
-      "id": "cc-usdc-20261222-1023",
-      "text": "USDC native mới lên mạng 18/12, $CC đã +8,31% lên 0,08231 phá đỉnh ngày 0,08154, tiền tổ chức vào thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 12,72 triệu đô tăng 100,5%, chỉ bằng 0,3856% vốn hoá 3,28 tỷ, FDV 3,28 tỷ.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,080-0,081 giữ được mới long ngắn vì funding OKX -0,005%, OI 2,74 triệu, short đang trả tiền; mất 0,0785 mình bỏ.\n\nLưu hành đủ 40,26 tỷ, vẫn -57,91% từ đỉnh 0,1943, ae long theo câu chuyện tổ chức hay chờ vol dày hơn mới vào?",
-      "orbit_text": "USDC native mới lên mạng 18/12, $CC đã +8,31% lên 0,08231 phá đỉnh ngày 0,08154, tiền tổ chức vào thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 12,72 triệu đô tăng 100,5%, chỉ bằng 0,3856% vốn hoá 3,28 tỷ, FDV 3,28 tỷ.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,080-0,081 giữ được mới long ngắn vì funding OKX -0,005%, OI 2,74 triệu, short đang trả tiền; mất 0,0785 mình bỏ.\n\nLưu hành đủ 40,26 tỷ, vẫn -57,91% từ đỉnh 0,1943, ae long theo câu chuyện tổ chức hay chờ vol dày hơn mới vào?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/cc-usdc-20261222-1023.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T03:25:20Z",
-      "status": "pending"
-    },
-    {
-      "id": "grvt-funding-20261222-1045",
-      "text": "Funding long trả +0,029% mà $GRVT vẫn +8,75% lên 0,1277, long chen nhau thế này còn thơm không ae?\n\nCoinMarketCap ghi vol 6,1 triệu đô tăng 11,83%, bằng 41,43% vốn hoá 14,6 triệu, thanh khoản 3,47%; chưa rõ tin kéo.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,124-0,125 giữ được mới long ngắn vì OI OKX 2,22 triệu, funding cao dễ bị quét; mất 0,122 mình bỏ.\n\nLưu hành 114,31/1.000 triệu, FDV 127,74 triệu gấp 8,75 lần vốn hoá, holders 31,26k ví, đuổi đỉnh lúc funding căng dễ ăn râu ae ạ!",
-      "orbit_text": "Funding long trả +0,029% mà $GRVT vẫn +8,75% lên 0,1277, long chen nhau thế này còn thơm không ae?\n\nCoinMarketCap ghi vol 6,1 triệu đô tăng 11,83%, bằng 41,43% vốn hoá 14,6 triệu, thanh khoản 3,47%; chưa rõ tin kéo.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,124-0,125 giữ được mới long ngắn vì OI OKX 2,22 triệu, funding cao dễ bị quét; mất 0,122 mình bỏ.\n\nLưu hành 114,31/1.000 triệu, FDV 127,74 triệu gấp 8,75 lần vốn hoá, holders 31,26k ví, đuổi đỉnh lúc funding căng dễ ăn râu ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/grvt-funding-20261222-1045.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T03:46:23Z",
-      "status": "pending"
-    },
-    {
-      "id": "cnpy-dump-20261222-1103",
-      "text": "30 ngày mất gần 60%, nay $CNPY lại rơi -13,61% về 0,03804, đáy này còn đáy nữa không ae?\n\nCoinMarketCap ghi vol 2,68 triệu đô giảm 21,56% nhưng vẫn bằng 105,24% vốn hoá 2,55 triệu, thanh khoản 35,02%; chưa rõ tin riêng.\n\nMình chưa long, chờ short hồi 0,0395-0,0400 vì funding OKX +0,005%, OI chỉ 0,26 triệu, đáy ngày 0,03545 chưa xa; đóng trên 0,0410 mình bỏ short.\n\nLưu hành 67,12/264,79 triệu, FDV 21,3 triệu gấp 8,35 lần vốn hoá, holders 14,72k ví, ae dám bắt dao lúc này không?",
-      "orbit_text": "30 ngày mất gần 60%, nay $CNPY lại rơi -13,61% về 0,03804, đáy này còn đáy nữa không ae?\n\nCoinMarketCap ghi vol 2,68 triệu đô giảm 21,56% nhưng vẫn bằng 105,24% vốn hoá 2,55 triệu, thanh khoản 35,02%; chưa rõ tin riêng.\n\nMình chưa long, chờ short hồi 0,0395-0,0400 vì funding OKX +0,005%, OI chỉ 0,26 triệu, đáy ngày 0,03545 chưa xa; đóng trên 0,0410 mình bỏ short.\n\nLưu hành 67,12/264,79 triệu, FDV 21,3 triệu gấp 8,35 lần vốn hoá, holders 14,72k ví, ae dám bắt dao lúc này không?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/cnpy-dump-20261222-1103.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T04:03:43Z",
-      "status": "pending"
-    },
-    {
-      "id": "blend-funding-20261222-1126",
-      "text": "Funding -0,165% mà $BLEND vẫn +10,64% lên 0,03930, short đang trả phí để giữ lệnh ngược sóng à ae?\n\nCoinMarketCap ghi vol 6,7 triệu đô tăng 230,8%, bằng 84,79% vốn hoá 7,86 triệu, FDV 39,3 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long squeeze khi còn trên 0,0370 vì OI OKX chỉ 0,15 triệu, short mỏng dễ bị ép; thủng 0,0370 kèm vol mình bỏ long.\n\nLưu hành 200/1.000 triệu, holders mới 8,05k ví, ae long theo funding âm hay chờ giá nguội dưới 0,0380?",
-      "orbit_text": "Funding -0,165% mà $BLEND vẫn +10,64% lên 0,03930, short đang trả phí để giữ lệnh ngược sóng à ae?\n\nCoinMarketCap ghi vol 6,7 triệu đô tăng 230,8%, bằng 84,79% vốn hoá 7,86 triệu, FDV 39,3 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long squeeze khi còn trên 0,0370 vì OI OKX chỉ 0,15 triệu, short mỏng dễ bị ép; thủng 0,0370 kèm vol mình bỏ long.\n\nLưu hành 200/1.000 triệu, holders mới 8,05k ví, ae long theo funding âm hay chờ giá nguội dưới 0,0380?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/blend-funding-20261222-1126.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T04:27:14Z",
-      "status": "pending"
-    },
-    {
-      "id": "enso-vol-20261222-1148",
-      "text": "Vốn hoá 6,85 triệu mà vol 31,36 triệu, $ENSO +7,03% lên 0,3328 sau khi chọc 0,3533 rồi bị đạp về 0,32, gom hay xả ae?\n\nCoinMarketCap ghi vol tăng 533,5%, bằng 461,44% vốn hoá, thanh khoản 3,54%, FDV 42,39 triệu; chưa rõ tin kéo riêng.\n\nMình chưa đuổi long, chờ short hồi 0,340-0,345 vì funding OKX +0,005%, OI 0,60 triệu; đóng trên đỉnh 0,3533 mình bỏ short.\n\nLưu hành 20,59/100 triệu, 30 ngày vẫn -33,74%, holders 13,1k ví, vol gấp 4,6 lần vốn hoá, rung một nhịp là long muộn mệt ae ạ!",
-      "orbit_text": "Vốn hoá 6,85 triệu mà vol 31,36 triệu, $ENSO +7,03% lên 0,3328 sau khi chọc 0,3533 rồi bị đạp về 0,32, gom hay xả ae?\n\nCoinMarketCap ghi vol tăng 533,5%, bằng 461,44% vốn hoá, thanh khoản 3,54%, FDV 42,39 triệu; chưa rõ tin kéo riêng.\n\nMình chưa đuổi long, chờ short hồi 0,340-0,345 vì funding OKX +0,005%, OI 0,60 triệu; đóng trên đỉnh 0,3533 mình bỏ short.\n\nLưu hành 20,59/100 triệu, 30 ngày vẫn -33,74%, holders 13,1k ví, vol gấp 4,6 lần vốn hoá, rung một nhịp là long muộn mệt ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/enso-vol-20261222-1148.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T04:47:39Z",
-      "status": "pending"
-    }
-  ]
+ "jobs": [
+  {
+   "id": "cc-usdc-20261222-1023",
+   "text": "USDC native mới lên mạng 18/12, $CC đã +8,31% lên 0,08231 phá đỉnh ngày 0,08154, tiền tổ chức vào thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 12,72 triệu đô tăng 100,5%, chỉ bằng 0,3856% vốn hoá 3,28 tỷ, FDV 3,28 tỷ.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,080-0,081 giữ được mới long ngắn vì funding OKX -0,005%, OI 2,74 triệu, short đang trả tiền; mất 0,0785 mình bỏ.\n\nLưu hành đủ 40,26 tỷ, vẫn -57,91% từ đỉnh 0,1943, ae long theo câu chuyện tổ chức hay chờ vol dày hơn mới vào?",
+   "orbit_text": "USDC native mới lên mạng 18/12, $CC đã +8,31% lên 0,08231 phá đỉnh ngày 0,08154, tiền tổ chức vào thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 12,72 triệu đô tăng 100,5%, chỉ bằng 0,3856% vốn hoá 3,28 tỷ, FDV 3,28 tỷ.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,080-0,081 giữ được mới long ngắn vì funding OKX -0,005%, OI 2,74 triệu, short đang trả tiền; mất 0,0785 mình bỏ.\n\nLưu hành đủ 40,26 tỷ, vẫn -57,91% từ đỉnh 0,1943, ae long theo câu chuyện tổ chức hay chờ vol dày hơn mới vào?",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/cc-usdc-20261222-1023.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T03:25:20Z",
+   "status": "pending"
+  },
+  {
+   "id": "grvt-funding-20261222-1045",
+   "text": "Funding long trả +0,029% mà $GRVT vẫn +8,75% lên 0,1277, long chen nhau thế này còn thơm không ae?\n\nCoinMarketCap ghi vol 6,1 triệu đô tăng 11,83%, bằng 41,43% vốn hoá 14,6 triệu, thanh khoản 3,47%; chưa rõ tin kéo.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,124-0,125 giữ được mới long ngắn vì OI OKX 2,22 triệu, funding cao dễ bị quét; mất 0,122 mình bỏ.\n\nLưu hành 114,31/1.000 triệu, FDV 127,74 triệu gấp 8,75 lần vốn hoá, holders 31,26k ví, đuổi đỉnh lúc funding căng dễ ăn râu ae ạ!",
+   "orbit_text": "Funding long trả +0,029% mà $GRVT vẫn +8,75% lên 0,1277, long chen nhau thế này còn thơm không ae?\n\nCoinMarketCap ghi vol 6,1 triệu đô tăng 11,83%, bằng 41,43% vốn hoá 14,6 triệu, thanh khoản 3,47%; chưa rõ tin kéo.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,124-0,125 giữ được mới long ngắn vì OI OKX 2,22 triệu, funding cao dễ bị quét; mất 0,122 mình bỏ.\n\nLưu hành 114,31/1.000 triệu, FDV 127,74 triệu gấp 8,75 lần vốn hoá, holders 31,26k ví, đuổi đỉnh lúc funding căng dễ ăn râu ae ạ!",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/grvt-funding-20261222-1045.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T03:46:23Z",
+   "status": "pending"
+  },
+  {
+   "id": "cnpy-dump-20261222-1103",
+   "text": "30 ngày mất gần 60%, nay $CNPY lại rơi -13,61% về 0,03804, đáy này còn đáy nữa không ae?\n\nCoinMarketCap ghi vol 2,68 triệu đô giảm 21,56% nhưng vẫn bằng 105,24% vốn hoá 2,55 triệu, thanh khoản 35,02%; chưa rõ tin riêng.\n\nMình chưa long, chờ short hồi 0,0395-0,0400 vì funding OKX +0,005%, OI chỉ 0,26 triệu, đáy ngày 0,03545 chưa xa; đóng trên 0,0410 mình bỏ short.\n\nLưu hành 67,12/264,79 triệu, FDV 21,3 triệu gấp 8,35 lần vốn hoá, holders 14,72k ví, ae dám bắt dao lúc này không?",
+   "orbit_text": "30 ngày mất gần 60%, nay $CNPY lại rơi -13,61% về 0,03804, đáy này còn đáy nữa không ae?\n\nCoinMarketCap ghi vol 2,68 triệu đô giảm 21,56% nhưng vẫn bằng 105,24% vốn hoá 2,55 triệu, thanh khoản 35,02%; chưa rõ tin riêng.\n\nMình chưa long, chờ short hồi 0,0395-0,0400 vì funding OKX +0,005%, OI chỉ 0,26 triệu, đáy ngày 0,03545 chưa xa; đóng trên 0,0410 mình bỏ short.\n\nLưu hành 67,12/264,79 triệu, FDV 21,3 triệu gấp 8,35 lần vốn hoá, holders 14,72k ví, ae dám bắt dao lúc này không?",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/cnpy-dump-20261222-1103.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T04:03:43Z",
+   "status": "pending"
+  },
+  {
+   "id": "blend-funding-20261222-1126",
+   "text": "Funding -0,165% mà $BLEND vẫn +10,64% lên 0,03930, short đang trả phí để giữ lệnh ngược sóng à ae?\n\nCoinMarketCap ghi vol 6,7 triệu đô tăng 230,8%, bằng 84,79% vốn hoá 7,86 triệu, FDV 39,3 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long squeeze khi còn trên 0,0370 vì OI OKX chỉ 0,15 triệu, short mỏng dễ bị ép; thủng 0,0370 kèm vol mình bỏ long.\n\nLưu hành 200/1.000 triệu, holders mới 8,05k ví, ae long theo funding âm hay chờ giá nguội dưới 0,0380?",
+   "orbit_text": "Funding -0,165% mà $BLEND vẫn +10,64% lên 0,03930, short đang trả phí để giữ lệnh ngược sóng à ae?\n\nCoinMarketCap ghi vol 6,7 triệu đô tăng 230,8%, bằng 84,79% vốn hoá 7,86 triệu, FDV 39,3 triệu; chưa rõ tin kéo riêng.\n\nMình nghiêng long squeeze khi còn trên 0,0370 vì OI OKX chỉ 0,15 triệu, short mỏng dễ bị ép; thủng 0,0370 kèm vol mình bỏ long.\n\nLưu hành 200/1.000 triệu, holders mới 8,05k ví, ae long theo funding âm hay chờ giá nguội dưới 0,0380?",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/blend-funding-20261222-1126.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T04:27:14Z",
+   "status": "pending"
+  },
+  {
+   "id": "enso-vol-20261222-1148",
+   "text": "Vốn hoá 6,85 triệu mà vol 31,36 triệu, $ENSO +7,03% lên 0,3328 sau khi chọc 0,3533 rồi bị đạp về 0,32, gom hay xả ae?\n\nCoinMarketCap ghi vol tăng 533,5%, bằng 461,44% vốn hoá, thanh khoản 3,54%, FDV 42,39 triệu; chưa rõ tin kéo riêng.\n\nMình chưa đuổi long, chờ short hồi 0,340-0,345 vì funding OKX +0,005%, OI 0,60 triệu; đóng trên đỉnh 0,3533 mình bỏ short.\n\nLưu hành 20,59/100 triệu, 30 ngày vẫn -33,74%, holders 13,1k ví, vol gấp 4,6 lần vốn hoá, rung một nhịp là long muộn mệt ae ạ!",
+   "orbit_text": "Vốn hoá 6,85 triệu mà vol 31,36 triệu, $ENSO +7,03% lên 0,3328 sau khi chọc 0,3533 rồi bị đạp về 0,32, gom hay xả ae?\n\nCoinMarketCap ghi vol tăng 533,5%, bằng 461,44% vốn hoá, thanh khoản 3,54%, FDV 42,39 triệu; chưa rõ tin kéo riêng.\n\nMình chưa đuổi long, chờ short hồi 0,340-0,345 vì funding OKX +0,005%, OI 0,60 triệu; đóng trên đỉnh 0,3533 mình bỏ short.\n\nLưu hành 20,59/100 triệu, 30 ngày vẫn -33,74%, holders 13,1k ví, vol gấp 4,6 lần vốn hoá, rung một nhịp là long muộn mệt ae ạ!",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/enso-vol-20261222-1148.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T04:47:39Z",
+   "status": "pending"
+  },
+  {
+   "id": "near-dump-20261222-1213",
+   "text": "Rơi một mạch từ 2,326 xuống 2,13, $NEAR -7,6% trong 24h chưa thấy nhịp hồi tử tế, đáy 2,133 giữ nổi không ae?\n\nCoinMarketCap ghi vol 230,16 triệu đô giảm 25,42%, bằng 8,15% vốn hoá 2,8 tỷ; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ lấy lại 2,18-2,20 giữ được mới long ngắn vì funding OKX -0,011%, OI 27,36 triệu, short đang trả tiền; thủng 2,12 kèm vol mình bỏ.\n\nLưu hành 1,31 tỷ, holders 17,56k ví, ae cược funding âm ép short cover hay chờ mất 2,12 short tiếp?",
+   "orbit_text": "Rơi một mạch từ 2,326 xuống 2,13, $NEAR -7,6% trong 24h chưa thấy nhịp hồi tử tế, đáy 2,133 giữ nổi không ae?\n\nCoinMarketCap ghi vol 230,16 triệu đô giảm 25,42%, bằng 8,15% vốn hoá 2,8 tỷ; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ lấy lại 2,18-2,20 giữ được mới long ngắn vì funding OKX -0,011%, OI 27,36 triệu, short đang trả tiền; thủng 2,12 kèm vol mình bỏ.\n\nLưu hành 1,31 tỷ, holders 17,56k ví, ae cược funding âm ép short cover hay chờ mất 2,12 short tiếp?",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/near-dump-20261222-1213.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T05:14:00Z",
+   "status": "pending"
+  }
+ ]
 }
