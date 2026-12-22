@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zeta-atl-20261222-1345",
-      "text": "Đáy lịch sử mới lập 0,01962, $ZETA -9,25% về 0,01977, -99,31% từ đỉnh 2,85, bắt đáy này run tay lắm ae!\n\nCoinMarketCap ghi vol 6,41 triệu tăng 40,35%, bằng 18,42% vốn hoá 34,67 triệu, FDV 41,55 triệu; chưa rõ tin xấu riêng.\n\nMình chưa long dù funding OKX -0,009% short trả tiền, OI 0,57 triệu, chờ lấy lại 0,0205-0,0208 giữ được mới long ngắn; thủng 0,0194 mình bỏ.\n\nLưu hành 1,75/2,1 tỷ, holders 81,15k ví, 30 ngày -25,3%, sang Solana xong giá vẫn dò đáy thì đừng vội gồng long ae ạ!",
-      "orbit_text": "Đáy lịch sử mới lập 0,01962, $ZETA -9,25% về 0,01977, -99,31% từ đỉnh 2,85, bắt đáy này run tay lắm ae!\n\nCoinMarketCap ghi vol 6,41 triệu tăng 40,35%, bằng 18,42% vốn hoá 34,67 triệu, FDV 41,55 triệu; chưa rõ tin xấu riêng.\n\nMình chưa long dù funding OKX -0,009% short trả tiền, OI 0,57 triệu, chờ lấy lại 0,0205-0,0208 giữ được mới long ngắn; thủng 0,0194 mình bỏ.\n\nLưu hành 1,75/2,1 tỷ, holders 81,15k ví, 30 ngày -25,3%, sang Solana xong giá vẫn dò đáy thì đừng vội gồng long ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zeta-atl-20261222-1345.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T06:45:35Z",
-      "status": "pending"
-    },
-    {
       "id": "bigtime-atl-20261222-1418",
       "text": "Hôm qua còn dựng cột, nay $BIGTIME -18,4% về 0,003718, đáy 0,003687 thấp nhất lịch sử ae?\n\nCoinMarketCap ghi vol 15,48 triệu đô giảm 25,46%, bằng 133,77% vốn hoá 11,6 triệu, thanh khoản 0,02%; chưa rõ tin xấu riêng.\n\nMình chưa bắt đáy dù funding OKX -0,089% short trả tiền, OI 0,37 triệu, chờ lấy lại 0,00385-0,0039 mới long ngắn; thủng 0,00368 mình bỏ.\n\nLưu hành 3,12/5 tỷ, FDV 18,56 triệu, holders 15,13k ví, từ đỉnh 0,977 bay 99,62% mà vol hơn vốn hoá thì ae short tiếp hay chờ squeeze?",
       "orbit_text": "Hôm qua còn dựng cột, nay $BIGTIME -18,4% về 0,003718, đáy 0,003687 thấp nhất lịch sử ae?\n\nCoinMarketCap ghi vol 15,48 triệu đô giảm 25,46%, bằng 133,77% vốn hoá 11,6 triệu, thanh khoản 0,02%; chưa rõ tin xấu riêng.\n\nMình chưa bắt đáy dù funding OKX -0,089% short trả tiền, OI 0,37 triệu, chờ lấy lại 0,00385-0,0039 mới long ngắn; thủng 0,00368 mình bỏ.\n\nLưu hành 3,12/5 tỷ, FDV 18,56 triệu, holders 15,13k ví, từ đỉnh 0,977 bay 99,62% mà vol hơn vốn hoá thì ae short tiếp hay chờ squeeze?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/pons-dump-20261222-1532.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-22T08:32:25Z",
+      "status": "pending"
+    },
+    {
+      "id": "recall-winddown-20261222-1605",
+      "text": "Dự án đóng cửa, app read-only từ 30/11 mà $RECALL +10,51% lên 0,01492, long vì burn hay thanh khoản mỏng ae?\n\nCoinMarketCap ghi vol 604,86k đô tăng 54,89%, bằng 19,71% vốn hoá 3,04 triệu, thanh khoản 0,07%; foundation đốt 358,6 triệu, không buyback, holder không được chia.\n\nMình không đuổi long, canh short hồi 0,0155-0,0158 vì funding OKX +0,0078%, OI 0,12 triệu; vượt 0,01584 kèm vol mình bỏ.\n\nLưu hành 203,96 triệu, -98,22% từ đỉnh 0,8448, ae cược squeeze hay chờ xả về đáy 0,0133?",
+      "orbit_text": "Dự án đóng cửa, app read-only từ 30/11 mà $RECALL +10,51% lên 0,01492, long vì burn hay thanh khoản mỏng ae?\n\nCoinMarketCap ghi vol 604,86k đô tăng 54,89%, bằng 19,71% vốn hoá 3,04 triệu, thanh khoản 0,07%; foundation đốt 358,6 triệu, không buyback, holder không được chia.\n\nMình không đuổi long, canh short hồi 0,0155-0,0158 vì funding OKX +0,0078%, OI 0,12 triệu; vượt 0,01584 kèm vol mình bỏ.\n\nLưu hành 203,96 triệu, -98,22% từ đỉnh 0,8448, ae cược squeeze hay chờ xả về đáy 0,0133?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/recall-winddown-20261222-1605.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-22T09:03:11Z",
       "status": "pending"
     }
   ]
