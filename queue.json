@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "enso-vol-20261222-1148",
-      "text": "Vốn hoá 6,85 triệu mà vol 31,36 triệu, $ENSO +7,03% lên 0,3328 sau khi chọc 0,3533 rồi bị đạp về 0,32, gom hay xả ae?\n\nCoinMarketCap ghi vol tăng 533,5%, bằng 461,44% vốn hoá, thanh khoản 3,54%, FDV 42,39 triệu; chưa rõ tin kéo riêng.\n\nMình chưa đuổi long, chờ short hồi 0,340-0,345 vì funding OKX +0,005%, OI 0,60 triệu; đóng trên đỉnh 0,3533 mình bỏ short.\n\nLưu hành 20,59/100 triệu, 30 ngày vẫn -33,74%, holders 13,1k ví, vol gấp 4,6 lần vốn hoá, rung một nhịp là long muộn mệt ae ạ!",
-      "orbit_text": "Vốn hoá 6,85 triệu mà vol 31,36 triệu, $ENSO +7,03% lên 0,3328 sau khi chọc 0,3533 rồi bị đạp về 0,32, gom hay xả ae?\n\nCoinMarketCap ghi vol tăng 533,5%, bằng 461,44% vốn hoá, thanh khoản 3,54%, FDV 42,39 triệu; chưa rõ tin kéo riêng.\n\nMình chưa đuổi long, chờ short hồi 0,340-0,345 vì funding OKX +0,005%, OI 0,60 triệu; đóng trên đỉnh 0,3533 mình bỏ short.\n\nLưu hành 20,59/100 triệu, 30 ngày vẫn -33,74%, holders 13,1k ví, vol gấp 4,6 lần vốn hoá, rung một nhịp là long muộn mệt ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/enso-vol-20261222-1148.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T04:47:39Z",
-      "status": "pending"
-    },
-    {
       "id": "near-dump-20261222-1213",
       "text": "Rơi một mạch từ 2,326 xuống 2,13, $NEAR -7,6% trong 24h chưa thấy nhịp hồi tử tế, đáy 2,133 giữ nổi không ae?\n\nCoinMarketCap ghi vol 230,16 triệu đô giảm 25,42%, bằng 8,15% vốn hoá 2,8 tỷ; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ lấy lại 2,18-2,20 giữ được mới long ngắn vì funding OKX -0,011%, OI 27,36 triệu, short đang trả tiền; thủng 2,12 kèm vol mình bỏ.\n\nLưu hành 1,31 tỷ, holders 17,56k ví, ae cược funding âm ép short cover hay chờ mất 2,12 short tiếp?",
       "orbit_text": "Rơi một mạch từ 2,326 xuống 2,13, $NEAR -7,6% trong 24h chưa thấy nhịp hồi tử tế, đáy 2,133 giữ nổi không ae?\n\nCoinMarketCap ghi vol 230,16 triệu đô giảm 25,42%, bằng 8,15% vốn hoá 2,8 tỷ; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ lấy lại 2,18-2,20 giữ được mới long ngắn vì funding OKX -0,011%, OI 27,36 triệu, short đang trả tiền; thủng 2,12 kèm vol mình bỏ.\n\nLưu hành 1,31 tỷ, holders 17,56k ví, ae cược funding âm ép short cover hay chờ mất 2,12 short tiếp?",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zeta-atl-20261222-1345.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-22T06:45:35Z",
+      "status": "pending"
+    },
+    {
+      "id": "bigtime-atl-20261222-1418",
+      "text": "Hôm qua còn dựng cột, nay $BIGTIME -18,4% về 0,003718, đáy 0,003687 thấp nhất lịch sử ae?\n\nCoinMarketCap ghi vol 15,48 triệu đô giảm 25,46%, bằng 133,77% vốn hoá 11,6 triệu, thanh khoản 0,02%; chưa rõ tin xấu riêng.\n\nMình chưa bắt đáy dù funding OKX -0,089% short trả tiền, OI 0,37 triệu, chờ lấy lại 0,00385-0,0039 mới long ngắn; thủng 0,00368 mình bỏ.\n\nLưu hành 3,12/5 tỷ, FDV 18,56 triệu, holders 15,13k ví, từ đỉnh 0,977 bay 99,62% mà vol hơn vốn hoá thì ae short tiếp hay chờ squeeze?",
+      "orbit_text": "Hôm qua còn dựng cột, nay $BIGTIME -18,4% về 0,003718, đáy 0,003687 thấp nhất lịch sử ae?\n\nCoinMarketCap ghi vol 15,48 triệu đô giảm 25,46%, bằng 133,77% vốn hoá 11,6 triệu, thanh khoản 0,02%; chưa rõ tin xấu riêng.\n\nMình chưa bắt đáy dù funding OKX -0,089% short trả tiền, OI 0,37 triệu, chờ lấy lại 0,00385-0,0039 mới long ngắn; thủng 0,00368 mình bỏ.\n\nLưu hành 3,12/5 tỷ, FDV 18,56 triệu, holders 15,13k ví, từ đỉnh 0,977 bay 99,62% mà vol hơn vốn hoá thì ae short tiếp hay chờ squeeze?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/bigtime-atl-20261222-1418.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-22T07:13:46Z",
       "status": "pending"
     }
   ]
