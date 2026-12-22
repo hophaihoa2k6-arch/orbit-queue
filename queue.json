@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "morpho-dump-20261222-1325",
-      "text": "Từ 1,6652 trượt thẳng về 1,53, $MORPHO mất 7,55% trong 24h mà vol còn giảm, ae bắt dao hay chờ?\n\nCoinMarketCap ghi vol 12,74 triệu đô giảm 30,25%, chỉ 1,22% vốn hoá 1,04 tỷ, FDV 1,53 tỷ; chưa rõ tin xấu riêng kéo giá.\n\nMình chưa long vội khi funding OKX +0,005%, OI 2,42 triệu, long vẫn trả tiền; chỉ canh long ngắn nếu lấy lại 1,57-1,60 giữ được, thủng 1,52 mình bỏ.\n\nLưu hành 675,85 triệu/1 tỷ, holders 183,58k ví, ae cược đây là chốt lời sau nhịp tăng hay còn một chân xả nữa?",
-      "orbit_text": "Từ 1,6652 trượt thẳng về 1,53, $MORPHO mất 7,55% trong 24h mà vol còn giảm, ae bắt dao hay chờ?\n\nCoinMarketCap ghi vol 12,74 triệu đô giảm 30,25%, chỉ 1,22% vốn hoá 1,04 tỷ, FDV 1,53 tỷ; chưa rõ tin xấu riêng kéo giá.\n\nMình chưa long vội khi funding OKX +0,005%, OI 2,42 triệu, long vẫn trả tiền; chỉ canh long ngắn nếu lấy lại 1,57-1,60 giữ được, thủng 1,52 mình bỏ.\n\nLưu hành 675,85 triệu/1 tỷ, holders 183,58k ví, ae cược đây là chốt lời sau nhịp tăng hay còn một chân xả nữa?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/morpho-dump-20261222-1325.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-22T06:23:14Z",
-      "status": "pending"
-    },
-    {
       "id": "zeta-atl-20261222-1345",
       "text": "Đáy lịch sử mới lập 0,01962, $ZETA -9,25% về 0,01977, -99,31% từ đỉnh 2,85, bắt đáy này run tay lắm ae!\n\nCoinMarketCap ghi vol 6,41 triệu tăng 40,35%, bằng 18,42% vốn hoá 34,67 triệu, FDV 41,55 triệu; chưa rõ tin xấu riêng.\n\nMình chưa long dù funding OKX -0,009% short trả tiền, OI 0,57 triệu, chờ lấy lại 0,0205-0,0208 giữ được mới long ngắn; thủng 0,0194 mình bỏ.\n\nLưu hành 1,75/2,1 tỷ, holders 81,15k ví, 30 ngày -25,3%, sang Solana xong giá vẫn dò đáy thì đừng vội gồng long ae ạ!",
       "orbit_text": "Đáy lịch sử mới lập 0,01962, $ZETA -9,25% về 0,01977, -99,31% từ đỉnh 2,85, bắt đáy này run tay lắm ae!\n\nCoinMarketCap ghi vol 6,41 triệu tăng 40,35%, bằng 18,42% vốn hoá 34,67 triệu, FDV 41,55 triệu; chưa rõ tin xấu riêng.\n\nMình chưa long dù funding OKX -0,009% short trả tiền, OI 0,57 triệu, chờ lấy lại 0,0205-0,0208 giữ được mới long ngắn; thủng 0,0194 mình bỏ.\n\nLưu hành 1,75/2,1 tỷ, holders 81,15k ví, 30 ngày -25,3%, sang Solana xong giá vẫn dò đáy thì đừng vội gồng long ae ạ!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/xtz-tether-20261222-1507.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-22T08:08:06.690817Z",
+      "status": "pending"
+    },
+    {
+      "id": "pons-dump-20261222-1532",
+      "text": "Từ 0,1474 trượt về 0,1342, $PONS mất 8,09% trong 24h mà vol hụt gần nửa, ae bắt dao hay chờ xả cạn?\n\nCoinMarketCap ghi vol 16,75 triệu đô giảm 49,35%, bằng 18,84% vốn hoá 89,46 triệu, holders 107,01k ví; chưa rõ tin kéo riêng.\n\nMình chưa long vội khi funding OKX +0,005%, OI 3,49 triệu, long vẫn trả tiền; chỉ canh long ngắn nếu lấy lại 0,138-0,14, thủng 0,1333 mình bỏ.\n\nLưu hành 666,15 triệu, thanh khoản 8,61% vốn hoá, giá cắm đầu mà vol teo vậy ae cược rũ hàng hay còn chân xả nữa?",
+      "orbit_text": "Từ 0,1474 trượt về 0,1342, $PONS mất 8,09% trong 24h mà vol hụt gần nửa, ae bắt dao hay chờ xả cạn?\n\nCoinMarketCap ghi vol 16,75 triệu đô giảm 49,35%, bằng 18,84% vốn hoá 89,46 triệu, holders 107,01k ví; chưa rõ tin kéo riêng.\n\nMình chưa long vội khi funding OKX +0,005%, OI 3,49 triệu, long vẫn trả tiền; chỉ canh long ngắn nếu lấy lại 0,138-0,14, thủng 0,1333 mình bỏ.\n\nLưu hành 666,15 triệu, thanh khoản 8,61% vốn hoá, giá cắm đầu mà vol teo vậy ae cược rũ hàng hay còn chân xả nữa?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/pons-dump-20261222-1532.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-22T08:32:25Z",
       "status": "pending"
     }
   ]
