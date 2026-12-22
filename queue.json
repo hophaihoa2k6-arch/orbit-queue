@@ -1,15 +1,6 @@
 {
  "jobs": [
   {
-   "id": "aeon-dump-20261222-0805",
-   "text": "Vốn hoá chỉ 3,13 triệu mà $AEON rơi -14,03% về 0,01250, xả kiểu này ai còn dám bắt đáy ae?\n\nCoinMarketCap ghi vol 2,38 triệu đô giảm 19,43%, bằng 75,84% vốn hoá, FDV 12,5 triệu; chưa rõ tin kéo riêng.\n\nMình chưa long khi long vẫn trả funding OKX +0,005%, OI 0,46 triệu, chỉ canh long ngắn nếu lấy lại 0,013; thủng 0,01234 mình bỏ.\n\nLưu hành 250,94/1.000 triệu, holders 51,47k ví, chưa lấy lại 0,013 thì bắt đáy sớm vẫn dễ ăn thêm râu đỏ ae ạ!",
-   "orbit_text": "Vốn hoá chỉ 3,13 triệu mà $AEON rơi -14,03% về 0,01250, xả kiểu này ai còn dám bắt đáy ae?\n\nCoinMarketCap ghi vol 2,38 triệu đô giảm 19,43%, bằng 75,84% vốn hoá, FDV 12,5 triệu; chưa rõ tin kéo riêng.\n\nMình chưa long khi long vẫn trả funding OKX +0,005%, OI 0,46 triệu, chỉ canh long ngắn nếu lấy lại 0,013; thủng 0,01234 mình bỏ.\n\nLưu hành 250,94/1.000 triệu, holders 51,47k ví, chưa lấy lại 0,013 thì bắt đáy sớm vẫn dễ ăn thêm râu đỏ ae ạ!",
-   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/aeon-dump-20261222-0805.png",
-   "square_url": "orbit-only",
-   "queued_at": "2026-12-22T01:08:18Z",
-   "status": "pending"
-  },
-  {
    "id": "wlfi-atl-20261222-0835",
    "text": "Đáy lịch sử 0,006056 mới 16/12, nay $WLFI lại -9,76% về 0,006017 thủng cả đáy đó, ai còn dám bắt ae?\n\nCoinMarketCap ghi vol 19,65 triệu đô giảm 24,77%, bằng 12,13% vốn hoá 160,51 triệu, FDV 601,78 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,00615-0,00625 vì funding OKX +0,002%, OI 3,11 triệu, long chưa bị ép; lấy lại 0,00635 kèm vol mình bỏ short.\n\nLưu hành 26,67/100 tỷ, holders 154,69k ví, vẫn -98,16% từ đỉnh 0,3313, ae long vì sát đáy lịch sử hay chờ xả cạn?",
    "orbit_text": "Đáy lịch sử 0,006056 mới 16/12, nay $WLFI lại -9,76% về 0,006017 thủng cả đáy đó, ai còn dám bắt ae?\n\nCoinMarketCap ghi vol 19,65 triệu đô giảm 24,77%, bằng 12,13% vốn hoá 160,51 triệu, FDV 601,78 triệu; chưa rõ tin kéo riêng.\n\nMình chưa bắt đáy, chờ short hồi 0,00615-0,00625 vì funding OKX +0,002%, OI 3,11 triệu, long chưa bị ép; lấy lại 0,00635 kèm vol mình bỏ short.\n\nLưu hành 26,67/100 tỷ, holders 154,69k ví, vẫn -98,16% từ đỉnh 0,3313, ae long vì sát đáy lịch sử hay chờ xả cạn?",
@@ -43,6 +34,15 @@
    "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/edge-pump-20261222-0935.png",
    "square_url": "orbit-only",
    "queued_at": "2026-12-22T02:38:09Z",
+   "status": "pending"
+  },
+  {
+   "id": "cc-usdc-20261222-1023",
+   "text": "USDC native mới lên mạng 18/12, $CC đã +8,31% lên 0,08231 phá đỉnh ngày 0,08154, tiền tổ chức vào thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 12,72 triệu đô tăng 100,5%, chỉ bằng 0,3856% vốn hoá 3,28 tỷ, FDV 3,28 tỷ.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,080-0,081 giữ được mới long ngắn vì funding OKX -0,005%, OI 2,74 triệu, short đang trả tiền; mất 0,0785 mình bỏ.\n\nLưu hành đủ 40,26 tỷ, vẫn -57,91% từ đỉnh 0,1943, ae long theo câu chuyện tổ chức hay chờ vol dày hơn mới vào?",
+   "orbit_text": "USDC native mới lên mạng 18/12, $CC đã +8,31% lên 0,08231 phá đỉnh ngày 0,08154, tiền tổ chức vào thật hay kéo mỏng ae?\n\nCoinMarketCap ghi vol 12,72 triệu đô tăng 100,5%, chỉ bằng 0,3856% vốn hoá 3,28 tỷ, FDV 3,28 tỷ.\n\nMình không đuổi long sát đỉnh, chờ hồi 0,080-0,081 giữ được mới long ngắn vì funding OKX -0,005%, OI 2,74 triệu, short đang trả tiền; mất 0,0785 mình bỏ.\n\nLưu hành đủ 40,26 tỷ, vẫn -57,91% từ đỉnh 0,1943, ae long theo câu chuyện tổ chức hay chờ vol dày hơn mới vào?",
+   "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/cc-usdc-20261222-1023.png",
+   "square_url": "orbit-only",
+   "queued_at": "2026-12-22T03:25:20Z",
    "status": "pending"
   }
  ]
