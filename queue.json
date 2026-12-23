@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "layer-wick-20261223-0923",
-      "text": "Chọc 0,04655 rồi rơi về 0,0353, $LAYER +10,68% mà râu dài vậy ae dám long đuổi không?\n\nCoinMarketCap ghi vol 43,37 triệu tăng 414,6%, bằng 229,06% vốn hoá 18,72 triệu, thanh khoản 0,09%; chưa rõ tin riêng kéo.\n\nMình không short đuổi vì funding OKX âm sâu -0,301%, OI 0,33 triệu, short dễ bị squeeze; chờ hồi 0,040-0,042 mới xét short, đóng trên 0,04655 mình bỏ.\n\nLưu hành 511,38/999,99 triệu, holders 58,92k ví, thanh khoản mỏng vậy một lệnh lớn là giá nhảy, ae cược squeeze hay xả tiếp?",
-      "orbit_text": "Chọc 0,04655 rồi rơi về 0,0353, $LAYER +10,68% mà râu dài vậy ae dám long đuổi không?\n\nCoinMarketCap ghi vol 43,37 triệu tăng 414,6%, bằng 229,06% vốn hoá 18,72 triệu, thanh khoản 0,09%; chưa rõ tin riêng kéo.\n\nMình không short đuổi vì funding OKX âm sâu -0,301%, OI 0,33 triệu, short dễ bị squeeze; chờ hồi 0,040-0,042 mới xét short, đóng trên 0,04655 mình bỏ.\n\nLưu hành 511,38/999,99 triệu, holders 58,92k ví, thanh khoản mỏng vậy một lệnh lớn là giá nhảy, ae cược squeeze hay xả tiếp?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/layer-wick-20261223-0923.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-23T02:24:05Z",
-      "status": "pending"
-    },
-    {
       "id": "zec-anthropic-20261223-0941",
       "text": "Từ 589 lên chọc 835 rồi về 731,8, $ZEC +19% sau ghi chép Anthropic khen mật mã Zcash, long đuổi còn kịp không ae?\n\nCoinGecko ghi vol 24h 1,484 tỷ đô, vốn hoá 12,514 tỷ, biên 589,23-835,40; chưa thấy hợp tác hay nâng cấp chính thức đi kèm.\n\nMình chưa long đuổi vì funding OKX +0,046%, OI 140,1 triệu, chờ giữ trên 700 hoặc hồi 660-680 mới xét; mất 650 kèm vol mình bỏ.\n\nLưu hành 17,101/21 triệu, đỉnh 835 mà giá đã trả lại hơn 100 đô, ae đừng thấy xanh là lao vào kẻo bị quét hai đầu!",
       "orbit_text": "Từ 589 lên chọc 835 rồi về 731,8, $ZEC +19% sau ghi chép Anthropic khen mật mã Zcash, long đuổi còn kịp không ae?\n\nCoinGecko ghi vol 24h 1,484 tỷ đô, vốn hoá 12,514 tỷ, biên 589,23-835,40; chưa thấy hợp tác hay nâng cấp chính thức đi kèm.\n\nMình chưa long đuổi vì funding OKX +0,046%, OI 140,1 triệu, chờ giữ trên 700 hoặc hồi 660-680 mới xét; mất 650 kèm vol mình bỏ.\n\nLưu hành 17,101/21 triệu, đỉnh 835 mà giá đã trả lại hơn 100 đô, ae đừng thấy xanh là lao vào kẻo bị quét hai đầu!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/op-vote-20261223-1107.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-23T04:03:24Z",
+      "status": "pending"
+    },
+    {
+      "id": "btw-funding-20261223-1128",
+      "text": "Funding OKX của $BTW âm tới -0,76% sau kỳ trước chạm -1%, short đông vậy mà giá vẫn thủng 0,9658 rồi mới hồi 1,09!\n\n24h giá còn -22,42% quanh 1,12, 7 ngày mất 66,47%, từ đỉnh 5,11 đã bay 77,85%; vol 29,64 triệu đô giảm 24,09%, vốn hoá 3,51 tỷ, FDV 11,66 tỷ.\n\nMình không short đuổi vì OI OKX 4,98 triệu mà short phải trả funding quá đắt, chỉ canh short hồi 1,20-1,25; đóng trên 1,32 mình bỏ hẳn.\n\nHolders 43,95k ví, tổng cung 10 tỷ, ae nào còn dám bắt đáy con này thì tim phải cứng lắm đấy!",
+      "orbit_text": "Funding OKX của $BTW âm tới -0,76% sau kỳ trước chạm -1%, short đông vậy mà giá vẫn thủng 0,9658 rồi mới hồi 1,09!\n\n24h giá còn -22,42% quanh 1,12, 7 ngày mất 66,47%, từ đỉnh 5,11 đã bay 77,85%; vol 29,64 triệu đô giảm 24,09%, vốn hoá 3,51 tỷ, FDV 11,66 tỷ.\n\nMình không short đuổi vì OI OKX 4,98 triệu mà short phải trả funding quá đắt, chỉ canh short hồi 1,20-1,25; đóng trên 1,32 mình bỏ hẳn.\n\nHolders 43,95k ví, tổng cung 10 tỷ, ae nào còn dám bắt đáy con này thì tim phải cứng lắm đấy!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/btw-funding-20261223-1128.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-23T04:28:45Z",
       "status": "pending"
     }
   ]
