@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "btw-funding-20261223-1128",
-      "text": "Funding OKX của $BTW âm tới -0,76% sau kỳ trước chạm -1%, short đông vậy mà giá vẫn thủng 0,9658 rồi mới hồi 1,09!\n\n24h giá còn -22,42% quanh 1,12, 7 ngày mất 66,47%, từ đỉnh 5,11 đã bay 77,85%; vol 29,64 triệu đô giảm 24,09%, vốn hoá 3,51 tỷ, FDV 11,66 tỷ.\n\nMình không short đuổi vì OI OKX 4,98 triệu mà short phải trả funding quá đắt, chỉ canh short hồi 1,20-1,25; đóng trên 1,32 mình bỏ hẳn.\n\nHolders 43,95k ví, tổng cung 10 tỷ, ae nào còn dám bắt đáy con này thì tim phải cứng lắm đấy!",
-      "orbit_text": "Funding OKX của $BTW âm tới -0,76% sau kỳ trước chạm -1%, short đông vậy mà giá vẫn thủng 0,9658 rồi mới hồi 1,09!\n\n24h giá còn -22,42% quanh 1,12, 7 ngày mất 66,47%, từ đỉnh 5,11 đã bay 77,85%; vol 29,64 triệu đô giảm 24,09%, vốn hoá 3,51 tỷ, FDV 11,66 tỷ.\n\nMình không short đuổi vì OI OKX 4,98 triệu mà short phải trả funding quá đắt, chỉ canh short hồi 1,20-1,25; đóng trên 1,32 mình bỏ hẳn.\n\nHolders 43,95k ví, tổng cung 10 tỷ, ae nào còn dám bắt đáy con này thì tim phải cứng lắm đấy!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/btw-funding-20261223-1128.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-23T04:28:45Z",
-      "status": "pending"
-    },
-    {
       "id": "based-unlock-20261223-1153",
       "text": "Sắp mở khoá 56 triệu $BASED ngày 30/12 mà giá vẫn +9,53% lên 0,06144, ae long đoạn này gan thật?\n\nLượng mở khoá trị giá 3,48 triệu đô, bằng 23,83% lưu hành 235 triệu và 24% vốn hoá 14,43 triệu; vol 24h 7,07 triệu tăng 28,56%, bằng 48,97% vốn hoá.\n\nMình không long đuổi khi funding OKX +0,038% long trả tiền, OI 3,8 triệu, chỉ canh short hồi 0,0645-0,065; đóng trên 0,066 mình bỏ.\n\nFDV 61,44 triệu gấp hơn 4 lần vốn hoá, holders 39,94k ví, ae cược chạy trước unlock hay chờ xả mới vào?",
       "orbit_text": "Sắp mở khoá 56 triệu $BASED ngày 30/12 mà giá vẫn +9,53% lên 0,06144, ae long đoạn này gan thật?\n\nLượng mở khoá trị giá 3,48 triệu đô, bằng 23,83% lưu hành 235 triệu và 24% vốn hoá 14,43 triệu; vol 24h 7,07 triệu tăng 28,56%, bằng 48,97% vốn hoá.\n\nMình không long đuổi khi funding OKX +0,038% long trả tiền, OI 3,8 triệu, chỉ canh short hồi 0,0645-0,065; đóng trên 0,066 mình bỏ.\n\nFDV 61,44 triệu gấp hơn 4 lần vốn hoá, holders 39,94k ví, ae cược chạy trước unlock hay chờ xả mới vào?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/jto-buyback-20261223-1313.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-23T06:13:28Z",
+      "status": "pending"
+    },
+    {
+      "id": "mon-unlock-20261223-1334",
+      "text": "Mai 24/12 mở khoá 493-992 triệu coin mà $MON vẫn +10,07% lên 0,008154, mua trước hay chờ xả ae?\n\nVol 24h 25,82 triệu tăng 80,55%, bằng 12,19% vốn hoá 211,87 triệu; chỗ mở khoá trị giá 4-8,1 triệu, bằng 1,9-3,8% lưu hành.\n\nMình chưa đuổi long sát đỉnh 0,008322, funding OKX -0,005% short vẫn trả tiền, OI 1,73 triệu; giữ 0,008 mới canh long, thủng 0,0078 bỏ.\n\nLưu hành 25,98/101,99 tỷ, FDV 930,95 triệu gấp 4,4 lần vốn hoá, holders 10,2k ví, ae cược hấp thụ nổi unlock hay short đón đầu?",
+      "orbit_text": "Mai 24/12 mở khoá 493-992 triệu coin mà $MON vẫn +10,07% lên 0,008154, mua trước hay chờ xả ae?\n\nVol 24h 25,82 triệu tăng 80,55%, bằng 12,19% vốn hoá 211,87 triệu; chỗ mở khoá trị giá 4-8,1 triệu, bằng 1,9-3,8% lưu hành.\n\nMình chưa đuổi long sát đỉnh 0,008322, funding OKX -0,005% short vẫn trả tiền, OI 1,73 triệu; giữ 0,008 mới canh long, thủng 0,0078 bỏ.\n\nLưu hành 25,98/101,99 tỷ, FDV 930,95 triệu gấp 4,4 lần vốn hoá, holders 10,2k ví, ae cược hấp thụ nổi unlock hay short đón đầu?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/mon-unlock-20261223-1334.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-23T06:34:29Z",
       "status": "pending"
     }
   ]
