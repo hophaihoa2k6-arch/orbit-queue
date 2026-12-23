@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "resolv-atl-20261223-1242",
-      "text": "Vốn hoá còn 4,2 triệu đô mà $RESOLV vẫn bị xả -8,63% về 0,008110, đáy ngày 0,00745 thấp nhất lịch sử ae?\n\nVol 24h 16,54 triệu đô tăng 25,37%, bằng 392,85% vốn hoá, thanh khoản chỉ 0,28%; tin gỡ phái sinh đang đè tâm lý.\n\nMình chưa bắt đáy dù funding OKX -0,080% short trả tiền gắt, OI 0,87 triệu, chờ lấy lại 0,0085-0,0087 mới long ngắn; thủng 0,00745 mình bỏ.\n\nLưu hành 526/1.000 triệu, FDV 8,11 triệu, TVL 6,04 triệu, từ đỉnh 0,4085 bay 98% thì ae short tiếp hay chờ squeeze?",
-      "orbit_text": "Vốn hoá còn 4,2 triệu đô mà $RESOLV vẫn bị xả -8,63% về 0,008110, đáy ngày 0,00745 thấp nhất lịch sử ae?\n\nVol 24h 16,54 triệu đô tăng 25,37%, bằng 392,85% vốn hoá, thanh khoản chỉ 0,28%; tin gỡ phái sinh đang đè tâm lý.\n\nMình chưa bắt đáy dù funding OKX -0,080% short trả tiền gắt, OI 0,87 triệu, chờ lấy lại 0,0085-0,0087 mới long ngắn; thủng 0,00745 mình bỏ.\n\nLưu hành 526/1.000 triệu, FDV 8,11 triệu, TVL 6,04 triệu, từ đỉnh 0,4085 bay 98% thì ae short tiếp hay chờ squeeze?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/resolv-atl-20261223-1242.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-23T05:42:55Z",
-      "status": "pending"
-    },
-    {
       "id": "jto-buyback-20261223-1313",
       "text": "Mới chạm đáy 0,1347 hôm 21/12 mà $JTO nay bật +8,06% lên 0,1476, vốn hoá 81,55 triệu đô ae?\n\nVol 24h 14,69 triệu giảm 4,23%, bằng 17,86% vốn hoá, thanh khoản 0,80%; mua lại rồi đốt 1,3 triệu coin bằng 0,13% tổng cung.\n\nMình nghiêng chờ long ngắn hơn là đuổi giá, funding OKX +0,003% gần như trung tính, OI 1,21 triệu; giữ trên 0,145 mới tính, thủng 0,14 mình bỏ.\n\nLưu hành 552,3/985,22 triệu, FDV 145,48 triệu, từ đỉnh 6,01 đô bay 97,54%, 30 ngày -37,61% thì đừng FOMO đuổi đỉnh ngắn nhé!",
       "orbit_text": "Mới chạm đáy 0,1347 hôm 21/12 mà $JTO nay bật +8,06% lên 0,1476, vốn hoá 81,55 triệu đô ae?\n\nVol 24h 14,69 triệu giảm 4,23%, bằng 17,86% vốn hoá, thanh khoản 0,80%; mua lại rồi đốt 1,3 triệu coin bằng 0,13% tổng cung.\n\nMình nghiêng chờ long ngắn hơn là đuổi giá, funding OKX +0,003% gần như trung tính, OI 1,21 triệu; giữ trên 0,145 mới tính, thủng 0,14 mình bỏ.\n\nLưu hành 552,3/985,22 triệu, FDV 145,48 triệu, từ đỉnh 6,01 đô bay 97,54%, 30 ngày -37,61% thì đừng FOMO đuổi đỉnh ngắn nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/lab-bounce-20261223-1428.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-23T07:28:07Z",
+      "status": "pending"
+    },
+    {
+      "id": "allo-thinliq-20261223-1502",
+      "text": "7 ngày +36,25%, 30 ngày +56,98% mà $ALLO -87,64% từ đỉnh 1,6 đô, nay +15,13% lên 0,1969 ae?\n\nVol 24h 11,82 triệu đô giảm 35,99%, bằng 30,55% vốn hoá 39,48 triệu, thanh khoản chỉ 0,02% vốn hoá; chưa rõ tin riêng kéo.\n\nMình không đuổi long sát đỉnh 0,1979, chỉ canh long hồi 0,188-0,190 nếu giữ được vì funding OKX +0,005%, OI 2,97 triệu; mất 0,183 mình bỏ.\n\nLưu hành 200,5 triệu/1 tỷ, FDV 196,46 triệu gấp gần 5 lần vốn hoá, holders 8,19k ví, kéo mỏng, long đuổi dễ dính xả ngược lắm ae!",
+      "orbit_text": "7 ngày +36,25%, 30 ngày +56,98% mà $ALLO -87,64% từ đỉnh 1,6 đô, nay +15,13% lên 0,1969 ae?\n\nVol 24h 11,82 triệu đô giảm 35,99%, bằng 30,55% vốn hoá 39,48 triệu, thanh khoản chỉ 0,02% vốn hoá; chưa rõ tin riêng kéo.\n\nMình không đuổi long sát đỉnh 0,1979, chỉ canh long hồi 0,188-0,190 nếu giữ được vì funding OKX +0,005%, OI 2,97 triệu; mất 0,183 mình bỏ.\n\nLưu hành 200,5 triệu/1 tỷ, FDV 196,46 triệu gấp gần 5 lần vốn hoá, holders 8,19k ví, kéo mỏng, long đuổi dễ dính xả ngược lắm ae!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/allo-thinliq-20261223-1502.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-23T08:02:49Z",
       "status": "pending"
     }
   ]
