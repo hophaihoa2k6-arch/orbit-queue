@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "kmno-unlock-20261223-1611",
-      "text": "Treo unlock 229 triệu token mà $KMNO vẫn leo +8,16% lên 0,01691 sát đỉnh ngày, lực đỡ này không yếu đâu ae.\n\nVol 24h 3,97 triệu đô giảm 11,03%, chỉ bằng 3,75% vốn hoá 105,6 triệu, thanh khoản 0,16%; 30 ngày vẫn -28,8% nên mới là nhịp hồi.\n\nMình chưa đuổi long sát đỉnh, canh hồi 0,0162-0,0164 giữ được mới long ngắn vì funding OKX +0,005%, OI 0,34 triệu; mất 0,0159 mình bỏ kèo.\n\nFDV 168,21 triệu, holders 55,01k ví, ae cược unlock được hấp thụ hết hay cú hồi này chỉ để xả vào long đuổi?",
-      "orbit_text": "Treo unlock 229 triệu token mà $KMNO vẫn leo +8,16% lên 0,01691 sát đỉnh ngày, lực đỡ này không yếu đâu ae.\n\nVol 24h 3,97 triệu đô giảm 11,03%, chỉ bằng 3,75% vốn hoá 105,6 triệu, thanh khoản 0,16%; 30 ngày vẫn -28,8% nên mới là nhịp hồi.\n\nMình chưa đuổi long sát đỉnh, canh hồi 0,0162-0,0164 giữ được mới long ngắn vì funding OKX +0,005%, OI 0,34 triệu; mất 0,0159 mình bỏ kèo.\n\nFDV 168,21 triệu, holders 55,01k ví, ae cược unlock được hấp thụ hết hay cú hồi này chỉ để xả vào long đuổi?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/kmno-unlock-20261223-1611.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-23T09:09:53Z",
-      "status": "pending"
-    },
-    {
       "id": "brev-thinliq-20261223-1636",
       "text": "Chỉ 25% cung lưu hành mà $BREV leo +8,61% lên 0,05811 sát đỉnh ngày, long mới đang chất thêm ae.\n\nVol 24h 6,66 triệu đô tăng 5,18%, bằng 45,81% vốn hoá 14,52 triệu, thanh khoản chỉ 0,29%; FDV 58,11 triệu gấp 4 lần.\n\nMình chưa đuổi long sát đỉnh 0,05837, canh hồi 0,0555-0,0562 giữ được mới long ngắn vì funding OKX -0,0094%, OI 0,45 triệu; mất 0,0545 mình bỏ kèo.\n\nTừ đỉnh 0,56 vẫn -89,63%, holders 14,99k ví, ae cược long mới đẩy tiếp hay thanh khoản mỏng xả một nhịp là bay lãi?",
       "orbit_text": "Chỉ 25% cung lưu hành mà $BREV leo +8,61% lên 0,05811 sát đỉnh ngày, long mới đang chất thêm ae.\n\nVol 24h 6,66 triệu đô tăng 5,18%, bằng 45,81% vốn hoá 14,52 triệu, thanh khoản chỉ 0,29%; FDV 58,11 triệu gấp 4 lần.\n\nMình chưa đuổi long sát đỉnh 0,05837, canh hồi 0,0555-0,0562 giữ được mới long ngắn vì funding OKX -0,0094%, OI 0,45 triệu; mất 0,0545 mình bỏ kèo.\n\nTừ đỉnh 0,56 vẫn -89,63%, holders 14,99k ví, ae cược long mới đẩy tiếp hay thanh khoản mỏng xả một nhịp là bay lãi?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/comp-rebound-20261223-1750.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-23T10:53:08Z",
+      "status": "pending"
+    },
+    {
+      "id": "iota-atl-20261223-1816",
+      "text": "Vừa chạm đáy lịch sử 0,0228 hôm qua, $IOTA đã bật +4,87% lên 0,02441 mà vẫn -99,5% từ đỉnh cũ 5,25 đô ae.\n\nVol 24h 5,21 triệu đô tăng 3,85%, chỉ bằng 4,44% vốn hoá 117,45 triệu; lưu hành 4,81 tỷ, hôm nay còn unlock khoảng 0,24% nguồn cung.\n\nMình không đuổi long sát đỉnh ngày 0,02519, chờ hồi 0,0238-0,024 giữ được mới long ngắn vì funding OKX -0,0021%, OI 0,30 triệu còn mỏng; mất 0,0233 mình bỏ.\n\n30 ngày vẫn -18,7% thì ae cược đáy đã xong hay đây chỉ là short đóng bớt trước unlock?",
+      "orbit_text": "Vừa chạm đáy lịch sử 0,0228 hôm qua, $IOTA đã bật +4,87% lên 0,02441 mà vẫn -99,5% từ đỉnh cũ 5,25 đô ae.\n\nVol 24h 5,21 triệu đô tăng 3,85%, chỉ bằng 4,44% vốn hoá 117,45 triệu; lưu hành 4,81 tỷ, hôm nay còn unlock khoảng 0,24% nguồn cung.\n\nMình không đuổi long sát đỉnh ngày 0,02519, chờ hồi 0,0238-0,024 giữ được mới long ngắn vì funding OKX -0,0021%, OI 0,30 triệu còn mỏng; mất 0,0233 mình bỏ.\n\n30 ngày vẫn -18,7% thì ae cược đáy đã xong hay đây chỉ là short đóng bớt trước unlock?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/iota-atl-20261223-1816.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-23T11:17:05Z",
       "status": "pending"
     }
   ]
