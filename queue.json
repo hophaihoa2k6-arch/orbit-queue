@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "strk-vol-20261223-1358",
-      "text": "Đỉnh ngày 0,05787 bị xả về 0,05454 mà $STRK vẫn +14,31% trong 24h, long đuổi đỉnh đang kẹt rõ!\n\nVol 238,38 triệu đô tăng 59,42%, bằng 54,37% vốn hoá 440,48 triệu, holders 54,6k ví; chưa rõ tin riêng kéo, 7 ngày đã +28,24%.\n\nMình chưa long đuổi khi funding OKX +0,005%, OI 14,74 triệu, chỉ canh long nếu giữ 0,0535-0,054 rồi phá 0,056, thủng 0,0525 mình bỏ.\n\nLưu hành 8,07/10,2 tỷ, FDV 556,32 triệu, thanh lý long 866k đô nhỉnh hơn short 724k, ae đừng FOMO sát đỉnh nữa!",
-      "orbit_text": "Đỉnh ngày 0,05787 bị xả về 0,05454 mà $STRK vẫn +14,31% trong 24h, long đuổi đỉnh đang kẹt rõ!\n\nVol 238,38 triệu đô tăng 59,42%, bằng 54,37% vốn hoá 440,48 triệu, holders 54,6k ví; chưa rõ tin riêng kéo, 7 ngày đã +28,24%.\n\nMình chưa long đuổi khi funding OKX +0,005%, OI 14,74 triệu, chỉ canh long nếu giữ 0,0535-0,054 rồi phá 0,056, thủng 0,0525 mình bỏ.\n\nLưu hành 8,07/10,2 tỷ, FDV 556,32 triệu, thanh lý long 866k đô nhỉnh hơn short 724k, ae đừng FOMO sát đỉnh nữa!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/strk-vol-20261223-1358.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-23T06:52:55Z",
-      "status": "pending"
-    },
-    {
       "id": "lab-bounce-20261223-1428",
       "text": "30 ngày còn -35,25% mà $LAB dựng cột +9,61% lên 0,02023, hồi thật hay kéo mỏng để xả ae?\n\nVol 24h 3,48 triệu đô tăng 6,06%, bằng 21,96% vốn hoá 15,69 triệu, thanh khoản chỉ 4,07% vốn hoá; chưa rõ tin riêng kéo.\n\nMình không đuổi long sát đỉnh ngày 0,02093, chỉ canh long hồi 0,0195-0,0198 nếu giữ được vì funding OKX +0,005%, OI 1,43 triệu; mất 0,019 kèm vol mình bỏ.\n\nLưu hành 775,54 triệu/1 tỷ, FDV 20,23 triệu, holders 31,93k ví, ae cược phá 0,02093 hay short vì thanh khoản mỏng?",
       "orbit_text": "30 ngày còn -35,25% mà $LAB dựng cột +9,61% lên 0,02023, hồi thật hay kéo mỏng để xả ae?\n\nVol 24h 3,48 triệu đô tăng 6,06%, bằng 21,96% vốn hoá 15,69 triệu, thanh khoản chỉ 4,07% vốn hoá; chưa rõ tin riêng kéo.\n\nMình không đuổi long sát đỉnh ngày 0,02093, chỉ canh long hồi 0,0195-0,0198 nếu giữ được vì funding OKX +0,005%, OI 1,43 triệu; mất 0,019 kèm vol mình bỏ.\n\nLưu hành 775,54 triệu/1 tỷ, FDV 20,23 triệu, holders 31,93k ví, ae cược phá 0,02093 hay short vì thanh khoản mỏng?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/trump-shortliq-20261223-1542.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-23T08:42:20Z",
+      "status": "pending"
+    },
+    {
+      "id": "kmno-unlock-20261223-1611",
+      "text": "Treo unlock 229 triệu token mà $KMNO vẫn leo +8,16% lên 0,01691 sát đỉnh ngày, lực đỡ này không yếu đâu ae.\n\nVol 24h 3,97 triệu đô giảm 11,03%, chỉ bằng 3,75% vốn hoá 105,6 triệu, thanh khoản 0,16%; 30 ngày vẫn -28,8% nên mới là nhịp hồi.\n\nMình chưa đuổi long sát đỉnh, canh hồi 0,0162-0,0164 giữ được mới long ngắn vì funding OKX +0,005%, OI 0,34 triệu; mất 0,0159 mình bỏ kèo.\n\nFDV 168,21 triệu, holders 55,01k ví, ae cược unlock được hấp thụ hết hay cú hồi này chỉ để xả vào long đuổi?",
+      "orbit_text": "Treo unlock 229 triệu token mà $KMNO vẫn leo +8,16% lên 0,01691 sát đỉnh ngày, lực đỡ này không yếu đâu ae.\n\nVol 24h 3,97 triệu đô giảm 11,03%, chỉ bằng 3,75% vốn hoá 105,6 triệu, thanh khoản 0,16%; 30 ngày vẫn -28,8% nên mới là nhịp hồi.\n\nMình chưa đuổi long sát đỉnh, canh hồi 0,0162-0,0164 giữ được mới long ngắn vì funding OKX +0,005%, OI 0,34 triệu; mất 0,0159 mình bỏ kèo.\n\nFDV 168,21 triệu, holders 55,01k ví, ae cược unlock được hấp thụ hết hay cú hồi này chỉ để xả vào long đuổi?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/kmno-unlock-20261223-1611.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-23T09:09:53Z",
       "status": "pending"
     }
   ]
