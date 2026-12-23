@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "nes-funding-20261223-1722",
-      "text": "Funding âm sâu mà giá vẫn xanh, $NES +6,7% lên 0,05621 thì short đang trả tiền cho long ae.\n\nVol 24h 2,3 triệu đô tăng 17,52%, bằng 13,1% vốn hoá 17,22 triệu; OI chỉ 0,36 triệu, thanh lý long 340 đô, short 314 đô.\n\nMình chờ hồi 0,0545-0,0552 giữ được mới long ngắn vì funding OKX -0,093%, mất 0,0538 mình bỏ; đỉnh ngày 0,0615 còn xa, đuổi dễ dính xả.\n\nLưu hành 306,45/1.040 triệu, FDV 58,88 triệu, 30 ngày -65,24% thì ae cược short bị ép tiếp hay chỉ hồi kỹ thuật?",
-      "orbit_text": "Funding âm sâu mà giá vẫn xanh, $NES +6,7% lên 0,05621 thì short đang trả tiền cho long ae.\n\nVol 24h 2,3 triệu đô tăng 17,52%, bằng 13,1% vốn hoá 17,22 triệu; OI chỉ 0,36 triệu, thanh lý long 340 đô, short 314 đô.\n\nMình chờ hồi 0,0545-0,0552 giữ được mới long ngắn vì funding OKX -0,093%, mất 0,0538 mình bỏ; đỉnh ngày 0,0615 còn xa, đuổi dễ dính xả.\n\nLưu hành 306,45/1.040 triệu, FDV 58,88 triệu, 30 ngày -65,24% thì ae cược short bị ép tiếp hay chỉ hồi kỹ thuật?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/nes-funding-20261223-1722.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-23T10:22:28Z",
-      "status": "pending"
-    },
-    {
       "id": "comp-rebound-20261223-1750",
       "text": "Đỉnh cũ 854 đô giờ còn 9,94, $COMP +6,17% một ngày mà vẫn -98,84% từ đỉnh ae.\n\nVol 24h 12,11 triệu đô tăng 1,73%, bằng 12,21% vốn hoá 99,35 triệu; lưu hành 9,99/10 triệu, gần như không còn áp lực unlock.\n\nMình chỉ long ngắn nếu hồi 9,65-9,75 giữ được, vì funding OKX +0,01%, OI 0,78 triệu còn mỏng; mất 9,45 mình bỏ, không đuổi sát đỉnh ngày 9,98.\n\n7 ngày vẫn -6,37%, 30 ngày -42,86% thì nhịp xanh này dễ là short đóng bớt hơn sóng mới ae ạ!",
       "orbit_text": "Đỉnh cũ 854 đô giờ còn 9,94, $COMP +6,17% một ngày mà vẫn -98,84% từ đỉnh ae.\n\nVol 24h 12,11 triệu đô tăng 1,73%, bằng 12,21% vốn hoá 99,35 triệu; lưu hành 9,99/10 triệu, gần như không còn áp lực unlock.\n\nMình chỉ long ngắn nếu hồi 9,65-9,75 giữ được, vì funding OKX +0,01%, OI 0,78 triệu còn mỏng; mất 9,45 mình bỏ, không đuổi sát đỉnh ngày 9,98.\n\n7 ngày vẫn -6,37%, 30 ngày -42,86% thì nhịp xanh này dễ là short đóng bớt hơn sóng mới ae ạ!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/meme-funding-20261223-1922.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-23T12:22:15Z",
+      "status": "pending"
+    },
+    {
+      "id": "wlfi-charity-20261223-1951",
+      "text": "Cổ phần 49% từng mua 500 triệu đô chuyển cho quỹ từ thiện, $WLFI lên 0,0075 rồi trả về 0,006807, tin tốt hay nảy sau đáy ae?\n\nGiá +12,76% trong 24h, vol 66,74 triệu tăng 175,1% bằng 36,86% vốn hoá 181,56 triệu, nhưng 30 ngày vẫn -84,17%, cách đỉnh cũ -97,94%.\n\nMình không short đuổi vì funding OKX -0,216%, OI chỉ 3,77 triệu, short đông dễ squeeze; chờ hồi 0,0071-0,0073 mới xét, đóng trên 0,0075 mình bỏ.\n\nLưu hành 26,67/100 tỷ, holders 154,74k ví, ae tin cú hồi này giữ trên 0,0065 không?",
+      "orbit_text": "Cổ phần 49% từng mua 500 triệu đô chuyển cho quỹ từ thiện, $WLFI lên 0,0075 rồi trả về 0,006807, tin tốt hay nảy sau đáy ae?\n\nGiá +12,76% trong 24h, vol 66,74 triệu tăng 175,1% bằng 36,86% vốn hoá 181,56 triệu, nhưng 30 ngày vẫn -84,17%, cách đỉnh cũ -97,94%.\n\nMình không short đuổi vì funding OKX -0,216%, OI chỉ 3,77 triệu, short đông dễ squeeze; chờ hồi 0,0071-0,0073 mới xét, đóng trên 0,0075 mình bỏ.\n\nLưu hành 26,67/100 tỷ, holders 154,74k ví, ae tin cú hồi này giữ trên 0,0065 không?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/wlfi-charity-20261223-1951.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-23T12:52:24Z",
       "status": "pending"
     }
   ]
