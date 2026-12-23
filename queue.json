@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jto-buyback-20261223-1313",
-      "text": "Mới chạm đáy 0,1347 hôm 21/12 mà $JTO nay bật +8,06% lên 0,1476, vốn hoá 81,55 triệu đô ae?\n\nVol 24h 14,69 triệu giảm 4,23%, bằng 17,86% vốn hoá, thanh khoản 0,80%; mua lại rồi đốt 1,3 triệu coin bằng 0,13% tổng cung.\n\nMình nghiêng chờ long ngắn hơn là đuổi giá, funding OKX +0,003% gần như trung tính, OI 1,21 triệu; giữ trên 0,145 mới tính, thủng 0,14 mình bỏ.\n\nLưu hành 552,3/985,22 triệu, FDV 145,48 triệu, từ đỉnh 6,01 đô bay 97,54%, 30 ngày -37,61% thì đừng FOMO đuổi đỉnh ngắn nhé!",
-      "orbit_text": "Mới chạm đáy 0,1347 hôm 21/12 mà $JTO nay bật +8,06% lên 0,1476, vốn hoá 81,55 triệu đô ae?\n\nVol 24h 14,69 triệu giảm 4,23%, bằng 17,86% vốn hoá, thanh khoản 0,80%; mua lại rồi đốt 1,3 triệu coin bằng 0,13% tổng cung.\n\nMình nghiêng chờ long ngắn hơn là đuổi giá, funding OKX +0,003% gần như trung tính, OI 1,21 triệu; giữ trên 0,145 mới tính, thủng 0,14 mình bỏ.\n\nLưu hành 552,3/985,22 triệu, FDV 145,48 triệu, từ đỉnh 6,01 đô bay 97,54%, 30 ngày -37,61% thì đừng FOMO đuổi đỉnh ngắn nhé!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/jto-buyback-20261223-1313.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-23T06:13:28Z",
-      "status": "pending"
-    },
-    {
       "id": "mon-unlock-20261223-1334",
       "text": "Mai 24/12 mở khoá 493-992 triệu coin mà $MON vẫn +10,07% lên 0,008154, mua trước hay chờ xả ae?\n\nVol 24h 25,82 triệu tăng 80,55%, bằng 12,19% vốn hoá 211,87 triệu; chỗ mở khoá trị giá 4-8,1 triệu, bằng 1,9-3,8% lưu hành.\n\nMình chưa đuổi long sát đỉnh 0,008322, funding OKX -0,005% short vẫn trả tiền, OI 1,73 triệu; giữ 0,008 mới canh long, thủng 0,0078 bỏ.\n\nLưu hành 25,98/101,99 tỷ, FDV 930,95 triệu gấp 4,4 lần vốn hoá, holders 10,2k ví, ae cược hấp thụ nổi unlock hay short đón đầu?",
       "orbit_text": "Mai 24/12 mở khoá 493-992 triệu coin mà $MON vẫn +10,07% lên 0,008154, mua trước hay chờ xả ae?\n\nVol 24h 25,82 triệu tăng 80,55%, bằng 12,19% vốn hoá 211,87 triệu; chỗ mở khoá trị giá 4-8,1 triệu, bằng 1,9-3,8% lưu hành.\n\nMình chưa đuổi long sát đỉnh 0,008322, funding OKX -0,005% short vẫn trả tiền, OI 1,73 triệu; giữ 0,008 mới canh long, thủng 0,0078 bỏ.\n\nLưu hành 25,98/101,99 tỷ, FDV 930,95 triệu gấp 4,4 lần vốn hoá, holders 10,2k ví, ae cược hấp thụ nổi unlock hay short đón đầu?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/allo-thinliq-20261223-1502.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-23T08:02:49Z",
+      "status": "pending"
+    },
+    {
+      "id": "algo-chess-20261223-1517",
+      "text": "Hộ chiếu số check-in giải cờ vua vừa ra mắt trên mạng Algorand mà $ALGO đã +12,51% lên 0,1077, đỉnh ngày 0,1115 ae?\n\nVol 24h 125,99 triệu đô tăng 51,48%, bằng 12,89% vốn hoá 979,21 triệu, lưu hành 9,08/10 tỷ nên cung pha loãng còn ít.\n\nMình nghiêng long ngắn nếu giữ 0,105-0,106 vì funding OKX +0,01% chưa nóng, OI 6,84 triệu; mất 0,101 kèm vol mình bỏ.\n\n7 ngày +9,78%, 30 ngày +37,46% mà vẫn -96,98% từ đỉnh 3,56, ae cược phá 0,1115 tiếp hay short vì tin này quá nhỏ so vốn hoá gần tỷ đô?",
+      "orbit_text": "Hộ chiếu số check-in giải cờ vua vừa ra mắt trên mạng Algorand mà $ALGO đã +12,51% lên 0,1077, đỉnh ngày 0,1115 ae?\n\nVol 24h 125,99 triệu đô tăng 51,48%, bằng 12,89% vốn hoá 979,21 triệu, lưu hành 9,08/10 tỷ nên cung pha loãng còn ít.\n\nMình nghiêng long ngắn nếu giữ 0,105-0,106 vì funding OKX +0,01% chưa nóng, OI 6,84 triệu; mất 0,101 kèm vol mình bỏ.\n\n7 ngày +9,78%, 30 ngày +37,46% mà vẫn -96,98% từ đỉnh 3,56, ae cược phá 0,1115 tiếp hay short vì tin này quá nhỏ so vốn hoá gần tỷ đô?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/algo-chess-20261223-1517.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-23T08:18:02Z",
       "status": "pending"
     }
   ]
