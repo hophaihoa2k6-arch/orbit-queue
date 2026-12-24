@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ena-tvl-20261224-1541",
-      "text": "TVL 5,35 tỷ đô gấp 3 lần vốn hoá 1,79 tỷ mà $ENA mới +9,66% lên 0,1318, định giá này còn rẻ hay bẫy ae?\n\nVol 24h 307,4 triệu giảm 4,42%, bằng 17,29% vốn hoá, thanh khoản chỉ 0,39%; chưa rõ tin riêng, giá chọc 0,1342 rồi chưa qua được.\n\nMình không đuổi long sát đỉnh, canh hồi 0,127-0,129 nếu giữ được vì funding OKX gần 0%, OI 15,2 triệu còn nhẹ; mất 0,124 mình bỏ.\n\nLưu hành 13,59/15 tỷ, FDV 1,96 tỷ, holders 110,69k ví, ae thấy phá 0,1342 mới đáng đuổi hay chờ hồi sâu hơn?",
-      "orbit_text": "TVL 5,35 tỷ đô gấp 3 lần vốn hoá 1,79 tỷ mà $ENA mới +9,66% lên 0,1318, định giá này còn rẻ hay bẫy ae?\n\nVol 24h 307,4 triệu giảm 4,42%, bằng 17,29% vốn hoá, thanh khoản chỉ 0,39%; chưa rõ tin riêng, giá chọc 0,1342 rồi chưa qua được.\n\nMình không đuổi long sát đỉnh, canh hồi 0,127-0,129 nếu giữ được vì funding OKX gần 0%, OI 15,2 triệu còn nhẹ; mất 0,124 mình bỏ.\n\nLưu hành 13,59/15 tỷ, FDV 1,96 tỷ, holders 110,69k ví, ae thấy phá 0,1342 mới đáng đuổi hay chờ hồi sâu hơn?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ena-tvl-20261224-1541.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T08:41:24Z",
-      "status": "pending"
-    },
-    {
       "id": "lit-shortliq-20261224-1601",
       "text": "Short bị thanh lý 32k đô, long chỉ 11k, mà $LIT bật +9,7% lên 2,41 sát đỉnh 2,422, short đang bị ép rõ ae!\n\nVol 24h 32,71 triệu giảm 30,13%, bằng 5,46% vốn hoá 603,14 triệu, thanh khoản 0,39%; 7 ngày vẫn -1,65% nên chưa đảo chiều.\n\nMình chưa đuổi long sát đỉnh, canh hồi 2,34-2,36 giữ được mới long ngắn vì funding OKX +0,005%, OI 14,22 triệu; mất 2,31 mình bỏ.\n\nLưu hành mới 250/1 tỷ, FDV 2,39 tỷ gấp gần 4 lần vốn hoá, holders 13,57k ví, kéo mỏng này long đuổi đỉnh dễ dính xả ngược lắm ae!",
       "orbit_text": "Short bị thanh lý 32k đô, long chỉ 11k, mà $LIT bật +9,7% lên 2,41 sát đỉnh 2,422, short đang bị ép rõ ae!\n\nVol 24h 32,71 triệu giảm 30,13%, bằng 5,46% vốn hoá 603,14 triệu, thanh khoản 0,39%; 7 ngày vẫn -1,65% nên chưa đảo chiều.\n\nMình chưa đuổi long sát đỉnh, canh hồi 2,34-2,36 giữ được mới long ngắn vì funding OKX +0,005%, OI 14,22 triệu; mất 2,31 mình bỏ.\n\nLưu hành mới 250/1 tỷ, FDV 2,39 tỷ gấp gần 4 lần vốn hoá, holders 13,57k ví, kéo mỏng này long đuổi đỉnh dễ dính xả ngược lắm ae!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ray-tvl-20261224-1732.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T10:32:30Z",
+      "status": "pending"
+    },
+    {
+      "id": "inj-burn-20261224-1748",
+      "text": "Đốt chưa tới 0,01% nguồn cung mà $INJ đã +6,6% lên 5,35, sát đỉnh ngày 5,36 luôn ae.\n\nĐợt buyback tháng 12 chỉ đốt 8.850 token, doanh thu chia hơn 49k đô; vol 24h 74,38 triệu bằng 13,9% vốn hoá 535,15 triệu, còn TVL chỉ 3,05 triệu.\n\nMình không đuổi long ở 5,35, chờ hồi 5,15-5,20 giữ được mới cân nhắc vì funding OKX +0,01%, OI 3,52 triệu chưa nóng; mất 5,05 mình bỏ.\n\nTổng lượng đã đốt đạt 7,325 triệu token, ae thấy sóng này do cung giảm thật hay chỉ là short bị ép đóng gần đỉnh ngày?",
+      "orbit_text": "Đốt chưa tới 0,01% nguồn cung mà $INJ đã +6,6% lên 5,35, sát đỉnh ngày 5,36 luôn ae.\n\nĐợt buyback tháng 12 chỉ đốt 8.850 token, doanh thu chia hơn 49k đô; vol 24h 74,38 triệu bằng 13,9% vốn hoá 535,15 triệu, còn TVL chỉ 3,05 triệu.\n\nMình không đuổi long ở 5,35, chờ hồi 5,15-5,20 giữ được mới cân nhắc vì funding OKX +0,01%, OI 3,52 triệu chưa nóng; mất 5,05 mình bỏ.\n\nTổng lượng đã đốt đạt 7,325 triệu token, ae thấy sóng này do cung giảm thật hay chỉ là short bị ép đóng gần đỉnh ngày?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/inj-burn-20261224-1748.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T10:48:30Z",
       "status": "pending"
     }
   ]
