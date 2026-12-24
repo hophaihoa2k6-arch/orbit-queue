@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "yb-cliff-20261224-1105",
-      "text": "Đỉnh ngày 0,06422 rơi thẳng về 0,05549, $YB mất 9,7% trong 24h dù TVL 54,762 triệu gấp 3 lần vốn hoá!\n\nVol 24h 2,76 triệu đô, vốn hoá 18,079 triệu, FDV 42,445 triệu; OI phái sinh 9,292 triệu bằng hơn nửa vốn hoá, chưa rõ tin xấu.\n\nMình chưa bắt đáy, chờ short hồi 0,058-0,060 vì funding OKX +0,005% còn dương, OI trên OKX chỉ 0,262 triệu; lấy lại 0,0615 kèm vol mình bỏ short.\n\nLưu hành 325,824/764,955 triệu, tối đa 1 tỷ, TVL to mà token cứ trượt thì ae long ở đây phải cứng tay lắm đấy!",
-      "orbit_text": "Đỉnh ngày 0,06422 rơi thẳng về 0,05549, $YB mất 9,7% trong 24h dù TVL 54,762 triệu gấp 3 lần vốn hoá!\n\nVol 24h 2,76 triệu đô, vốn hoá 18,079 triệu, FDV 42,445 triệu; OI phái sinh 9,292 triệu bằng hơn nửa vốn hoá, chưa rõ tin xấu.\n\nMình chưa bắt đáy, chờ short hồi 0,058-0,060 vì funding OKX +0,005% còn dương, OI trên OKX chỉ 0,262 triệu; lấy lại 0,0615 kèm vol mình bỏ short.\n\nLưu hành 325,824/764,955 triệu, tối đa 1 tỷ, TVL to mà token cứ trượt thì ae long ở đây phải cứng tay lắm đấy!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/yb-cliff-20261224-1105.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T04:04:58Z",
-      "status": "pending"
-    },
-    {
       "id": "river-oi-20261224-1128",
       "text": "OI phái sinh $RIVER 66,01 triệu đô to hơn vốn hoá 49,59 triệu, đòn bẩy chất đống mà giá vẫn +8,4% lên 1,20?\n\nBiên 24h 1,05-1,30, 7 ngày +36,01%, 30 ngày +96,94%; vol 8,71 triệu, FDV 120,14 triệu gấp 2,4 lần vốn hoá, TVL 12,08 triệu, chưa rõ tin dẫn dắt.\n\nMình không long đuổi dưới đỉnh 1,30 khi funding OKX +0,005%, OI OKX 5,95 triệu, chỉ canh short hồi 1,27-1,30; đóng trên 1,32 mình bỏ.\n\nLưu hành 41,28/100 triệu, ae cược phá 1,30 chạy tiếp hay chỗ xả của người mua sớm?",
       "orbit_text": "OI phái sinh $RIVER 66,01 triệu đô to hơn vốn hoá 49,59 triệu, đòn bẩy chất đống mà giá vẫn +8,4% lên 1,20?\n\nBiên 24h 1,05-1,30, 7 ngày +36,01%, 30 ngày +96,94%; vol 8,71 triệu, FDV 120,14 triệu gấp 2,4 lần vốn hoá, TVL 12,08 triệu, chưa rõ tin dẫn dắt.\n\nMình không long đuổi dưới đỉnh 1,30 khi funding OKX +0,005%, OI OKX 5,95 triệu, chỉ canh short hồi 1,27-1,30; đóng trên 1,32 mình bỏ.\n\nLưu hành 41,28/100 triệu, ae cược phá 1,30 chạy tiếp hay chỗ xả của người mua sớm?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/plume-oi-20261224-1253.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T05:54:12Z",
+      "status": "pending"
+    },
+    {
+      "id": "ethfi-cashback-20261224-1315",
+      "text": "TVL 3,03 tỷ mà vốn hoá $ETHFI chỉ 355,28 triệu đô, giá +7,4% lên 0,3558 dù 7 ngày -2,09% ae?\n\nVol 24h 18,95 triệu bằng 5,33% vốn hoá, OI phái sinh 51,92 triệu; 30 ngày tới 10/12, 1,52 triệu coin trị giá 1,16 triệu đô được mua trả cashback, không đốt, người nhận vẫn bán được.\n\nMình chờ long khi retest 0,35 giữ được, không đuổi 0,3623; funding OKX +0,005%, OI OKX 3,02 triệu, thủng 0,345 bỏ.\n\nLưu hành 998,5/1.000 triệu, từ đỉnh 8,53 bay 95,83%, lực mua cashback đủ kéo tiếp hay chỉ nảy ae?",
+      "orbit_text": "TVL 3,03 tỷ mà vốn hoá $ETHFI chỉ 355,28 triệu đô, giá +7,4% lên 0,3558 dù 7 ngày -2,09% ae?\n\nVol 24h 18,95 triệu bằng 5,33% vốn hoá, OI phái sinh 51,92 triệu; 30 ngày tới 10/12, 1,52 triệu coin trị giá 1,16 triệu đô được mua trả cashback, không đốt, người nhận vẫn bán được.\n\nMình chờ long khi retest 0,35 giữ được, không đuổi 0,3623; funding OKX +0,005%, OI OKX 3,02 triệu, thủng 0,345 bỏ.\n\nLưu hành 998,5/1.000 triệu, từ đỉnh 8,53 bay 95,83%, lực mua cashback đủ kéo tiếp hay chỉ nảy ae?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ethfi-cashback-20261224-1315.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T06:16:13Z",
       "status": "pending"
     }
   ]
