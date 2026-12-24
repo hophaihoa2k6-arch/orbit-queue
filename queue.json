@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "inj-burn-20261224-1748",
-      "text": "Đốt chưa tới 0,01% nguồn cung mà $INJ đã +6,6% lên 5,35, sát đỉnh ngày 5,36 luôn ae.\n\nĐợt buyback tháng 12 chỉ đốt 8.850 token, doanh thu chia hơn 49k đô; vol 24h 74,38 triệu bằng 13,9% vốn hoá 535,15 triệu, còn TVL chỉ 3,05 triệu.\n\nMình không đuổi long ở 5,35, chờ hồi 5,15-5,20 giữ được mới cân nhắc vì funding OKX +0,01%, OI 3,52 triệu chưa nóng; mất 5,05 mình bỏ.\n\nTổng lượng đã đốt đạt 7,325 triệu token, ae thấy sóng này do cung giảm thật hay chỉ là short bị ép đóng gần đỉnh ngày?",
-      "orbit_text": "Đốt chưa tới 0,01% nguồn cung mà $INJ đã +6,6% lên 5,35, sát đỉnh ngày 5,36 luôn ae.\n\nĐợt buyback tháng 12 chỉ đốt 8.850 token, doanh thu chia hơn 49k đô; vol 24h 74,38 triệu bằng 13,9% vốn hoá 535,15 triệu, còn TVL chỉ 3,05 triệu.\n\nMình không đuổi long ở 5,35, chờ hồi 5,15-5,20 giữ được mới cân nhắc vì funding OKX +0,01%, OI 3,52 triệu chưa nóng; mất 5,05 mình bỏ.\n\nTổng lượng đã đốt đạt 7,325 triệu token, ae thấy sóng này do cung giảm thật hay chỉ là short bị ép đóng gần đỉnh ngày?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/inj-burn-20261224-1748.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T10:48:30Z",
-      "status": "pending"
-    },
-    {
       "id": "wld-fundneg-20261224-1810",
       "text": "Giá +10,4% lên 0,2691 mà funding OKX vẫn âm -0,0064%, short còn đang trả tiền cho long ở $WLD ae ạ.\n\nVol 24h 169,55 triệu đô bằng 16,35% vốn hoá 1,037 tỷ, lưu hành 3,85/10 tỷ token, 7 ngày đã +32,44%.\n\nMình không đuổi long sát đỉnh ngày 0,2714, chờ hồi 0,260-0,263 giữ được mới long ngắn vì OI OKX 20,64 triệu chưa quá nóng; mất 0,255 mình bỏ.\n\n30 ngày mới +14,44% mà 7 ngày chạy hơn gấp đôi, đây là short squeeze tiếp diễn hay ae long đang vào đúng đoạn cuối sóng?",
       "orbit_text": "Giá +10,4% lên 0,2691 mà funding OKX vẫn âm -0,0064%, short còn đang trả tiền cho long ở $WLD ae ạ.\n\nVol 24h 169,55 triệu đô bằng 16,35% vốn hoá 1,037 tỷ, lưu hành 3,85/10 tỷ token, 7 ngày đã +32,44%.\n\nMình không đuổi long sát đỉnh ngày 0,2714, chờ hồi 0,260-0,263 giữ được mới long ngắn vì OI OKX 20,64 triệu chưa quá nóng; mất 0,255 mình bỏ.\n\n30 ngày mới +14,44% mà 7 ngày chạy hơn gấp đôi, đây là short squeeze tiếp diễn hay ae long đang vào đúng đoạn cuối sóng?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/sent-fdv-20261224-1933.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T12:33:30.788768Z",
+      "status": "pending"
+    },
+    {
+      "id": "grass-voldiv-20261224-2004",
+      "text": "Giá +8,7% lên 0,3271 mà vol giảm 14,07% còn 10,15 triệu, $GRASS kéo bằng niềm tin hay tiền núp chờ ae?\n\nVốn hoá 79,78 triệu, vol/vốn hoá 12,71%, liq/vốn hoá chỉ 0,48%, FDV 327,11 triệu gấp 4,1 lần; chưa rõ tin kéo, tháng này -12,01%.\n\nMình chưa short ngược, funding OKX +0,005%, OI 2,97 triệu mỏng; long đuổi sát đỉnh ngày 0,3297 cũng ngại, chờ hồi 0,32 giữ được mới tính, thủng 0,313 bỏ.\n\nHolders 317,5k, tuần +10,29% mà còn cách đỉnh cũ 3,89 tới -91,6%, ae long tiếp hay chờ nguội?",
+      "orbit_text": "Giá +8,7% lên 0,3271 mà vol giảm 14,07% còn 10,15 triệu, $GRASS kéo bằng niềm tin hay tiền núp chờ ae?\n\nVốn hoá 79,78 triệu, vol/vốn hoá 12,71%, liq/vốn hoá chỉ 0,48%, FDV 327,11 triệu gấp 4,1 lần; chưa rõ tin kéo, tháng này -12,01%.\n\nMình chưa short ngược, funding OKX +0,005%, OI 2,97 triệu mỏng; long đuổi sát đỉnh ngày 0,3297 cũng ngại, chờ hồi 0,32 giữ được mới tính, thủng 0,313 bỏ.\n\nHolders 317,5k, tuần +10,29% mà còn cách đỉnh cũ 3,89 tới -91,6%, ae long tiếp hay chờ nguội?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/grass-voldiv-20261224-2004.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T13:05:22Z",
       "status": "pending"
     }
   ]
