@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "parti-unlock-20261224-1443",
-      "text": "Mai mở khoá 9,06 triệu $PARTI trị giá 267k đô mà hôm nay giá đã -7,88% về 0,02936, ae thấy mùi xả trước không?\n\nVol 24h 7,21 triệu đô tăng 17,32%, bằng 36,13% vốn hoá 19,96 triệu, thanh khoản chỉ 2,51% vốn hoá nên trượt giá rất dễ.\n\nMình nghiêng short hồi 0,0300-0,0305 hơn bắt long, funding OKX +0,005%, OI 0,62 triệu; vượt 0,0308 kèm vol mình bỏ kèo short.\n\nLưu hành 680,03 triệu/1 tỷ, FDV 29,36 triệu, holders 172,11k ví, mai mở khoá xong xả tiếp hay tạo đáy cho long ae?",
-      "orbit_text": "Mai mở khoá 9,06 triệu $PARTI trị giá 267k đô mà hôm nay giá đã -7,88% về 0,02936, ae thấy mùi xả trước không?\n\nVol 24h 7,21 triệu đô tăng 17,32%, bằng 36,13% vốn hoá 19,96 triệu, thanh khoản chỉ 2,51% vốn hoá nên trượt giá rất dễ.\n\nMình nghiêng short hồi 0,0300-0,0305 hơn bắt long, funding OKX +0,005%, OI 0,62 triệu; vượt 0,0308 kèm vol mình bỏ kèo short.\n\nLưu hành 680,03 triệu/1 tỷ, FDV 29,36 triệu, holders 172,11k ví, mai mở khoá xong xả tiếp hay tạo đáy cho long ae?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/parti-unlock-20261224-1443.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T07:43:39Z",
-      "status": "pending"
-    },
-    {
       "id": "blur-thinvol-20261224-1514",
       "text": "Vol 24h 10,89 triệu đô lớn hơn vốn hoá 9,23 triệu mà $BLUR +9,83% lên 0,003188 ae?\n\nVol tăng 55,66%, bằng 118,07% vốn hoá, thanh khoản chỉ 0,18% vốn hoá; chưa rõ tin riêng, 30 ngày vẫn -59,97%, 7 ngày +12,11%.\n\nMình không đuổi long sát đỉnh 0,003272, chỉ canh hồi 0,00305-0,00310 nếu giữ được vì funding OKX +0,005%, OI 0,58 triệu; mất 0,00297 mình bỏ.\n\nLưu hành 2,96/3 tỷ, FDV 9,36 triệu, holders 51,51k ví, cung gần hết mà thanh khoản mỏng, long đuổi dễ bị úp ngược lắm ae!",
       "orbit_text": "Vol 24h 10,89 triệu đô lớn hơn vốn hoá 9,23 triệu mà $BLUR +9,83% lên 0,003188 ae?\n\nVol tăng 55,66%, bằng 118,07% vốn hoá, thanh khoản chỉ 0,18% vốn hoá; chưa rõ tin riêng, 30 ngày vẫn -59,97%, 7 ngày +12,11%.\n\nMình không đuổi long sát đỉnh 0,003272, chỉ canh hồi 0,00305-0,00310 nếu giữ được vì funding OKX +0,005%, OI 0,58 triệu; mất 0,00297 mình bỏ.\n\nLưu hành 2,96/3 tỷ, FDV 9,36 triệu, holders 51,51k ví, cung gần hết mà thanh khoản mỏng, long đuổi dễ bị úp ngược lắm ae!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/useless-voldiv-20261224-1615.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T09:16:32Z",
+      "status": "pending"
+    },
+    {
+      "id": "axis-squeeze-20261224-1646",
+      "text": "Funding âm tới -0,0629% mà $AXIS vẫn leo +10,71% lên 0,06704, short đang trả tiền để gồng ngược sóng ae.\n\nVol 24h 11,49 triệu đô tăng 0,7%, bằng 84,4% vốn hoá 13,75 triệu, thanh khoản 17,74%; FDV 67,04 triệu gấp gần 5 lần.\n\nMình nghiêng long ngắn nếu hồi 0,0645-0,0655 giữ được, vì OI OKX chỉ 0,33 triệu nên một nhịp cover short cũng đủ giật; mất 0,063 mình bỏ kèo.\n\nLưu hành 205,17/1.000 triệu, holders 8,15k ví, từ đỉnh 0,37 vẫn -81,94% nên đừng đuổi giá xanh ae ạ!",
+      "orbit_text": "Funding âm tới -0,0629% mà $AXIS vẫn leo +10,71% lên 0,06704, short đang trả tiền để gồng ngược sóng ae.\n\nVol 24h 11,49 triệu đô tăng 0,7%, bằng 84,4% vốn hoá 13,75 triệu, thanh khoản 17,74%; FDV 67,04 triệu gấp gần 5 lần.\n\nMình nghiêng long ngắn nếu hồi 0,0645-0,0655 giữ được, vì OI OKX chỉ 0,33 triệu nên một nhịp cover short cũng đủ giật; mất 0,063 mình bỏ kèo.\n\nLưu hành 205,17/1.000 triệu, holders 8,15k ví, từ đỉnh 0,37 vẫn -81,94% nên đừng đuổi giá xanh ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/axis-squeeze-20261224-1646.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T09:47:27Z",
       "status": "pending"
     }
   ]
