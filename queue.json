@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "tria-funding-20261224-1221",
-      "text": "Funding OKX +0,075% mà $TRIA vẫn dựng cột +11,4% lên 0,00242, long đang trả tiền để đuổi giá ae?\n\nVol 24h 1,12 triệu đô bằng khoảng 21% vốn hoá 5,22 triệu, FDV 24,20 triệu; chưa rõ tin riêng, cú kéo dồn ở cuối phiên.\n\nMình không long đuổi sát đỉnh ngày 0,002436, chờ retest 0,00235-0,00238 giữ được mới tính long ngắn; thủng 0,00230 kèm vol mình bỏ.\n\nLưu hành 2.158/10.000 triệu, OI OKX chỉ 0,32 triệu nên một lệnh lớn cũng đủ quét hai đầu, ae đứng ngoài hay canh short funding này?",
-      "orbit_text": "Funding OKX +0,075% mà $TRIA vẫn dựng cột +11,4% lên 0,00242, long đang trả tiền để đuổi giá ae?\n\nVol 24h 1,12 triệu đô bằng khoảng 21% vốn hoá 5,22 triệu, FDV 24,20 triệu; chưa rõ tin riêng, cú kéo dồn ở cuối phiên.\n\nMình không long đuổi sát đỉnh ngày 0,002436, chờ retest 0,00235-0,00238 giữ được mới tính long ngắn; thủng 0,00230 kèm vol mình bỏ.\n\nLưu hành 2.158/10.000 triệu, OI OKX chỉ 0,32 triệu nên một lệnh lớn cũng đủ quét hai đầu, ae đứng ngoài hay canh short funding này?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/tria-funding-20261224-1221.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T05:22:18Z",
-      "status": "pending"
-    },
-    {
       "id": "plume-oi-20261224-1253",
       "text": "30 ngày -23,6% mà $PLUME bật +8,8% lên 0,008336, dí đỉnh ngày 0,008434, hồi thật hay kéo xả ae?\n\nVol 24h 7,84 triệu đô bằng 13% vốn hoá 60,37 triệu, FDV 83,36 triệu; chưa rõ tin riêng, OI phái sinh tổng 17,90 triệu gấp 2,3 lần vol.\n\nMình không long đuổi, chờ retest 0,00815-0,00820 giữ được mới long ngắn, funding OKX +0,005% khá hiền, OI OKX chỉ 0,19 triệu; thủng 0,00805 mình bỏ.\n\nLưu hành 7.242/10.000 triệu, từ đỉnh 0,2475 bay 96,6%, OI dày thế này quét hai đầu đau lắm ae ạ!",
       "orbit_text": "30 ngày -23,6% mà $PLUME bật +8,8% lên 0,008336, dí đỉnh ngày 0,008434, hồi thật hay kéo xả ae?\n\nVol 24h 7,84 triệu đô bằng 13% vốn hoá 60,37 triệu, FDV 83,36 triệu; chưa rõ tin riêng, OI phái sinh tổng 17,90 triệu gấp 2,3 lần vol.\n\nMình không long đuổi, chờ retest 0,00815-0,00820 giữ được mới long ngắn, funding OKX +0,005% khá hiền, OI OKX chỉ 0,19 triệu; thủng 0,00805 mình bỏ.\n\nLưu hành 7.242/10.000 triệu, từ đỉnh 0,2475 bay 96,6%, OI dày thế này quét hai đầu đau lắm ae ạ!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/home-vol-20261224-1412.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T07:12:20Z",
+      "status": "pending"
+    },
+    {
+      "id": "parti-unlock-20261224-1443",
+      "text": "Mai mở khoá 9,06 triệu $PARTI trị giá 267k đô mà hôm nay giá đã -7,88% về 0,02936, ae thấy mùi xả trước không?\n\nVol 24h 7,21 triệu đô tăng 17,32%, bằng 36,13% vốn hoá 19,96 triệu, thanh khoản chỉ 2,51% vốn hoá nên trượt giá rất dễ.\n\nMình nghiêng short hồi 0,0300-0,0305 hơn bắt long, funding OKX +0,005%, OI 0,62 triệu; vượt 0,0308 kèm vol mình bỏ kèo short.\n\nLưu hành 680,03 triệu/1 tỷ, FDV 29,36 triệu, holders 172,11k ví, mai mở khoá xong xả tiếp hay tạo đáy cho long ae?",
+      "orbit_text": "Mai mở khoá 9,06 triệu $PARTI trị giá 267k đô mà hôm nay giá đã -7,88% về 0,02936, ae thấy mùi xả trước không?\n\nVol 24h 7,21 triệu đô tăng 17,32%, bằng 36,13% vốn hoá 19,96 triệu, thanh khoản chỉ 2,51% vốn hoá nên trượt giá rất dễ.\n\nMình nghiêng short hồi 0,0300-0,0305 hơn bắt long, funding OKX +0,005%, OI 0,62 triệu; vượt 0,0308 kèm vol mình bỏ kèo short.\n\nLưu hành 680,03 triệu/1 tỷ, FDV 29,36 triệu, holders 172,11k ví, mai mở khoá xong xả tiếp hay tạo đáy cho long ae?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/parti-unlock-20261224-1443.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T07:43:39Z",
       "status": "pending"
     }
   ]
