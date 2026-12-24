@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "plume-oi-20261224-1253",
-      "text": "30 ngày -23,6% mà $PLUME bật +8,8% lên 0,008336, dí đỉnh ngày 0,008434, hồi thật hay kéo xả ae?\n\nVol 24h 7,84 triệu đô bằng 13% vốn hoá 60,37 triệu, FDV 83,36 triệu; chưa rõ tin riêng, OI phái sinh tổng 17,90 triệu gấp 2,3 lần vol.\n\nMình không long đuổi, chờ retest 0,00815-0,00820 giữ được mới long ngắn, funding OKX +0,005% khá hiền, OI OKX chỉ 0,19 triệu; thủng 0,00805 mình bỏ.\n\nLưu hành 7.242/10.000 triệu, từ đỉnh 0,2475 bay 96,6%, OI dày thế này quét hai đầu đau lắm ae ạ!",
-      "orbit_text": "30 ngày -23,6% mà $PLUME bật +8,8% lên 0,008336, dí đỉnh ngày 0,008434, hồi thật hay kéo xả ae?\n\nVol 24h 7,84 triệu đô bằng 13% vốn hoá 60,37 triệu, FDV 83,36 triệu; chưa rõ tin riêng, OI phái sinh tổng 17,90 triệu gấp 2,3 lần vol.\n\nMình không long đuổi, chờ retest 0,00815-0,00820 giữ được mới long ngắn, funding OKX +0,005% khá hiền, OI OKX chỉ 0,19 triệu; thủng 0,00805 mình bỏ.\n\nLưu hành 7.242/10.000 triệu, từ đỉnh 0,2475 bay 96,6%, OI dày thế này quét hai đầu đau lắm ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/plume-oi-20261224-1253.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T05:54:12Z",
-      "status": "pending"
-    },
-    {
       "id": "ethfi-cashback-20261224-1315",
       "text": "TVL 3,03 tỷ mà vốn hoá $ETHFI chỉ 355,28 triệu đô, giá +7,4% lên 0,3558 dù 7 ngày -2,09% ae?\n\nVol 24h 18,95 triệu bằng 5,33% vốn hoá, OI phái sinh 51,92 triệu; 30 ngày tới 10/12, 1,52 triệu coin trị giá 1,16 triệu đô được mua trả cashback, không đốt, người nhận vẫn bán được.\n\nMình chờ long khi retest 0,35 giữ được, không đuổi 0,3623; funding OKX +0,005%, OI OKX 3,02 triệu, thủng 0,345 bỏ.\n\nLưu hành 998,5/1.000 triệu, từ đỉnh 8,53 bay 95,83%, lực mua cashback đủ kéo tiếp hay chỉ nảy ae?",
       "orbit_text": "TVL 3,03 tỷ mà vốn hoá $ETHFI chỉ 355,28 triệu đô, giá +7,4% lên 0,3558 dù 7 ngày -2,09% ae?\n\nVol 24h 18,95 triệu bằng 5,33% vốn hoá, OI phái sinh 51,92 triệu; 30 ngày tới 10/12, 1,52 triệu coin trị giá 1,16 triệu đô được mua trả cashback, không đốt, người nhận vẫn bán được.\n\nMình chờ long khi retest 0,35 giữ được, không đuổi 0,3623; funding OKX +0,005%, OI OKX 3,02 triệu, thủng 0,345 bỏ.\n\nLưu hành 998,5/1.000 triệu, từ đỉnh 8,53 bay 95,83%, lực mua cashback đủ kéo tiếp hay chỉ nảy ae?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/parti-unlock-20261224-1443.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T07:43:39Z",
+      "status": "pending"
+    },
+    {
+      "id": "blur-thinvol-20261224-1514",
+      "text": "Vol 24h 10,89 triệu đô lớn hơn vốn hoá 9,23 triệu mà $BLUR +9,83% lên 0,003188 ae?\n\nVol tăng 55,66%, bằng 118,07% vốn hoá, thanh khoản chỉ 0,18% vốn hoá; chưa rõ tin riêng, 30 ngày vẫn -59,97%, 7 ngày +12,11%.\n\nMình không đuổi long sát đỉnh 0,003272, chỉ canh hồi 0,00305-0,00310 nếu giữ được vì funding OKX +0,005%, OI 0,58 triệu; mất 0,00297 mình bỏ.\n\nLưu hành 2,96/3 tỷ, FDV 9,36 triệu, holders 51,51k ví, cung gần hết mà thanh khoản mỏng, long đuổi dễ bị úp ngược lắm ae!",
+      "orbit_text": "Vol 24h 10,89 triệu đô lớn hơn vốn hoá 9,23 triệu mà $BLUR +9,83% lên 0,003188 ae?\n\nVol tăng 55,66%, bằng 118,07% vốn hoá, thanh khoản chỉ 0,18% vốn hoá; chưa rõ tin riêng, 30 ngày vẫn -59,97%, 7 ngày +12,11%.\n\nMình không đuổi long sát đỉnh 0,003272, chỉ canh hồi 0,00305-0,00310 nếu giữ được vì funding OKX +0,005%, OI 0,58 triệu; mất 0,00297 mình bỏ.\n\nLưu hành 2,96/3 tỷ, FDV 9,36 triệu, holders 51,51k ví, cung gần hết mà thanh khoản mỏng, long đuổi dễ bị úp ngược lắm ae!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/blur-thinvol-20261224-1514.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T08:14:29Z",
       "status": "pending"
     }
   ]
