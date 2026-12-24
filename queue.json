@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vvv-ath-20261224-0802",
-      "text": "Cách đỉnh cũ 34,53 chỉ còn 6,44% mà $VVV vẫn lên 32,33 tăng 11,7% trong 24h, tuần này đã +30,64% ae.\n\nVốn hoá 1,61 tỷ đô, vol 53,06 triệu giảm 0,93% nên vol/vốn hoá chỉ 3,33%; chưa rõ tin kéo riêng, đà này tiền futures vào theo.\n\nMình chưa short ngược vì funding OKX chỉ +0,005%, OI 12,08 triệu chưa nóng; long đuổi sát đỉnh cũng ngại, chờ hồi 30,5-31 giữ được mới tính, thủng 29,8 mình bỏ.\n\nLưu hành 49,94/81,38 triệu, holders 162,42k ví, lần này phá 34,53 hay lại bị xả ngay sát đỉnh cũ!",
-      "orbit_text": "Cách đỉnh cũ 34,53 chỉ còn 6,44% mà $VVV vẫn lên 32,33 tăng 11,7% trong 24h, tuần này đã +30,64% ae.\n\nVốn hoá 1,61 tỷ đô, vol 53,06 triệu giảm 0,93% nên vol/vốn hoá chỉ 3,33%; chưa rõ tin kéo riêng, đà này tiền futures vào theo.\n\nMình chưa short ngược vì funding OKX chỉ +0,005%, OI 12,08 triệu chưa nóng; long đuổi sát đỉnh cũng ngại, chờ hồi 30,5-31 giữ được mới tính, thủng 29,8 mình bỏ.\n\nLưu hành 49,94/81,38 triệu, holders 162,42k ví, lần này phá 34,53 hay lại bị xả ngay sát đỉnh cũ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/vvv-ath-20261224-0802.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T01:02:37Z",
-      "status": "pending"
-    },
-    {
       "id": "spk-month-20261224-0826",
       "text": "Tháng này +32,22% mà $SPK còn cách đỉnh cũ -91,37%, nay vọt +12,57% lên 0,01583, còn rẻ hay chạy quá xa ae?\n\nVốn hoá 57,33 triệu, vol 8,16 triệu tăng 43,29%, vol/vốn hoá 14,31%; chưa rõ tin kéo riêng, tiền vào đều không giật cây.\n\nMình chưa short ngược vì funding OKX chỉ +0,005%, OI 0,55 triệu mỏng; long đuổi sát đỉnh 0,01597 cũng ngại, chờ hồi 0,0152 giữ được mới tính, thủng 0,0148 mình bỏ.\n\nLưu hành 3,62/9,99 tỷ, holders 22k ví, FDV 157,58 triệu, ae long tiếp hay chờ nguội mới vào?",
       "orbit_text": "Tháng này +32,22% mà $SPK còn cách đỉnh cũ -91,37%, nay vọt +12,57% lên 0,01583, còn rẻ hay chạy quá xa ae?\n\nVốn hoá 57,33 triệu, vol 8,16 triệu tăng 43,29%, vol/vốn hoá 14,31%; chưa rõ tin kéo riêng, tiền vào đều không giật cây.\n\nMình chưa short ngược vì funding OKX chỉ +0,005%, OI 0,55 triệu mỏng; long đuổi sát đỉnh 0,01597 cũng ngại, chờ hồi 0,0152 giữ được mới tính, thủng 0,0148 mình bỏ.\n\nLưu hành 3,62/9,99 tỷ, holders 22k ví, FDV 157,58 triệu, ae long tiếp hay chờ nguội mới vào?",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/pump-buyback-20261224-0952.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T02:52:35Z",
+      "status": "pending"
+    },
+    {
+      "id": "virtual-rebound-20261224-1021",
+      "text": "7 ngày tăng 21,07% mà 30 ngày vẫn giảm 15,41%, $VIRTUAL bật 9,1% lên 0,3151 sát đỉnh ngày, ae thấy hồi thật hay chỉ nhịp xả?\n\nVol 24h 27,79 triệu đô bằng 13,4% vốn hoá 207,48 triệu, FDV 315,13 triệu; chưa rõ tin riêng nào kéo giá, đỉnh lịch sử 5,07 vẫn xa -93,8%.\n\nMình chưa đuổi long ở đỉnh, funding OKX +0,005%, OI 1,29 triệu khá mỏng, chỉ chờ long hồi 0,30-0,305; mất 0,292 kèm vol mình bỏ.\n\nLưu hành 658,39/1.000 triệu, cung còn dày, ae cược phá 0,3152 hay bị xả về 0,30 trước!",
+      "orbit_text": "7 ngày tăng 21,07% mà 30 ngày vẫn giảm 15,41%, $VIRTUAL bật 9,1% lên 0,3151 sát đỉnh ngày, ae thấy hồi thật hay chỉ nhịp xả?\n\nVol 24h 27,79 triệu đô bằng 13,4% vốn hoá 207,48 triệu, FDV 315,13 triệu; chưa rõ tin riêng nào kéo giá, đỉnh lịch sử 5,07 vẫn xa -93,8%.\n\nMình chưa đuổi long ở đỉnh, funding OKX +0,005%, OI 1,29 triệu khá mỏng, chỉ chờ long hồi 0,30-0,305; mất 0,292 kèm vol mình bỏ.\n\nLưu hành 658,39/1.000 triệu, cung còn dày, ae cược phá 0,3152 hay bị xả về 0,30 trước!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/virtual-rebound-20261224-1021.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T03:21:55Z",
       "status": "pending"
     }
   ]
