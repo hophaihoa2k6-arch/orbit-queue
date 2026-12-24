@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "toshi-spike-20261224-1048",
-      "text": "Đỉnh ngày 0,0000924 rồi tụt về 0,0000738, $TOSHI vẫn xanh 16,7% trong 24h nhưng ai đu đỉnh đã âm gần 20% rồi ae?\n\nVol 24h 6,056 triệu đô bằng 19,5% vốn hoá 31,054 triệu, OI phái sinh tới 21,335 triệu; chưa rõ tin riêng nào kéo, đỉnh lịch sử vẫn cách -96,7%.\n\nMình chưa đuổi long sau cây dựng đứng này, chỉ chờ hồi 0,000068-0,000070 mới tính long ngắn; mất 0,000064 kèm vol thì mình bỏ hẳn.\n\nLưu hành 420,69 tỷ đã ra hết, ae thấy đây là nhịp xả lấy đà hay đỉnh của đợt sóng meme này?",
-      "orbit_text": "Đỉnh ngày 0,0000924 rồi tụt về 0,0000738, $TOSHI vẫn xanh 16,7% trong 24h nhưng ai đu đỉnh đã âm gần 20% rồi ae?\n\nVol 24h 6,056 triệu đô bằng 19,5% vốn hoá 31,054 triệu, OI phái sinh tới 21,335 triệu; chưa rõ tin riêng nào kéo, đỉnh lịch sử vẫn cách -96,7%.\n\nMình chưa đuổi long sau cây dựng đứng này, chỉ chờ hồi 0,000068-0,000070 mới tính long ngắn; mất 0,000064 kèm vol thì mình bỏ hẳn.\n\nLưu hành 420,69 tỷ đã ra hết, ae thấy đây là nhịp xả lấy đà hay đỉnh của đợt sóng meme này?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/toshi-spike-20261224-1048.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T03:48:48Z",
-      "status": "pending"
-    },
-    {
       "id": "yb-cliff-20261224-1105",
       "text": "Đỉnh ngày 0,06422 rơi thẳng về 0,05549, $YB mất 9,7% trong 24h dù TVL 54,762 triệu gấp 3 lần vốn hoá!\n\nVol 24h 2,76 triệu đô, vốn hoá 18,079 triệu, FDV 42,445 triệu; OI phái sinh 9,292 triệu bằng hơn nửa vốn hoá, chưa rõ tin xấu.\n\nMình chưa bắt đáy, chờ short hồi 0,058-0,060 vì funding OKX +0,005% còn dương, OI trên OKX chỉ 0,262 triệu; lấy lại 0,0615 kèm vol mình bỏ short.\n\nLưu hành 325,824/764,955 triệu, tối đa 1 tỷ, TVL to mà token cứ trượt thì ae long ở đây phải cứng tay lắm đấy!",
       "orbit_text": "Đỉnh ngày 0,06422 rơi thẳng về 0,05549, $YB mất 9,7% trong 24h dù TVL 54,762 triệu gấp 3 lần vốn hoá!\n\nVol 24h 2,76 triệu đô, vốn hoá 18,079 triệu, FDV 42,445 triệu; OI phái sinh 9,292 triệu bằng hơn nửa vốn hoá, chưa rõ tin xấu.\n\nMình chưa bắt đáy, chờ short hồi 0,058-0,060 vì funding OKX +0,005% còn dương, OI trên OKX chỉ 0,262 triệu; lấy lại 0,0615 kèm vol mình bỏ short.\n\nLưu hành 325,824/764,955 triệu, tối đa 1 tỷ, TVL to mà token cứ trượt thì ae long ở đây phải cứng tay lắm đấy!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/tria-funding-20261224-1221.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T05:22:18Z",
+      "status": "pending"
+    },
+    {
+      "id": "plume-oi-20261224-1253",
+      "text": "30 ngày -23,6% mà $PLUME bật +8,8% lên 0,008336, dí đỉnh ngày 0,008434, hồi thật hay kéo xả ae?\n\nVol 24h 7,84 triệu đô bằng 13% vốn hoá 60,37 triệu, FDV 83,36 triệu; chưa rõ tin riêng, OI phái sinh tổng 17,90 triệu gấp 2,3 lần vol.\n\nMình không long đuổi, chờ retest 0,00815-0,00820 giữ được mới long ngắn, funding OKX +0,005% khá hiền, OI OKX chỉ 0,19 triệu; thủng 0,00805 mình bỏ.\n\nLưu hành 7.242/10.000 triệu, từ đỉnh 0,2475 bay 96,6%, OI dày thế này quét hai đầu đau lắm ae ạ!",
+      "orbit_text": "30 ngày -23,6% mà $PLUME bật +8,8% lên 0,008336, dí đỉnh ngày 0,008434, hồi thật hay kéo xả ae?\n\nVol 24h 7,84 triệu đô bằng 13% vốn hoá 60,37 triệu, FDV 83,36 triệu; chưa rõ tin riêng, OI phái sinh tổng 17,90 triệu gấp 2,3 lần vol.\n\nMình không long đuổi, chờ retest 0,00815-0,00820 giữ được mới long ngắn, funding OKX +0,005% khá hiền, OI OKX chỉ 0,19 triệu; thủng 0,00805 mình bỏ.\n\nLưu hành 7.242/10.000 triệu, từ đỉnh 0,2475 bay 96,6%, OI dày thế này quét hai đầu đau lắm ae ạ!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/plume-oi-20261224-1253.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T05:54:12Z",
       "status": "pending"
     }
   ]
