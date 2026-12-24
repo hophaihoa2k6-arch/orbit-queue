@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "opg-wick-20261224-1154",
-      "text": "Từ 0,1628 rơi xuống 0,1289 rồi hồi 0,1467, $OPG vẫn -9,5% trong 24h, râu dưới dài ae bắt đáy có run không?\n\nVol 24h 11,63 triệu đô bằng 30,8% vốn hoá 37,75 triệu, FDV 146,66 triệu gấp 3,9 lần; 7 ngày +5,41%, chưa rõ tin riêng kéo cú xả.\n\nMình chưa long vội, funding OKX +0,005%, OI OKX chỉ 0,42 triệu; giữ trên 0,142 mới tính long ngắn, thủng 0,135 kèm vol mình bỏ.\n\nLưu hành 257,38/1.000 triệu, hồi hơn 13% từ đáy mà vẫn đỏ sâu, đây là rũ long hay mới xả hiệp một ae đừng bắt dao tay trần!",
-      "orbit_text": "Từ 0,1628 rơi xuống 0,1289 rồi hồi 0,1467, $OPG vẫn -9,5% trong 24h, râu dưới dài ae bắt đáy có run không?\n\nVol 24h 11,63 triệu đô bằng 30,8% vốn hoá 37,75 triệu, FDV 146,66 triệu gấp 3,9 lần; 7 ngày +5,41%, chưa rõ tin riêng kéo cú xả.\n\nMình chưa long vội, funding OKX +0,005%, OI OKX chỉ 0,42 triệu; giữ trên 0,142 mới tính long ngắn, thủng 0,135 kèm vol mình bỏ.\n\nLưu hành 257,38/1.000 triệu, hồi hơn 13% từ đáy mà vẫn đỏ sâu, đây là rũ long hay mới xả hiệp một ae đừng bắt dao tay trần!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/opg-wick-20261224-1154.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T04:54:50Z",
-      "status": "pending"
-    },
-    {
       "id": "tria-funding-20261224-1221",
       "text": "Funding OKX +0,075% mà $TRIA vẫn dựng cột +11,4% lên 0,00242, long đang trả tiền để đuổi giá ae?\n\nVol 24h 1,12 triệu đô bằng khoảng 21% vốn hoá 5,22 triệu, FDV 24,20 triệu; chưa rõ tin riêng, cú kéo dồn ở cuối phiên.\n\nMình không long đuổi sát đỉnh ngày 0,002436, chờ retest 0,00235-0,00238 giữ được mới tính long ngắn; thủng 0,00230 kèm vol mình bỏ.\n\nLưu hành 2.158/10.000 triệu, OI OKX chỉ 0,32 triệu nên một lệnh lớn cũng đủ quét hai đầu, ae đứng ngoài hay canh short funding này?",
       "orbit_text": "Funding OKX +0,075% mà $TRIA vẫn dựng cột +11,4% lên 0,00242, long đang trả tiền để đuổi giá ae?\n\nVol 24h 1,12 triệu đô bằng khoảng 21% vốn hoá 5,22 triệu, FDV 24,20 triệu; chưa rõ tin riêng, cú kéo dồn ở cuối phiên.\n\nMình không long đuổi sát đỉnh ngày 0,002436, chờ retest 0,00235-0,00238 giữ được mới tính long ngắn; thủng 0,00230 kèm vol mình bỏ.\n\nLưu hành 2.158/10.000 triệu, OI OKX chỉ 0,32 triệu nên một lệnh lớn cũng đủ quét hai đầu, ae đứng ngoài hay canh short funding này?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/hype-unstake-20261224-1341.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T06:45:53Z",
+      "status": "pending"
+    },
+    {
+      "id": "home-vol-20261224-1412",
+      "text": "7 ngày +155,3% rồi $HOME vẫn +14,9% lên 0,007828, vol một ngày gần gấp 3 vốn hoá!\n\nVol 24h 98,65 triệu đô so với vốn hoá 34,36 triệu, OI phái sinh 166,76 triệu còn gấp 4,9 lần vốn hoá; chưa rõ tin riêng kéo, đỉnh ngày 0,008869 đã bị xả.\n\nMình không long đuổi ở đây, funding OKX -0,0021% và OI OKX 6,15 triệu; chỉ canh long hồi 0,0074-0,0076 nếu giữ, thủng 0,0072 kèm vol mình bỏ.\n\nLưu hành 4,39/10 tỷ, FDV 78,24 triệu, ae đừng để vol gấp 3 vốn hoá biến thành bẫy xả hàng!",
+      "orbit_text": "7 ngày +155,3% rồi $HOME vẫn +14,9% lên 0,007828, vol một ngày gần gấp 3 vốn hoá!\n\nVol 24h 98,65 triệu đô so với vốn hoá 34,36 triệu, OI phái sinh 166,76 triệu còn gấp 4,9 lần vốn hoá; chưa rõ tin riêng kéo, đỉnh ngày 0,008869 đã bị xả.\n\nMình không long đuổi ở đây, funding OKX -0,0021% và OI OKX 6,15 triệu; chỉ canh long hồi 0,0074-0,0076 nếu giữ, thủng 0,0072 kèm vol mình bỏ.\n\nLưu hành 4,39/10 tỷ, FDV 78,24 triệu, ae đừng để vol gấp 3 vốn hoá biến thành bẫy xả hàng!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/home-vol-20261224-1412.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T07:12:20Z",
       "status": "pending"
     }
   ]
