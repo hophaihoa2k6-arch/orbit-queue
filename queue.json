@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "virtual-rebound-20261224-1021",
-      "text": "7 ngày tăng 21,07% mà 30 ngày vẫn giảm 15,41%, $VIRTUAL bật 9,1% lên 0,3151 sát đỉnh ngày, ae thấy hồi thật hay chỉ nhịp xả?\n\nVol 24h 27,79 triệu đô bằng 13,4% vốn hoá 207,48 triệu, FDV 315,13 triệu; chưa rõ tin riêng nào kéo giá, đỉnh lịch sử 5,07 vẫn xa -93,8%.\n\nMình chưa đuổi long ở đỉnh, funding OKX +0,005%, OI 1,29 triệu khá mỏng, chỉ chờ long hồi 0,30-0,305; mất 0,292 kèm vol mình bỏ.\n\nLưu hành 658,39/1.000 triệu, cung còn dày, ae cược phá 0,3152 hay bị xả về 0,30 trước!",
-      "orbit_text": "7 ngày tăng 21,07% mà 30 ngày vẫn giảm 15,41%, $VIRTUAL bật 9,1% lên 0,3151 sát đỉnh ngày, ae thấy hồi thật hay chỉ nhịp xả?\n\nVol 24h 27,79 triệu đô bằng 13,4% vốn hoá 207,48 triệu, FDV 315,13 triệu; chưa rõ tin riêng nào kéo giá, đỉnh lịch sử 5,07 vẫn xa -93,8%.\n\nMình chưa đuổi long ở đỉnh, funding OKX +0,005%, OI 1,29 triệu khá mỏng, chỉ chờ long hồi 0,30-0,305; mất 0,292 kèm vol mình bỏ.\n\nLưu hành 658,39/1.000 triệu, cung còn dày, ae cược phá 0,3152 hay bị xả về 0,30 trước!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/virtual-rebound-20261224-1021.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T03:21:55Z",
-      "status": "pending"
-    },
-    {
       "id": "toshi-spike-20261224-1048",
       "text": "Đỉnh ngày 0,0000924 rồi tụt về 0,0000738, $TOSHI vẫn xanh 16,7% trong 24h nhưng ai đu đỉnh đã âm gần 20% rồi ae?\n\nVol 24h 6,056 triệu đô bằng 19,5% vốn hoá 31,054 triệu, OI phái sinh tới 21,335 triệu; chưa rõ tin riêng nào kéo, đỉnh lịch sử vẫn cách -96,7%.\n\nMình chưa đuổi long sau cây dựng đứng này, chỉ chờ hồi 0,000068-0,000070 mới tính long ngắn; mất 0,000064 kèm vol thì mình bỏ hẳn.\n\nLưu hành 420,69 tỷ đã ra hết, ae thấy đây là nhịp xả lấy đà hay đỉnh của đợt sóng meme này?",
       "orbit_text": "Đỉnh ngày 0,0000924 rồi tụt về 0,0000738, $TOSHI vẫn xanh 16,7% trong 24h nhưng ai đu đỉnh đã âm gần 20% rồi ae?\n\nVol 24h 6,056 triệu đô bằng 19,5% vốn hoá 31,054 triệu, OI phái sinh tới 21,335 triệu; chưa rõ tin riêng nào kéo, đỉnh lịch sử vẫn cách -96,7%.\n\nMình chưa đuổi long sau cây dựng đứng này, chỉ chờ hồi 0,000068-0,000070 mới tính long ngắn; mất 0,000064 kèm vol thì mình bỏ hẳn.\n\nLưu hành 420,69 tỷ đã ra hết, ae thấy đây là nhịp xả lấy đà hay đỉnh của đợt sóng meme này?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/opg-wick-20261224-1154.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T04:54:50Z",
+      "status": "pending"
+    },
+    {
+      "id": "tria-funding-20261224-1221",
+      "text": "Funding OKX +0,075% mà $TRIA vẫn dựng cột +11,4% lên 0,00242, long đang trả tiền để đuổi giá ae?\n\nVol 24h 1,12 triệu đô bằng khoảng 21% vốn hoá 5,22 triệu, FDV 24,20 triệu; chưa rõ tin riêng, cú kéo dồn ở cuối phiên.\n\nMình không long đuổi sát đỉnh ngày 0,002436, chờ retest 0,00235-0,00238 giữ được mới tính long ngắn; thủng 0,00230 kèm vol mình bỏ.\n\nLưu hành 2.158/10.000 triệu, OI OKX chỉ 0,32 triệu nên một lệnh lớn cũng đủ quét hai đầu, ae đứng ngoài hay canh short funding này?",
+      "orbit_text": "Funding OKX +0,075% mà $TRIA vẫn dựng cột +11,4% lên 0,00242, long đang trả tiền để đuổi giá ae?\n\nVol 24h 1,12 triệu đô bằng khoảng 21% vốn hoá 5,22 triệu, FDV 24,20 triệu; chưa rõ tin riêng, cú kéo dồn ở cuối phiên.\n\nMình không long đuổi sát đỉnh ngày 0,002436, chờ retest 0,00235-0,00238 giữ được mới tính long ngắn; thủng 0,00230 kèm vol mình bỏ.\n\nLưu hành 2.158/10.000 triệu, OI OKX chỉ 0,32 triệu nên một lệnh lớn cũng đủ quét hai đầu, ae đứng ngoài hay canh short funding này?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/tria-funding-20261224-1221.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T05:22:18Z",
       "status": "pending"
     }
   ]
