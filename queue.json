@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "hype-unstake-20261224-1341",
-      "text": "Quỹ gom 12,6 triệu $HYPE tốn 644 triệu đô năm nay, ví lớn sắp rút stake 510k coin quanh 26/12, ai thắng ae?\n\nGiá 69,08 tăng 4,2%, vol 711,80 triệu bằng 4,38% vốn hoá 16,24 tỷ; tháng 12 tới 21/12 quỹ mua 1,006 triệu coin tốn 62,85 triệu, giá TB 62,46.\n\nMình nghiêng long nhưng không đuổi 69,5, funding OKX +0,0045%, OI OKX 97,13 triệu; giữ 68,5 mới canh, thủng 67,5 bỏ.\n\nChỗ rút stake khoảng 35,2 triệu, gấp hơn 22 lần mua hôm 23/12 là 22,9k coin, ae cược hấp thụ nổi không?",
-      "orbit_text": "Quỹ gom 12,6 triệu $HYPE tốn 644 triệu đô năm nay, ví lớn sắp rút stake 510k coin quanh 26/12, ai thắng ae?\n\nGiá 69,08 tăng 4,2%, vol 711,80 triệu bằng 4,38% vốn hoá 16,24 tỷ; tháng 12 tới 21/12 quỹ mua 1,006 triệu coin tốn 62,85 triệu, giá TB 62,46.\n\nMình nghiêng long nhưng không đuổi 69,5, funding OKX +0,0045%, OI OKX 97,13 triệu; giữ 68,5 mới canh, thủng 67,5 bỏ.\n\nChỗ rút stake khoảng 35,2 triệu, gấp hơn 22 lần mua hôm 23/12 là 22,9k coin, ae cược hấp thụ nổi không?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/hype-unstake-20261224-1341.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T06:45:53Z",
-      "status": "pending"
-    },
-    {
       "id": "home-vol-20261224-1412",
       "text": "7 ngày +155,3% rồi $HOME vẫn +14,9% lên 0,007828, vol một ngày gần gấp 3 vốn hoá!\n\nVol 24h 98,65 triệu đô so với vốn hoá 34,36 triệu, OI phái sinh 166,76 triệu còn gấp 4,9 lần vốn hoá; chưa rõ tin riêng kéo, đỉnh ngày 0,008869 đã bị xả.\n\nMình không long đuổi ở đây, funding OKX -0,0021% và OI OKX 6,15 triệu; chỉ canh long hồi 0,0074-0,0076 nếu giữ, thủng 0,0072 kèm vol mình bỏ.\n\nLưu hành 4,39/10 tỷ, FDV 78,24 triệu, ae đừng để vol gấp 3 vốn hoá biến thành bẫy xả hàng!",
       "orbit_text": "7 ngày +155,3% rồi $HOME vẫn +14,9% lên 0,007828, vol một ngày gần gấp 3 vốn hoá!\n\nVol 24h 98,65 triệu đô so với vốn hoá 34,36 triệu, OI phái sinh 166,76 triệu còn gấp 4,9 lần vốn hoá; chưa rõ tin riêng kéo, đỉnh ngày 0,008869 đã bị xả.\n\nMình không long đuổi ở đây, funding OKX -0,0021% và OI OKX 6,15 triệu; chỉ canh long hồi 0,0074-0,0076 nếu giữ, thủng 0,0072 kèm vol mình bỏ.\n\nLưu hành 4,39/10 tỷ, FDV 78,24 triệu, ae đừng để vol gấp 3 vốn hoá biến thành bẫy xả hàng!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ena-tvl-20261224-1541.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T08:41:24Z",
+      "status": "pending"
+    },
+    {
+      "id": "lit-shortliq-20261224-1601",
+      "text": "Short bị thanh lý 32k đô, long chỉ 11k, mà $LIT bật +9,7% lên 2,41 sát đỉnh 2,422, short đang bị ép rõ ae!\n\nVol 24h 32,71 triệu giảm 30,13%, bằng 5,46% vốn hoá 603,14 triệu, thanh khoản 0,39%; 7 ngày vẫn -1,65% nên chưa đảo chiều.\n\nMình chưa đuổi long sát đỉnh, canh hồi 2,34-2,36 giữ được mới long ngắn vì funding OKX +0,005%, OI 14,22 triệu; mất 2,31 mình bỏ.\n\nLưu hành mới 250/1 tỷ, FDV 2,39 tỷ gấp gần 4 lần vốn hoá, holders 13,57k ví, kéo mỏng này long đuổi đỉnh dễ dính xả ngược lắm ae!",
+      "orbit_text": "Short bị thanh lý 32k đô, long chỉ 11k, mà $LIT bật +9,7% lên 2,41 sát đỉnh 2,422, short đang bị ép rõ ae!\n\nVol 24h 32,71 triệu giảm 30,13%, bằng 5,46% vốn hoá 603,14 triệu, thanh khoản 0,39%; 7 ngày vẫn -1,65% nên chưa đảo chiều.\n\nMình chưa đuổi long sát đỉnh, canh hồi 2,34-2,36 giữ được mới long ngắn vì funding OKX +0,005%, OI 14,22 triệu; mất 2,31 mình bỏ.\n\nLưu hành mới 250/1 tỷ, FDV 2,39 tỷ gấp gần 4 lần vốn hoá, holders 13,57k ví, kéo mỏng này long đuổi đỉnh dễ dính xả ngược lắm ae!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/lit-shortliq-20261224-1601.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T09:01:34Z",
       "status": "pending"
     }
   ]
