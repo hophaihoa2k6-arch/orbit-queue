@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ctc-vertical-20261224-0912",
-      "text": "Đang nằm quanh 0,055 cả ngày rồi dựng thẳng lên 0,07038, $CTC +28,3% trong 24h, nhịp kéo này ae có thấy mùi xả không?\n\nVol 24h 13,21 triệu đô bằng 34,2% vốn hoá 38,68 triệu, biên ngày 0,05396-0,07198; chưa rõ tin riêng nào kéo, tiền vào dồn một cục.\n\nMình chưa long đuổi vì giá đã xa nền 0,055, chờ hồi 0,062-0,064 giữ được mới xét, thủng 0,060 kèm vol mình bỏ ý tưởng long.\n\nLưu hành 549,56/600 triệu, FDV 42,23 triệu, vốn bé mà vol phình vậy giá quay đầu cũng nhanh lắm ae đừng fomo!",
-      "orbit_text": "Đang nằm quanh 0,055 cả ngày rồi dựng thẳng lên 0,07038, $CTC +28,3% trong 24h, nhịp kéo này ae có thấy mùi xả không?\n\nVol 24h 13,21 triệu đô bằng 34,2% vốn hoá 38,68 triệu, biên ngày 0,05396-0,07198; chưa rõ tin riêng nào kéo, tiền vào dồn một cục.\n\nMình chưa long đuổi vì giá đã xa nền 0,055, chờ hồi 0,062-0,064 giữ được mới xét, thủng 0,060 kèm vol mình bỏ ý tưởng long.\n\nLưu hành 549,56/600 triệu, FDV 42,23 triệu, vốn bé mà vol phình vậy giá quay đầu cũng nhanh lắm ae đừng fomo!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ctc-vertical-20261224-0912.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T02:13:52Z",
-      "status": "pending"
-    },
-    {
       "id": "not-funding-20261224-0932",
       "text": "Funding âm -0,237% mà $NOT vẫn dựng từ 0,000260 lên 0,000291, +11,7% trong 24h, short bị ép hay sắp xả ae?\n\nVol 24h 17,55 triệu đô bằng hơn 60% vốn hoá 28,97 triệu, biên 0,000260-0,000309, OI futures 24,21 triệu; chưa rõ tin riêng nào kéo.\n\nMình chờ long hồi chứ không short cản tàu, giữ trên 0,000280 mới xét, funding OKX -0,237% và OI 1,23 triệu; mất 0,000270 kèm vol mình bỏ.\n\nLưu hành 99,43/102,45 tỷ, vốn bé mà vol/OI phình, ae cược squeeze lên 0,000309 hay quay đầu quét long đuổi?",
       "orbit_text": "Funding âm -0,237% mà $NOT vẫn dựng từ 0,000260 lên 0,000291, +11,7% trong 24h, short bị ép hay sắp xả ae?\n\nVol 24h 17,55 triệu đô bằng hơn 60% vốn hoá 28,97 triệu, biên 0,000260-0,000309, OI futures 24,21 triệu; chưa rõ tin riêng nào kéo.\n\nMình chờ long hồi chứ không short cản tàu, giữ trên 0,000280 mới xét, funding OKX -0,237% và OI 1,23 triệu; mất 0,000270 kèm vol mình bỏ.\n\nLưu hành 99,43/102,45 tỷ, vốn bé mà vol/OI phình, ae cược squeeze lên 0,000309 hay quay đầu quét long đuổi?",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/yb-cliff-20261224-1105.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T04:04:58Z",
+      "status": "pending"
+    },
+    {
+      "id": "river-oi-20261224-1128",
+      "text": "OI phái sinh $RIVER 66,01 triệu đô to hơn vốn hoá 49,59 triệu, đòn bẩy chất đống mà giá vẫn +8,4% lên 1,20?\n\nBiên 24h 1,05-1,30, 7 ngày +36,01%, 30 ngày +96,94%; vol 8,71 triệu, FDV 120,14 triệu gấp 2,4 lần vốn hoá, TVL 12,08 triệu, chưa rõ tin dẫn dắt.\n\nMình không long đuổi dưới đỉnh 1,30 khi funding OKX +0,005%, OI OKX 5,95 triệu, chỉ canh short hồi 1,27-1,30; đóng trên 1,32 mình bỏ.\n\nLưu hành 41,28/100 triệu, ae cược phá 1,30 chạy tiếp hay chỗ xả của người mua sớm?",
+      "orbit_text": "OI phái sinh $RIVER 66,01 triệu đô to hơn vốn hoá 49,59 triệu, đòn bẩy chất đống mà giá vẫn +8,4% lên 1,20?\n\nBiên 24h 1,05-1,30, 7 ngày +36,01%, 30 ngày +96,94%; vol 8,71 triệu, FDV 120,14 triệu gấp 2,4 lần vốn hoá, TVL 12,08 triệu, chưa rõ tin dẫn dắt.\n\nMình không long đuổi dưới đỉnh 1,30 khi funding OKX +0,005%, OI OKX 5,95 triệu, chỉ canh short hồi 1,27-1,30; đóng trên 1,32 mình bỏ.\n\nLưu hành 41,28/100 triệu, ae cược phá 1,30 chạy tiếp hay chỗ xả của người mua sớm?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/river-oi-20261224-1128.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T04:28:31Z",
       "status": "pending"
     }
   ]
