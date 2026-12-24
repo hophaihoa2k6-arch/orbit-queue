@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "axis-squeeze-20261224-1646",
-      "text": "Funding âm tới -0,0629% mà $AXIS vẫn leo +10,71% lên 0,06704, short đang trả tiền để gồng ngược sóng ae.\n\nVol 24h 11,49 triệu đô tăng 0,7%, bằng 84,4% vốn hoá 13,75 triệu, thanh khoản 17,74%; FDV 67,04 triệu gấp gần 5 lần.\n\nMình nghiêng long ngắn nếu hồi 0,0645-0,0655 giữ được, vì OI OKX chỉ 0,33 triệu nên một nhịp cover short cũng đủ giật; mất 0,063 mình bỏ kèo.\n\nLưu hành 205,17/1.000 triệu, holders 8,15k ví, từ đỉnh 0,37 vẫn -81,94% nên đừng đuổi giá xanh ae ạ!",
-      "orbit_text": "Funding âm tới -0,0629% mà $AXIS vẫn leo +10,71% lên 0,06704, short đang trả tiền để gồng ngược sóng ae.\n\nVol 24h 11,49 triệu đô tăng 0,7%, bằng 84,4% vốn hoá 13,75 triệu, thanh khoản 17,74%; FDV 67,04 triệu gấp gần 5 lần.\n\nMình nghiêng long ngắn nếu hồi 0,0645-0,0655 giữ được, vì OI OKX chỉ 0,33 triệu nên một nhịp cover short cũng đủ giật; mất 0,063 mình bỏ kèo.\n\nLưu hành 205,17/1.000 triệu, holders 8,15k ví, từ đỉnh 0,37 vẫn -81,94% nên đừng đuổi giá xanh ae ạ!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/axis-squeeze-20261224-1646.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T09:47:27Z",
-      "status": "pending"
-    },
-    {
       "id": "uni-voldiv-20261224-1707",
       "text": "Giá xanh mà vol lại hụt, $UNI +6,83% lên 4,53 nhưng vol 24h giảm 10,14% còn 199,54 triệu đô ae.\n\nVốn hoá 2,81 tỷ đô, vol bằng 7,09% vốn hoá; TVL 2,61 tỷ, tỷ lệ vốn hoá/TVL 1,07, lưu hành 621,44/883,71 triệu.\n\nMình chỉ long ngắn nếu hồi 4,42-4,46 giữ được, vì funding OKX +0,01%, OI 21,69 triệu chưa quá nóng; mất 4,35 mình bỏ, không đuổi sát đỉnh ngày 4,557.\n\n7 ngày +14,25% mà 30 ngày vẫn -4,93%, từ đỉnh 44,92 còn -89,91% thì ae thấy đây là sóng hồi thật hay long đang tự đẩy nhau?",
       "orbit_text": "Giá xanh mà vol lại hụt, $UNI +6,83% lên 4,53 nhưng vol 24h giảm 10,14% còn 199,54 triệu đô ae.\n\nVốn hoá 2,81 tỷ đô, vol bằng 7,09% vốn hoá; TVL 2,61 tỷ, tỷ lệ vốn hoá/TVL 1,07, lưu hành 621,44/883,71 triệu.\n\nMình chỉ long ngắn nếu hồi 4,42-4,46 giữ được, vì funding OKX +0,01%, OI 21,69 triệu chưa quá nóng; mất 4,35 mình bỏ, không đuổi sát đỉnh ngày 4,557.\n\n7 ngày +14,25% mà 30 ngày vẫn -4,93%, từ đỉnh 44,92 còn -89,91% thì ae thấy đây là sóng hồi thật hay long đang tự đẩy nhau?",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/vvv-ath-20261224-1843.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T11:44:05Z",
+      "status": "pending"
+    },
+    {
+      "id": "o-squeeze-20261224-1906",
+      "text": "Vol 24h gấp 3,48 lần vốn hoá mà $O mới hồi 17,46% lên 0,2081, tiền quay vòng kiểu này ae thấy quen không?\n\nVốn hoá 33,3 triệu, vol 114,92 triệu giảm 24,77%, FDV 206,61 triệu; 7 ngày vẫn -75,19%, cách đỉnh 1,37 tới -84,78%.\n\nMình không short đuổi vì funding OKX -0,299%, OI 1,89 triệu, short trả phí nặng dễ squeeze; chờ hồi 0,19-0,195 giữ được mới xét, mất 0,18 mình bỏ.\n\nLưu hành 160/1.000 triệu, holders 52,1k ví, đỉnh ngày 0,2254 còn trên đầu, ae cược quét tiếp hay xả về 0,19 trước?",
+      "orbit_text": "Vol 24h gấp 3,48 lần vốn hoá mà $O mới hồi 17,46% lên 0,2081, tiền quay vòng kiểu này ae thấy quen không?\n\nVốn hoá 33,3 triệu, vol 114,92 triệu giảm 24,77%, FDV 206,61 triệu; 7 ngày vẫn -75,19%, cách đỉnh 1,37 tới -84,78%.\n\nMình không short đuổi vì funding OKX -0,299%, OI 1,89 triệu, short trả phí nặng dễ squeeze; chờ hồi 0,19-0,195 giữ được mới xét, mất 0,18 mình bỏ.\n\nLưu hành 160/1.000 triệu, holders 52,1k ví, đỉnh ngày 0,2254 còn trên đầu, ae cược quét tiếp hay xả về 0,19 trước?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/o-squeeze-20261224-1906.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T12:07:30Z",
       "status": "pending"
     }
   ]
