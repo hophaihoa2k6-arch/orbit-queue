@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "useless-voldiv-20261224-1615",
-      "text": "Tên là vô dụng mà $USELESS lại leo +11,27% lên 0,1199, 7 ngày +41,6% rồi ae, meme này chưa chịu nguội.\n\nVol 24h 10,32 triệu đô giảm 39,08%, bằng 8,61% vốn hoá 119,83 triệu, thanh khoản 3,21%; giá tăng mà vol hụt mình hơi lấn cấn.\n\nMình chưa đuổi long sát đỉnh 0,12115, canh hồi 0,116-0,1175 giữ được mới long ngắn vì funding OKX +0,005%, OI 2,59 triệu; mất 0,114 mình bỏ.\n\nLưu hành 999,07/1 tỷ gần hết, holders 73,31k ví, ae cược sóng meme kéo tiếp hay vol giảm thế này là dấu hiệu đuối dần?",
-      "orbit_text": "Tên là vô dụng mà $USELESS lại leo +11,27% lên 0,1199, 7 ngày +41,6% rồi ae, meme này chưa chịu nguội.\n\nVol 24h 10,32 triệu đô giảm 39,08%, bằng 8,61% vốn hoá 119,83 triệu, thanh khoản 3,21%; giá tăng mà vol hụt mình hơi lấn cấn.\n\nMình chưa đuổi long sát đỉnh 0,12115, canh hồi 0,116-0,1175 giữ được mới long ngắn vì funding OKX +0,005%, OI 2,59 triệu; mất 0,114 mình bỏ.\n\nLưu hành 999,07/1 tỷ gần hết, holders 73,31k ví, ae cược sóng meme kéo tiếp hay vol giảm thế này là dấu hiệu đuối dần?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/useless-voldiv-20261224-1615.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T09:16:32Z",
-      "status": "pending"
-    },
-    {
       "id": "axis-squeeze-20261224-1646",
       "text": "Funding âm tới -0,0629% mà $AXIS vẫn leo +10,71% lên 0,06704, short đang trả tiền để gồng ngược sóng ae.\n\nVol 24h 11,49 triệu đô tăng 0,7%, bằng 84,4% vốn hoá 13,75 triệu, thanh khoản 17,74%; FDV 67,04 triệu gấp gần 5 lần.\n\nMình nghiêng long ngắn nếu hồi 0,0645-0,0655 giữ được, vì OI OKX chỉ 0,33 triệu nên một nhịp cover short cũng đủ giật; mất 0,063 mình bỏ kèo.\n\nLưu hành 205,17/1.000 triệu, holders 8,15k ví, từ đỉnh 0,37 vẫn -81,94% nên đừng đuổi giá xanh ae ạ!",
       "orbit_text": "Funding âm tới -0,0629% mà $AXIS vẫn leo +10,71% lên 0,06704, short đang trả tiền để gồng ngược sóng ae.\n\nVol 24h 11,49 triệu đô tăng 0,7%, bằng 84,4% vốn hoá 13,75 triệu, thanh khoản 17,74%; FDV 67,04 triệu gấp gần 5 lần.\n\nMình nghiêng long ngắn nếu hồi 0,0645-0,0655 giữ được, vì OI OKX chỉ 0,33 triệu nên một nhịp cover short cũng đủ giật; mất 0,063 mình bỏ kèo.\n\nLưu hành 205,17/1.000 triệu, holders 8,15k ví, từ đỉnh 0,37 vẫn -81,94% nên đừng đuổi giá xanh ae ạ!",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/wld-fundneg-20261224-1810.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T11:12:55Z",
+      "status": "pending"
+    },
+    {
+      "id": "vvv-ath-20261224-1843",
+      "text": "Sát đỉnh lịch sử 34,53 mà funding OKX của $VVV vẫn âm -0,0103%, short đang trả tiền ngay dưới đỉnh ae ạ.\n\nGiá 34,18 đô, +13,58% trong 24h, vol 65,6 triệu tăng 20,01% bằng 3,84% vốn hoá 1,7 tỷ, lưu hành 49,95 triệu token.\n\nMình không short chặn đỉnh vì OI OKX 13,28 triệu chưa quá nóng so với vol, chờ hồi 32,5-33 giữ được mới long ngắn; mất 31,8 mình bỏ.\n\n7 ngày +30,56%, 30 ngày +38,39% mà chưa phá đỉnh, quét qua 34,53 một nhịp rồi trả về là cái bẫy ae long đuổi dễ dính nhất!",
+      "orbit_text": "Sát đỉnh lịch sử 34,53 mà funding OKX của $VVV vẫn âm -0,0103%, short đang trả tiền ngay dưới đỉnh ae ạ.\n\nGiá 34,18 đô, +13,58% trong 24h, vol 65,6 triệu tăng 20,01% bằng 3,84% vốn hoá 1,7 tỷ, lưu hành 49,95 triệu token.\n\nMình không short chặn đỉnh vì OI OKX 13,28 triệu chưa quá nóng so với vol, chờ hồi 32,5-33 giữ được mới long ngắn; mất 31,8 mình bỏ.\n\n7 ngày +30,56%, 30 ngày +38,39% mà chưa phá đỉnh, quét qua 34,53 một nhịp rồi trả về là cái bẫy ae long đuổi dễ dính nhất!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/vvv-ath-20261224-1843.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T11:44:05Z",
       "status": "pending"
     }
   ]
