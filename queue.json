@@ -35,6 +35,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T02:13:52Z",
       "status": "pending"
+    },
+    {
+      "id": "not-funding-20261224-0932",
+      "text": "Funding âm -0,237% mà $NOT vẫn dựng từ 0,000260 lên 0,000291, +11,7% trong 24h, short bị ép hay sắp xả ae?\n\nVol 24h 17,55 triệu đô bằng hơn 60% vốn hoá 28,97 triệu, biên 0,000260-0,000309, OI futures 24,21 triệu; chưa rõ tin riêng nào kéo.\n\nMình chờ long hồi chứ không short cản tàu, giữ trên 0,000280 mới xét, funding OKX -0,237% và OI 1,23 triệu; mất 0,000270 kèm vol mình bỏ.\n\nLưu hành 99,43/102,45 tỷ, vốn bé mà vol/OI phình, ae cược squeeze lên 0,000309 hay quay đầu quét long đuổi?",
+      "orbit_text": "Funding âm -0,237% mà $NOT vẫn dựng từ 0,000260 lên 0,000291, +11,7% trong 24h, short bị ép hay sắp xả ae?\n\nVol 24h 17,55 triệu đô bằng hơn 60% vốn hoá 28,97 triệu, biên 0,000260-0,000309, OI futures 24,21 triệu; chưa rõ tin riêng nào kéo.\n\nMình chờ long hồi chứ không short cản tàu, giữ trên 0,000280 mới xét, funding OKX -0,237% và OI 1,23 triệu; mất 0,000270 kèm vol mình bỏ.\n\nLưu hành 99,43/102,45 tỷ, vốn bé mà vol/OI phình, ae cược squeeze lên 0,000309 hay quay đầu quét long đuổi?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/not-funding-20261224-0932.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T02:32:39Z",
+      "status": "pending"
     }
   ]
 }
