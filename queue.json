@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "blur-thinvol-20261224-1514",
-      "text": "Vol 24h 10,89 triệu đô lớn hơn vốn hoá 9,23 triệu mà $BLUR +9,83% lên 0,003188 ae?\n\nVol tăng 55,66%, bằng 118,07% vốn hoá, thanh khoản chỉ 0,18% vốn hoá; chưa rõ tin riêng, 30 ngày vẫn -59,97%, 7 ngày +12,11%.\n\nMình không đuổi long sát đỉnh 0,003272, chỉ canh hồi 0,00305-0,00310 nếu giữ được vì funding OKX +0,005%, OI 0,58 triệu; mất 0,00297 mình bỏ.\n\nLưu hành 2,96/3 tỷ, FDV 9,36 triệu, holders 51,51k ví, cung gần hết mà thanh khoản mỏng, long đuổi dễ bị úp ngược lắm ae!",
-      "orbit_text": "Vol 24h 10,89 triệu đô lớn hơn vốn hoá 9,23 triệu mà $BLUR +9,83% lên 0,003188 ae?\n\nVol tăng 55,66%, bằng 118,07% vốn hoá, thanh khoản chỉ 0,18% vốn hoá; chưa rõ tin riêng, 30 ngày vẫn -59,97%, 7 ngày +12,11%.\n\nMình không đuổi long sát đỉnh 0,003272, chỉ canh hồi 0,00305-0,00310 nếu giữ được vì funding OKX +0,005%, OI 0,58 triệu; mất 0,00297 mình bỏ.\n\nLưu hành 2,96/3 tỷ, FDV 9,36 triệu, holders 51,51k ví, cung gần hết mà thanh khoản mỏng, long đuổi dễ bị úp ngược lắm ae!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/blur-thinvol-20261224-1514.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T08:14:29Z",
-      "status": "pending"
-    },
-    {
       "id": "ena-tvl-20261224-1541",
       "text": "TVL 5,35 tỷ đô gấp 3 lần vốn hoá 1,79 tỷ mà $ENA mới +9,66% lên 0,1318, định giá này còn rẻ hay bẫy ae?\n\nVol 24h 307,4 triệu giảm 4,42%, bằng 17,29% vốn hoá, thanh khoản chỉ 0,39%; chưa rõ tin riêng, giá chọc 0,1342 rồi chưa qua được.\n\nMình không đuổi long sát đỉnh, canh hồi 0,127-0,129 nếu giữ được vì funding OKX gần 0%, OI 15,2 triệu còn nhẹ; mất 0,124 mình bỏ.\n\nLưu hành 13,59/15 tỷ, FDV 1,96 tỷ, holders 110,69k ví, ae thấy phá 0,1342 mới đáng đuổi hay chờ hồi sâu hơn?",
       "orbit_text": "TVL 5,35 tỷ đô gấp 3 lần vốn hoá 1,79 tỷ mà $ENA mới +9,66% lên 0,1318, định giá này còn rẻ hay bẫy ae?\n\nVol 24h 307,4 triệu giảm 4,42%, bằng 17,29% vốn hoá, thanh khoản chỉ 0,39%; chưa rõ tin riêng, giá chọc 0,1342 rồi chưa qua được.\n\nMình không đuổi long sát đỉnh, canh hồi 0,127-0,129 nếu giữ được vì funding OKX gần 0%, OI 15,2 triệu còn nhẹ; mất 0,124 mình bỏ.\n\nLưu hành 13,59/15 tỷ, FDV 1,96 tỷ, holders 110,69k ví, ae thấy phá 0,1342 mới đáng đuổi hay chờ hồi sâu hơn?",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/uni-voldiv-20261224-1707.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T10:07:44.156768Z",
+      "status": "pending"
+    },
+    {
+      "id": "ray-tvl-20261224-1732",
+      "text": "TVL gần gấp đôi vốn hoá mà $RAY mới +8,6% lên 1,31, giá chạm đỉnh ngày luôn ae!\n\nVol 24h 12,13 triệu đô chỉ bằng 3,4% vốn hoá 352,81 triệu, trong khi TVL 668,66 triệu và FDV 724,97 triệu.\n\nMình chờ long hồi 1,26-1,28 thay vì đuổi 1,31, funding OKX +0,01%, OI 1,90 triệu chưa nóng; mất 1,24 kèm vol mình bỏ.\n\nLưu hành 270,09/554,99 triệu, vốn hoá/TVL quanh 0,53 thì sóng này còn dư địa, đừng để long đuổi ở đỉnh bị quét ngược nhé!",
+      "orbit_text": "TVL gần gấp đôi vốn hoá mà $RAY mới +8,6% lên 1,31, giá chạm đỉnh ngày luôn ae!\n\nVol 24h 12,13 triệu đô chỉ bằng 3,4% vốn hoá 352,81 triệu, trong khi TVL 668,66 triệu và FDV 724,97 triệu.\n\nMình chờ long hồi 1,26-1,28 thay vì đuổi 1,31, funding OKX +0,01%, OI 1,90 triệu chưa nóng; mất 1,24 kèm vol mình bỏ.\n\nLưu hành 270,09/554,99 triệu, vốn hoá/TVL quanh 0,53 thì sóng này còn dư địa, đừng để long đuổi ở đỉnh bị quét ngược nhé!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/ray-tvl-20261224-1732.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T10:32:30Z",
       "status": "pending"
     }
   ]
