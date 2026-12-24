@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "spk-month-20261224-0826",
-      "text": "Tháng này +32,22% mà $SPK còn cách đỉnh cũ -91,37%, nay vọt +12,57% lên 0,01583, còn rẻ hay chạy quá xa ae?\n\nVốn hoá 57,33 triệu, vol 8,16 triệu tăng 43,29%, vol/vốn hoá 14,31%; chưa rõ tin kéo riêng, tiền vào đều không giật cây.\n\nMình chưa short ngược vì funding OKX chỉ +0,005%, OI 0,55 triệu mỏng; long đuổi sát đỉnh 0,01597 cũng ngại, chờ hồi 0,0152 giữ được mới tính, thủng 0,0148 mình bỏ.\n\nLưu hành 3,62/9,99 tỷ, holders 22k ví, FDV 157,58 triệu, ae long tiếp hay chờ nguội mới vào?",
-      "orbit_text": "Tháng này +32,22% mà $SPK còn cách đỉnh cũ -91,37%, nay vọt +12,57% lên 0,01583, còn rẻ hay chạy quá xa ae?\n\nVốn hoá 57,33 triệu, vol 8,16 triệu tăng 43,29%, vol/vốn hoá 14,31%; chưa rõ tin kéo riêng, tiền vào đều không giật cây.\n\nMình chưa short ngược vì funding OKX chỉ +0,005%, OI 0,55 triệu mỏng; long đuổi sát đỉnh 0,01597 cũng ngại, chờ hồi 0,0152 giữ được mới tính, thủng 0,0148 mình bỏ.\n\nLưu hành 3,62/9,99 tỷ, holders 22k ví, FDV 157,58 triệu, ae long tiếp hay chờ nguội mới vào?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/spk-month-20261224-0826.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-24T01:23:26Z",
-      "status": "pending"
-    },
-    {
       "id": "zil-ath-20261224-0848",
       "text": "Cách đỉnh cũ -99,59% mà $ZIL nay vọt +16,9% lên 0,001058, hồi sinh thật hay chỉ một nhịp kéo xả ae?\n\nVốn hoá 20,64 triệu, vol 7,87 triệu bằng 38,1% vốn hoá, FDV 21,88 triệu; chưa rõ tin riêng kéo, tiền vào mạnh hơn hẳn hôm qua.\n\nMình chưa short ngược vì funding OKX chỉ +0,005%, OI 0,61 triệu còn mỏng; chờ hồi quanh 0,00100 giữ được mới xét long, thủng 0,00097 mình bỏ.\n\nLưu hành 19,51/21 tỷ, đỉnh ngày 0,001059 sát giá, cung gần mở hết mà vốn hoá vẫn bé, ae long tiếp hay chờ nguội?",
       "orbit_text": "Cách đỉnh cũ -99,59% mà $ZIL nay vọt +16,9% lên 0,001058, hồi sinh thật hay chỉ một nhịp kéo xả ae?\n\nVốn hoá 20,64 triệu, vol 7,87 triệu bằng 38,1% vốn hoá, FDV 21,88 triệu; chưa rõ tin riêng kéo, tiền vào mạnh hơn hẳn hôm qua.\n\nMình chưa short ngược vì funding OKX chỉ +0,005%, OI 0,61 triệu còn mỏng; chờ hồi quanh 0,00100 giữ được mới xét long, thủng 0,00097 mình bỏ.\n\nLưu hành 19,51/21 tỷ, đỉnh ngày 0,001059 sát giá, cung gần mở hết mà vốn hoá vẫn bé, ae long tiếp hay chờ nguội?",
@@ -52,6 +43,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/virtual-rebound-20261224-1021.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-24T03:21:55Z",
+      "status": "pending"
+    },
+    {
+      "id": "toshi-spike-20261224-1048",
+      "text": "Đỉnh ngày 0,0000924 rồi tụt về 0,0000738, $TOSHI vẫn xanh 16,7% trong 24h nhưng ai đu đỉnh đã âm gần 20% rồi ae?\n\nVol 24h 6,056 triệu đô bằng 19,5% vốn hoá 31,054 triệu, OI phái sinh tới 21,335 triệu; chưa rõ tin riêng nào kéo, đỉnh lịch sử vẫn cách -96,7%.\n\nMình chưa đuổi long sau cây dựng đứng này, chỉ chờ hồi 0,000068-0,000070 mới tính long ngắn; mất 0,000064 kèm vol thì mình bỏ hẳn.\n\nLưu hành 420,69 tỷ đã ra hết, ae thấy đây là nhịp xả lấy đà hay đỉnh của đợt sóng meme này?",
+      "orbit_text": "Đỉnh ngày 0,0000924 rồi tụt về 0,0000738, $TOSHI vẫn xanh 16,7% trong 24h nhưng ai đu đỉnh đã âm gần 20% rồi ae?\n\nVol 24h 6,056 triệu đô bằng 19,5% vốn hoá 31,054 triệu, OI phái sinh tới 21,335 triệu; chưa rõ tin riêng nào kéo, đỉnh lịch sử vẫn cách -96,7%.\n\nMình chưa đuổi long sau cây dựng đứng này, chỉ chờ hồi 0,000068-0,000070 mới tính long ngắn; mất 0,000064 kèm vol thì mình bỏ hẳn.\n\nLưu hành 420,69 tỷ đã ra hết, ae thấy đây là nhịp xả lấy đà hay đỉnh của đợt sóng meme này?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/toshi-spike-20261224-1048.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-24T03:48:48Z",
       "status": "pending"
     }
   ]
