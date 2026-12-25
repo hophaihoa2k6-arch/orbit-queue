@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zro-tvl-20261225-1108",
-      "text": "TVL 7,146 tỷ đô mà vốn hoá chỉ 431,6 triệu, $ZRO bật +8% lên 0,6585 sau đáy 0,6083 thì rẻ thật hay bẫy ae?\n\nVol 24h 36,487 triệu bằng 8,45% vốn hoá, FDV 658,5 triệu; 7 ngày mới +0,04% còn 30 ngày -35,65%, chưa rõ tin kéo riêng.\n\nMình chưa long đuổi sát đỉnh 0,6627 vì funding OKX +0,005%, OI OKX 2,81 triệu chưa nóng; chờ hồi 0,635-0,645 giữ được mới xét, mất 0,62 kèm vol mình bỏ.\n\nLưu hành 655,4 triệu/1 tỷ, từ đỉnh 7,47 vẫn -91,18%, đừng thấy TVL to là lao vào đuổi đỉnh ngắn nhé!",
-      "orbit_text": "TVL 7,146 tỷ đô mà vốn hoá chỉ 431,6 triệu, $ZRO bật +8% lên 0,6585 sau đáy 0,6083 thì rẻ thật hay bẫy ae?\n\nVol 24h 36,487 triệu bằng 8,45% vốn hoá, FDV 658,5 triệu; 7 ngày mới +0,04% còn 30 ngày -35,65%, chưa rõ tin kéo riêng.\n\nMình chưa long đuổi sát đỉnh 0,6627 vì funding OKX +0,005%, OI OKX 2,81 triệu chưa nóng; chờ hồi 0,635-0,645 giữ được mới xét, mất 0,62 kèm vol mình bỏ.\n\nLưu hành 655,4 triệu/1 tỷ, từ đỉnh 7,47 vẫn -91,18%, đừng thấy TVL to là lao vào đuổi đỉnh ngắn nhé!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zro-tvl-20261225-1108.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T04:10:12Z",
-      "status": "pending"
-    },
-    {
       "id": "up-perpdiscount-20261225-1133",
       "text": "Vol tăng 1.815% mà $UP dựng cột +36,88% lên 0,05167, vốn hoá mới 13,44 triệu, ai đang kéo vậy ae?\n\nVol 24h 39,2 triệu bằng 281,43% vốn hoá, thanh khoản chỉ 3,81% vốn hoá, FDV 51,67 triệu; chưa rõ tin riêng.\n\nMình không long đuổi, chỉ để ý perp OKX 0,04706 rẻ hơn giao ngay 8,9%, funding +0,005%, OI 0,62 triệu; perp giữ 0,046-0,047 mới xét long ngắn, mất 0,0445 mình bỏ.\n\nLưu hành 260,23/1.000 triệu, từ đỉnh 0,2877 vẫn -82%, ae cược perp lấp chênh lệch hay giao ngay xả về perp?",
       "orbit_text": "Vol tăng 1.815% mà $UP dựng cột +36,88% lên 0,05167, vốn hoá mới 13,44 triệu, ai đang kéo vậy ae?\n\nVol 24h 39,2 triệu bằng 281,43% vốn hoá, thanh khoản chỉ 3,81% vốn hoá, FDV 51,67 triệu; chưa rõ tin riêng.\n\nMình không long đuổi, chỉ để ý perp OKX 0,04706 rẻ hơn giao ngay 8,9%, funding +0,005%, OI 0,62 triệu; perp giữ 0,046-0,047 mới xét long ngắn, mất 0,0445 mình bỏ.\n\nLưu hành 260,23/1.000 triệu, từ đỉnh 0,2877 vẫn -82%, ae cược perp lấp chênh lệch hay giao ngay xả về perp?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/chip-tvl-20261225-1302.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T06:02:53Z",
+      "status": "pending"
+    },
+    {
+      "id": "flock-funding-20261225-1328",
+      "text": "Funding OKX +0,0135% mà OI chỉ 0,28 triệu đô, $FLOCK +8,95% lên 0,02856 quét hai đầu rất dễ!\n\nVol 24h 2,6 triệu đô tăng 107,2%, bằng 16,53% vốn hoá 15,76 triệu, thanh khoản 7,59% vốn hoá; chưa rõ tin riêng kéo, 7 ngày +5,89%.\n\nMình không long đuổi gần đỉnh 0,02906, chỉ canh hồi 0,0278-0,0280 nếu giữ; thủng 0,0274 kèm vol mình đứng ngoài, vượt 0,0291 tính lại.\n\nLưu hành 552,04 triệu/1 tỷ, FDV 28,56 triệu, holders 129,3k ví, ae long theo funding nóng hay chờ quét xuống mới vào?",
+      "orbit_text": "Funding OKX +0,0135% mà OI chỉ 0,28 triệu đô, $FLOCK +8,95% lên 0,02856 quét hai đầu rất dễ!\n\nVol 24h 2,6 triệu đô tăng 107,2%, bằng 16,53% vốn hoá 15,76 triệu, thanh khoản 7,59% vốn hoá; chưa rõ tin riêng kéo, 7 ngày +5,89%.\n\nMình không long đuổi gần đỉnh 0,02906, chỉ canh hồi 0,0278-0,0280 nếu giữ; thủng 0,0274 kèm vol mình đứng ngoài, vượt 0,0291 tính lại.\n\nLưu hành 552,04 triệu/1 tỷ, FDV 28,56 triệu, holders 129,3k ví, ae long theo funding nóng hay chờ quét xuống mới vào?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/flock-funding-20261225-1328.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T06:28:45Z",
       "status": "pending"
     }
   ]
