@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "baby-wick-20261225-0902",
-      "text": "Chọc 0,006396 rồi tụt về 0,005034, $BABY còn +8,68% mà ai long đuổi đỉnh đã âm gần 21%, ae thấy giống xả hàng không?\n\nVol 24h 39,1 triệu đô tăng khoảng 1.200%, bằng 141,05% vốn hoá 27,74 triệu; FDV 55,98 triệu, chưa rõ tin riêng kéo.\n\nMình chưa short ngược vì funding OKX -0,099%, OI chỉ 0,80 triệu còn mỏng; chờ giữ trên 0,005300 mới xét long, thủng 0,004850 kèm vol mình bỏ.\n\nLưu hành 5,51/11,13 tỷ, cách đỉnh cũ 0,166 tới -97,0%, ae cược squeeze lên 0,005900 hay về test 0,004614?",
-      "orbit_text": "Chọc 0,006396 rồi tụt về 0,005034, $BABY còn +8,68% mà ai long đuổi đỉnh đã âm gần 21%, ae thấy giống xả hàng không?\n\nVol 24h 39,1 triệu đô tăng khoảng 1.200%, bằng 141,05% vốn hoá 27,74 triệu; FDV 55,98 triệu, chưa rõ tin riêng kéo.\n\nMình chưa short ngược vì funding OKX -0,099%, OI chỉ 0,80 triệu còn mỏng; chờ giữ trên 0,005300 mới xét long, thủng 0,004850 kèm vol mình bỏ.\n\nLưu hành 5,51/11,13 tỷ, cách đỉnh cũ 0,166 tới -97,0%, ae cược squeeze lên 0,005900 hay về test 0,004614?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/baby-wick-20261225-0902.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T02:03:31Z",
-      "status": "pending"
-    },
-    {
       "id": "aero-fdv-20261225-0932",
       "text": "Lưu hành 849,91 triệu/2,18 tỷ, FDV $AERO 892,77 triệu gấp 2,57 lần vốn hoá mà giá vẫn bật 8,14% lên 0,4093 sát đỉnh 0,4114.\n\nVol 24h 57,96 triệu tăng 54,26%, bằng 16,65% vốn hoá 347,87 triệu; thanh khoản/vốn hoá 8,26%, holder 20,07 nghìn, chưa rõ tin kéo.\n\nMình chưa đuổi long sát đỉnh, funding OKX +0,005%, OI 3,15 triệu mỏng so với vol; chờ hồi 0,395-0,400, mất 0,390 kèm vol mình bỏ.\n\nCung ngoài lưu hành hơn 61% mà giá neo quanh 0,41, ae short sớm coi chừng bị kéo thêm một nhịp nữa!",
       "orbit_text": "Lưu hành 849,91 triệu/2,18 tỷ, FDV $AERO 892,77 triệu gấp 2,57 lần vốn hoá mà giá vẫn bật 8,14% lên 0,4093 sát đỉnh 0,4114.\n\nVol 24h 57,96 triệu tăng 54,26%, bằng 16,65% vốn hoá 347,87 triệu; thanh khoản/vốn hoá 8,26%, holder 20,07 nghìn, chưa rõ tin kéo.\n\nMình chưa đuổi long sát đỉnh, funding OKX +0,005%, OI 3,15 triệu mỏng so với vol; chờ hồi 0,395-0,400, mất 0,390 kèm vol mình bỏ.\n\nCung ngoài lưu hành hơn 61% mà giá neo quanh 0,41, ae short sớm coi chừng bị kéo thêm một nhịp nữa!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/flow-oi-20261225-1042.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T03:43:12Z",
+      "status": "pending"
+    },
+    {
+      "id": "zro-tvl-20261225-1108",
+      "text": "TVL 7,146 tỷ đô mà vốn hoá chỉ 431,6 triệu, $ZRO bật +8% lên 0,6585 sau đáy 0,6083 thì rẻ thật hay bẫy ae?\n\nVol 24h 36,487 triệu bằng 8,45% vốn hoá, FDV 658,5 triệu; 7 ngày mới +0,04% còn 30 ngày -35,65%, chưa rõ tin kéo riêng.\n\nMình chưa long đuổi sát đỉnh 0,6627 vì funding OKX +0,005%, OI OKX 2,81 triệu chưa nóng; chờ hồi 0,635-0,645 giữ được mới xét, mất 0,62 kèm vol mình bỏ.\n\nLưu hành 655,4 triệu/1 tỷ, từ đỉnh 7,47 vẫn -91,18%, đừng thấy TVL to là lao vào đuổi đỉnh ngắn nhé!",
+      "orbit_text": "TVL 7,146 tỷ đô mà vốn hoá chỉ 431,6 triệu, $ZRO bật +8% lên 0,6585 sau đáy 0,6083 thì rẻ thật hay bẫy ae?\n\nVol 24h 36,487 triệu bằng 8,45% vốn hoá, FDV 658,5 triệu; 7 ngày mới +0,04% còn 30 ngày -35,65%, chưa rõ tin kéo riêng.\n\nMình chưa long đuổi sát đỉnh 0,6627 vì funding OKX +0,005%, OI OKX 2,81 triệu chưa nóng; chờ hồi 0,635-0,645 giữ được mới xét, mất 0,62 kèm vol mình bỏ.\n\nLưu hành 655,4 triệu/1 tỷ, từ đỉnh 7,47 vẫn -91,18%, đừng thấy TVL to là lao vào đuổi đỉnh ngắn nhé!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zro-tvl-20261225-1108.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T04:10:12Z",
       "status": "pending"
     }
   ]
