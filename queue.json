@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ake-oi-20261225-1622",
-      "text": "OI phái sinh 23,20 triệu gấp 2,5 lần vốn hoá 9,22 triệu mà $AKE hồi +8,3% lên 0,0004046 ae.\n\nVol 24h 6,17 triệu bằng 67% vốn hoá, thanh khoản chỉ 3,22%; 7 ngày -31,67% nên là hồi trong xu hướng giảm, chưa đảo chiều.\n\nMình không đuổi long sát đỉnh 0,0004161, canh hồi 0,000390-0,000395 giữ được mới long, funding OKX +0,0085%, OI OKX 1,63 triệu; mất 0,000385 mình bỏ.\n\nLưu hành 22,80/100 tỷ, FDV 40,46 triệu gấp 4,4 lần vốn hoá, holders 46,93k ví, mỏng vậy long đuổi dễ bị quét hai đầu ae ạ!",
-      "orbit_text": "OI phái sinh 23,20 triệu gấp 2,5 lần vốn hoá 9,22 triệu mà $AKE hồi +8,3% lên 0,0004046 ae.\n\nVol 24h 6,17 triệu bằng 67% vốn hoá, thanh khoản chỉ 3,22%; 7 ngày -31,67% nên là hồi trong xu hướng giảm, chưa đảo chiều.\n\nMình không đuổi long sát đỉnh 0,0004161, canh hồi 0,000390-0,000395 giữ được mới long, funding OKX +0,0085%, OI OKX 1,63 triệu; mất 0,000385 mình bỏ.\n\nLưu hành 22,80/100 tỷ, FDV 40,46 triệu gấp 4,4 lần vốn hoá, holders 46,93k ví, mỏng vậy long đuổi dễ bị quét hai đầu ae ạ!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ake-oi-20261225-1622.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T09:22:30Z",
-      "status": "pending"
-    },
-    {
       "id": "init-funding-20261225-1655",
       "text": "Funding OKX âm -0,631% mỗi giờ mà $INIT vẫn +5,6% lên 0,2609, short trả phí cực đắt để gồng ae.\n\nOI phái sinh 95,41 triệu gấp 1,65 lần vốn hoá 57,84 triệu, vol 24h 7,74 triệu; hợp đồng OKX 0,2513 thấp hơn spot 3,7%, OI OKX 5,34 triệu.\n\nMình không short đuổi lúc funding âm sâu, chỉ canh long hồi 0,248-0,252 giữ được mới vào, short cover là giật nhanh; thủng 0,242 mình bỏ.\n\nLưu hành 221,68/1.000 triệu, FDV 260,89 triệu gấp 4,5 lần vốn hoá, ae long ăn funding hay đứng ngoài chờ hết lệch?",
       "orbit_text": "Funding OKX âm -0,631% mỗi giờ mà $INIT vẫn +5,6% lên 0,2609, short trả phí cực đắt để gồng ae.\n\nOI phái sinh 95,41 triệu gấp 1,65 lần vốn hoá 57,84 triệu, vol 24h 7,74 triệu; hợp đồng OKX 0,2513 thấp hơn spot 3,7%, OI OKX 5,34 triệu.\n\nMình không short đuổi lúc funding âm sâu, chỉ canh long hồi 0,248-0,252 giữ được mới vào, short cover là giật nhanh; thủng 0,242 mình bỏ.\n\nLưu hành 221,68/1.000 triệu, FDV 260,89 triệu gấp 4,5 lần vốn hoá, ae long ăn funding hay đứng ngoài chờ hết lệch?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/morpho-tvl-20261225-1816.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T11:17:10Z",
+      "status": "pending"
+    },
+    {
+      "id": "zil-dump-20261225-1846",
+      "text": "Xả một ngày bay -18,8% về 0,001027, $ZIL từ đỉnh ngày 0,001348 rơi thẳng xuống đáy 0,000996 ae ạ.\n\nVol 24h 28,84 triệu đô gấp 1,44 lần vốn hoá 20,05 triệu; 7 ngày vẫn +22,4%, 14 ngày +41,9%, lưu hành 19,51/21 tỷ token.\n\nMình chưa bắt long ở 0,001027 vì funding OKX -0,0058%, OI chỉ 0,88 triệu quá mỏng so vol; chờ giữ lại 0,00105-0,00107 mới cân nhắc, mất 0,00099 mình bỏ.\n\nChạy hai tuần rồi xả vol lớn thế này, ae thấy là rũ long xong hồi hay mới là nhịp đầu của đợt xả dài hơn?",
+      "orbit_text": "Xả một ngày bay -18,8% về 0,001027, $ZIL từ đỉnh ngày 0,001348 rơi thẳng xuống đáy 0,000996 ae ạ.\n\nVol 24h 28,84 triệu đô gấp 1,44 lần vốn hoá 20,05 triệu; 7 ngày vẫn +22,4%, 14 ngày +41,9%, lưu hành 19,51/21 tỷ token.\n\nMình chưa bắt long ở 0,001027 vì funding OKX -0,0058%, OI chỉ 0,88 triệu quá mỏng so vol; chờ giữ lại 0,00105-0,00107 mới cân nhắc, mất 0,00099 mình bỏ.\n\nChạy hai tuần rồi xả vol lớn thế này, ae thấy là rũ long xong hồi hay mới là nhịp đầu của đợt xả dài hơn?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zil-dump-20261225-1846.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T11:47:05Z",
       "status": "pending"
     }
   ]
