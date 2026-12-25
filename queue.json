@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "slx-tvl-20261225-1718",
-      "text": "TVL 185,16 triệu gấp 14,1 lần vốn hoá 13,14 triệu mà $SLX +10,9% lên 0,02385, token bị định giá quá rẻ hả ae?\n\nVol 24h 4,781 triệu bằng 36,4% vốn hoá, OI phái sinh 4,687 triệu bằng 35,7%; 30 ngày vẫn -28,53%, cách đỉnh cũ -96,38%.\n\nMình chưa long đuổi sát đỉnh 0,02396, chờ hồi 0,0232-0,0235 giữ được mới canh long vì funding OKX +0,0025%, OI 0,88 triệu; thủng 0,0228 mình bỏ.\n\nLưu hành 550,78/1.000 triệu, FDV 23,85 triệu gấp 1,8 lần vốn hoá, ae long vì TVL dày hay short vì giá chạy xa?",
-      "orbit_text": "TVL 185,16 triệu gấp 14,1 lần vốn hoá 13,14 triệu mà $SLX +10,9% lên 0,02385, token bị định giá quá rẻ hả ae?\n\nVol 24h 4,781 triệu bằng 36,4% vốn hoá, OI phái sinh 4,687 triệu bằng 35,7%; 30 ngày vẫn -28,53%, cách đỉnh cũ -96,38%.\n\nMình chưa long đuổi sát đỉnh 0,02396, chờ hồi 0,0232-0,0235 giữ được mới canh long vì funding OKX +0,0025%, OI 0,88 triệu; thủng 0,0228 mình bỏ.\n\nLưu hành 550,78/1.000 triệu, FDV 23,85 triệu gấp 1,8 lần vốn hoá, ae long vì TVL dày hay short vì giá chạy xa?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/slx-tvl-20261225-1718.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T10:18:39Z",
-      "status": "pending"
-    },
-    {
       "id": "pnut-migration-20261225-1747",
       "text": "Đổi mạng xong $PNUT bay +60,8% lên 0,01421 mà 30 ngày vẫn -45,7%, cú hồi dữ ae!\n\nVol 24h 11,03 triệu đô bằng 77,6% vốn hoá 14,21 triệu, biên 0,007738-0,01532; nạp rút OKX mở lại từ 23/12 sau đổi mạng 1:1, vài nơi khác lại hẹn gỡ niêm yết.\n\nMình chưa long đuổi sát đỉnh vì thanh khoản meme mỏng, giá lệch các nơi còn lớn; chờ hồi 0,0120-0,0125 giữ được mới xét, thủng 0,0115 kèm vol mình bỏ.\n\nLưu hành đủ 1/1 tỷ, cách đỉnh cũ -99,4%, ae giữ spot canh phá 0,01532 đừng fomo đuổi đỉnh nhé!",
       "orbit_text": "Đổi mạng xong $PNUT bay +60,8% lên 0,01421 mà 30 ngày vẫn -45,7%, cú hồi dữ ae!\n\nVol 24h 11,03 triệu đô bằng 77,6% vốn hoá 14,21 triệu, biên 0,007738-0,01532; nạp rút OKX mở lại từ 23/12 sau đổi mạng 1:1, vài nơi khác lại hẹn gỡ niêm yết.\n\nMình chưa long đuổi sát đỉnh vì thanh khoản meme mỏng, giá lệch các nơi còn lớn; chờ hồi 0,0120-0,0125 giữ được mới xét, thủng 0,0115 kèm vol mình bỏ.\n\nLưu hành đủ 1/1 tỷ, cách đỉnh cũ -99,4%, ae giữ spot canh phá 0,01532 đừng fomo đuổi đỉnh nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/bat-funding-20261225-1918.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T12:18:30Z",
+      "status": "pending"
+    },
+    {
+      "id": "egld-oi-20261225-1942",
+      "text": "OI phái sinh 18,251 triệu bằng 22,3% vốn hoá mà $EGLD vẫn +6,7% lên 2,60 sát đỉnh 2,601, short còn dám chặn không ae?\n\nVol 24h 7,272 triệu bằng 8,9% vốn hoá 81,768 triệu, biên 2,41-2,60, 7 ngày +5,25% và 30 ngày +17,83%.\n\nMình không long đuổi đỉnh, canh hồi 2,50-2,53 giữ được mới long ngắn vì funding OKX -0,0092%, OI OKX 1,054 triệu; mất 2,46 kèm vol mình bỏ.\n\nLưu hành 31,466 triệu bằng tổng cung, FDV 81,768 triệu, ae cược phá 2,601 chạy tiếp hay đây lại là chỗ xả?",
+      "orbit_text": "OI phái sinh 18,251 triệu bằng 22,3% vốn hoá mà $EGLD vẫn +6,7% lên 2,60 sát đỉnh 2,601, short còn dám chặn không ae?\n\nVol 24h 7,272 triệu bằng 8,9% vốn hoá 81,768 triệu, biên 2,41-2,60, 7 ngày +5,25% và 30 ngày +17,83%.\n\nMình không long đuổi đỉnh, canh hồi 2,50-2,53 giữ được mới long ngắn vì funding OKX -0,0092%, OI OKX 1,054 triệu; mất 2,46 kèm vol mình bỏ.\n\nLưu hành 31,466 triệu bằng tổng cung, FDV 81,768 triệu, ae cược phá 2,601 chạy tiếp hay đây lại là chỗ xả?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/egld-oi-20261225-1942.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T12:42:06Z",
       "status": "pending"
     }
   ]
