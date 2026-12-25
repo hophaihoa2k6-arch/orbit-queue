@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "up-perpdiscount-20261225-1133",
-      "text": "Vol tăng 1.815% mà $UP dựng cột +36,88% lên 0,05167, vốn hoá mới 13,44 triệu, ai đang kéo vậy ae?\n\nVol 24h 39,2 triệu bằng 281,43% vốn hoá, thanh khoản chỉ 3,81% vốn hoá, FDV 51,67 triệu; chưa rõ tin riêng.\n\nMình không long đuổi, chỉ để ý perp OKX 0,04706 rẻ hơn giao ngay 8,9%, funding +0,005%, OI 0,62 triệu; perp giữ 0,046-0,047 mới xét long ngắn, mất 0,0445 mình bỏ.\n\nLưu hành 260,23/1.000 triệu, từ đỉnh 0,2877 vẫn -82%, ae cược perp lấp chênh lệch hay giao ngay xả về perp?",
-      "orbit_text": "Vol tăng 1.815% mà $UP dựng cột +36,88% lên 0,05167, vốn hoá mới 13,44 triệu, ai đang kéo vậy ae?\n\nVol 24h 39,2 triệu bằng 281,43% vốn hoá, thanh khoản chỉ 3,81% vốn hoá, FDV 51,67 triệu; chưa rõ tin riêng.\n\nMình không long đuổi, chỉ để ý perp OKX 0,04706 rẻ hơn giao ngay 8,9%, funding +0,005%, OI 0,62 triệu; perp giữ 0,046-0,047 mới xét long ngắn, mất 0,0445 mình bỏ.\n\nLưu hành 260,23/1.000 triệu, từ đỉnh 0,2877 vẫn -82%, ae cược perp lấp chênh lệch hay giao ngay xả về perp?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/up-perpdiscount-20261225-1133.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T04:34:21Z",
-      "status": "pending"
-    },
-    {
       "id": "dgai-fdv-20261225-1205",
       "text": "FDV 665,41 triệu gấp 6 lần vốn hoá 110,54 triệu, $DGAI -7,3% về 0,6654 và 7 ngày -19,1% rồi ae.\n\nVol 24h 21,72 triệu bằng 19,6% vốn hoá, OI phái sinh 8,46 triệu; airdrop vòng 2 mở từ 23/12, chưa rõ lực xả đã hết chưa.\n\nMình nghiêng chờ short hồi 0,685-0,695 nếu không lấy lại được, funding OKX -0,056%, OI OKX 0,84 triệu; đóng nến trên 0,71 mình bỏ ý short.\n\nLưu hành mới 166,13/1.000 triệu, từ đỉnh 1,14 còn -41,5%, cung chờ phía trên dày thế này long sớm dễ bị úp lắm ae ạ!",
       "orbit_text": "FDV 665,41 triệu gấp 6 lần vốn hoá 110,54 triệu, $DGAI -7,3% về 0,6654 và 7 ngày -19,1% rồi ae.\n\nVol 24h 21,72 triệu bằng 19,6% vốn hoá, OI phái sinh 8,46 triệu; airdrop vòng 2 mở từ 23/12, chưa rõ lực xả đã hết chưa.\n\nMình nghiêng chờ short hồi 0,685-0,695 nếu không lấy lại được, funding OKX -0,056%, OI OKX 0,84 triệu; đóng nến trên 0,71 mình bỏ ý short.\n\nLưu hành mới 166,13/1.000 triệu, từ đỉnh 1,14 còn -41,5%, cung chờ phía trên dày thế này long sớm dễ bị úp lắm ae ạ!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/flock-funding-20261225-1328.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T06:28:45Z",
+      "status": "pending"
+    },
+    {
+      "id": "pi-shortliq-20261225-1357",
+      "text": "Short cháy 48,5k đô, long cháy 0, mà $PI +7,9% lên 0,05826 sau khi chọc 0,05952, ae thấy ép short chưa?\n\nVol 24h 4,198 triệu đô chỉ bằng 0,62% vốn hoá 672,56 triệu, FDV 1,035 tỷ; lưu hành 11,543 tỷ, tăng từ 11,40 tỷ đầu tháng, tổng cung 17,759 tỷ.\n\nMình chưa long đuổi sát đỉnh, chờ hồi 0,0565-0,0572 giữ được mới long ngắn vì funding OKX +0,005%, OI 1,54 triệu; mất 0,055 mình bỏ.\n\n7 ngày +15,86% mà vẫn -98,05% từ đỉnh 2,99, phá được 0,06 mới tính tiếp chứ nguồn cung này đè nặng lắm ae!",
+      "orbit_text": "Short cháy 48,5k đô, long cháy 0, mà $PI +7,9% lên 0,05826 sau khi chọc 0,05952, ae thấy ép short chưa?\n\nVol 24h 4,198 triệu đô chỉ bằng 0,62% vốn hoá 672,56 triệu, FDV 1,035 tỷ; lưu hành 11,543 tỷ, tăng từ 11,40 tỷ đầu tháng, tổng cung 17,759 tỷ.\n\nMình chưa long đuổi sát đỉnh, chờ hồi 0,0565-0,0572 giữ được mới long ngắn vì funding OKX +0,005%, OI 1,54 triệu; mất 0,055 mình bỏ.\n\n7 ngày +15,86% mà vẫn -98,05% từ đỉnh 2,99, phá được 0,06 mới tính tiếp chứ nguồn cung này đè nặng lắm ae!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/pi-shortliq-20261225-1357.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T06:58:00Z",
       "status": "pending"
     }
   ]
