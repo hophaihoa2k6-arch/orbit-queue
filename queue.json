@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "aero-fdv-20261225-0932",
-      "text": "Lưu hành 849,91 triệu/2,18 tỷ, FDV $AERO 892,77 triệu gấp 2,57 lần vốn hoá mà giá vẫn bật 8,14% lên 0,4093 sát đỉnh 0,4114.\n\nVol 24h 57,96 triệu tăng 54,26%, bằng 16,65% vốn hoá 347,87 triệu; thanh khoản/vốn hoá 8,26%, holder 20,07 nghìn, chưa rõ tin kéo.\n\nMình chưa đuổi long sát đỉnh, funding OKX +0,005%, OI 3,15 triệu mỏng so với vol; chờ hồi 0,395-0,400, mất 0,390 kèm vol mình bỏ.\n\nCung ngoài lưu hành hơn 61% mà giá neo quanh 0,41, ae short sớm coi chừng bị kéo thêm một nhịp nữa!",
-      "orbit_text": "Lưu hành 849,91 triệu/2,18 tỷ, FDV $AERO 892,77 triệu gấp 2,57 lần vốn hoá mà giá vẫn bật 8,14% lên 0,4093 sát đỉnh 0,4114.\n\nVol 24h 57,96 triệu tăng 54,26%, bằng 16,65% vốn hoá 347,87 triệu; thanh khoản/vốn hoá 8,26%, holder 20,07 nghìn, chưa rõ tin kéo.\n\nMình chưa đuổi long sát đỉnh, funding OKX +0,005%, OI 3,15 triệu mỏng so với vol; chờ hồi 0,395-0,400, mất 0,390 kèm vol mình bỏ.\n\nCung ngoài lưu hành hơn 61% mà giá neo quanh 0,41, ae short sớm coi chừng bị kéo thêm một nhịp nữa!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/aero-fdv-20261225-0932.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T02:32:49Z",
-      "status": "pending"
-    },
-    {
       "id": "cati-thinliq-20261225-0954",
       "text": "Thanh khoản chỉ 0,18% vốn hoá mà $CATI bật 15,7% lên 0,04339, kéo dễ thì xả cũng dễ đúng không ae?\n\nVol 24h 7,5 triệu tăng 104,5%, bằng 30,61% vốn hoá 24,53 triệu, FDV 43,39 triệu; chưa rõ tin riêng nào kéo, 7 ngày đã +25,5%.\n\nMình chưa đuổi long sát đỉnh 0,04403, trên OKX mã này chỉ có spot nên càng không FOMO; chờ hồi 0,040-0,041 giữ được mới tính, mất 0,0385 kèm vol mình bỏ.\n\nLưu hành 565,5/1.000 triệu, giá vẫn cách đỉnh lịch sử -96,1%, ae cược phá 0,044 hay bị xả về 0,040 trước?",
       "orbit_text": "Thanh khoản chỉ 0,18% vốn hoá mà $CATI bật 15,7% lên 0,04339, kéo dễ thì xả cũng dễ đúng không ae?\n\nVol 24h 7,5 triệu tăng 104,5%, bằng 30,61% vốn hoá 24,53 triệu, FDV 43,39 triệu; chưa rõ tin riêng nào kéo, 7 ngày đã +25,5%.\n\nMình chưa đuổi long sát đỉnh 0,04403, trên OKX mã này chỉ có spot nên càng không FOMO; chờ hồi 0,040-0,041 giữ được mới tính, mất 0,0385 kèm vol mình bỏ.\n\nLưu hành 565,5/1.000 triệu, giá vẫn cách đỉnh lịch sử -96,1%, ae cược phá 0,044 hay bị xả về 0,040 trước?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zro-tvl-20261225-1108.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T04:10:12Z",
+      "status": "pending"
+    },
+    {
+      "id": "up-perpdiscount-20261225-1133",
+      "text": "Vol tăng 1.815% mà $UP dựng cột +36,88% lên 0,05167, vốn hoá mới 13,44 triệu, ai đang kéo vậy ae?\n\nVol 24h 39,2 triệu bằng 281,43% vốn hoá, thanh khoản chỉ 3,81% vốn hoá, FDV 51,67 triệu; chưa rõ tin riêng.\n\nMình không long đuổi, chỉ để ý perp OKX 0,04706 rẻ hơn giao ngay 8,9%, funding +0,005%, OI 0,62 triệu; perp giữ 0,046-0,047 mới xét long ngắn, mất 0,0445 mình bỏ.\n\nLưu hành 260,23/1.000 triệu, từ đỉnh 0,2877 vẫn -82%, ae cược perp lấp chênh lệch hay giao ngay xả về perp?",
+      "orbit_text": "Vol tăng 1.815% mà $UP dựng cột +36,88% lên 0,05167, vốn hoá mới 13,44 triệu, ai đang kéo vậy ae?\n\nVol 24h 39,2 triệu bằng 281,43% vốn hoá, thanh khoản chỉ 3,81% vốn hoá, FDV 51,67 triệu; chưa rõ tin riêng.\n\nMình không long đuổi, chỉ để ý perp OKX 0,04706 rẻ hơn giao ngay 8,9%, funding +0,005%, OI 0,62 triệu; perp giữ 0,046-0,047 mới xét long ngắn, mất 0,0445 mình bỏ.\n\nLưu hành 260,23/1.000 triệu, từ đỉnh 0,2877 vẫn -82%, ae cược perp lấp chênh lệch hay giao ngay xả về perp?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/up-perpdiscount-20261225-1133.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T04:34:21Z",
       "status": "pending"
     }
   ]
