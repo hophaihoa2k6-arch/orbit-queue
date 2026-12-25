@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zec-shortliq-20261225-1442",
-      "text": "Short bị thanh lý 14,17 triệu đô trong 24h, chiếm 76% tổng 18,48 triệu, $ZEC chọc 820,91 rồi lùi quanh 805 ae!\n\nVol 24h 1,117 tỷ bằng 8,05% vốn hoá 13,874 tỷ, 7 ngày +25,6%; quỹ ETF hút thêm 20,5 triệu hôm 23/12, đỉnh ngày chưa qua được.\n\nMình không đuổi long sát 820, canh hồi 785-795 giữ được mới long ngắn vì funding OKX +0,01%, OI OKX 154,3 triệu; mất 770 mình bỏ.\n\nLưu hành 17,101/21 triệu, OI phái sinh 2,117 tỷ, short lại quanh đỉnh này dễ bị ép tiếp lắm ae!",
-      "orbit_text": "Short bị thanh lý 14,17 triệu đô trong 24h, chiếm 76% tổng 18,48 triệu, $ZEC chọc 820,91 rồi lùi quanh 805 ae!\n\nVol 24h 1,117 tỷ bằng 8,05% vốn hoá 13,874 tỷ, 7 ngày +25,6%; quỹ ETF hút thêm 20,5 triệu hôm 23/12, đỉnh ngày chưa qua được.\n\nMình không đuổi long sát 820, canh hồi 785-795 giữ được mới long ngắn vì funding OKX +0,01%, OI OKX 154,3 triệu; mất 770 mình bỏ.\n\nLưu hành 17,101/21 triệu, OI phái sinh 2,117 tỷ, short lại quanh đỉnh này dễ bị ép tiếp lắm ae!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zec-shortliq-20261225-1442.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T07:42:43Z",
-      "status": "pending"
-    },
-    {
       "id": "jto-tvl-20261225-1513",
       "text": "TVL 602,76 triệu đô gấp 6,2 lần vốn hoá 97,15 triệu mà $JTO mới +11,9% lên 0,1759 sát đỉnh 0,1766 ae.\n\nVol 24h 13,85 triệu bằng 14,26% vốn hoá, OI phái sinh 24,32 triệu; 7 ngày +16,32% nên xu hướng ngắn vẫn nghiêng lên.\n\nMình không đuổi long sát đỉnh, canh hồi 0,168-0,170 giữ được mới long ngắn vì funding OKX +0,005%, OI OKX 1,47 triệu; mất 0,165 mình bỏ.\n\nLưu hành 552,3 triệu, FDV 175,89 triệu, holders 89,67k ví, ae cược phá đỉnh kéo tiếp hay long đuổi sát đỉnh dễ bị xả ngược?",
       "orbit_text": "TVL 602,76 triệu đô gấp 6,2 lần vốn hoá 97,15 triệu mà $JTO mới +11,9% lên 0,1759 sát đỉnh 0,1766 ae.\n\nVol 24h 13,85 triệu bằng 14,26% vốn hoá, OI phái sinh 24,32 triệu; 7 ngày +16,32% nên xu hướng ngắn vẫn nghiêng lên.\n\nMình không đuổi long sát đỉnh, canh hồi 0,168-0,170 giữ được mới long ngắn vì funding OKX +0,005%, OI OKX 1,47 triệu; mất 0,165 mình bỏ.\n\nLưu hành 552,3 triệu, FDV 175,89 triệu, holders 89,67k ví, ae cược phá đỉnh kéo tiếp hay long đuổi sát đỉnh dễ bị xả ngược?",
@@ -25,6 +16,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ake-oi-20261225-1622.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T09:22:30Z",
+      "status": "pending"
+    },
+    {
+      "id": "init-funding-20261225-1655",
+      "text": "Funding OKX âm -0,631% mỗi giờ mà $INIT vẫn +5,6% lên 0,2609, short trả phí cực đắt để gồng ae.\n\nOI phái sinh 95,41 triệu gấp 1,65 lần vốn hoá 57,84 triệu, vol 24h 7,74 triệu; hợp đồng OKX 0,2513 thấp hơn spot 3,7%, OI OKX 5,34 triệu.\n\nMình không short đuổi lúc funding âm sâu, chỉ canh long hồi 0,248-0,252 giữ được mới vào, short cover là giật nhanh; thủng 0,242 mình bỏ.\n\nLưu hành 221,68/1.000 triệu, FDV 260,89 triệu gấp 4,5 lần vốn hoá, ae long ăn funding hay đứng ngoài chờ hết lệch?",
+      "orbit_text": "Funding OKX âm -0,631% mỗi giờ mà $INIT vẫn +5,6% lên 0,2609, short trả phí cực đắt để gồng ae.\n\nOI phái sinh 95,41 triệu gấp 1,65 lần vốn hoá 57,84 triệu, vol 24h 7,74 triệu; hợp đồng OKX 0,2513 thấp hơn spot 3,7%, OI OKX 5,34 triệu.\n\nMình không short đuổi lúc funding âm sâu, chỉ canh long hồi 0,248-0,252 giữ được mới vào, short cover là giật nhanh; thủng 0,242 mình bỏ.\n\nLưu hành 221,68/1.000 triệu, FDV 260,89 triệu gấp 4,5 lần vốn hoá, ae long ăn funding hay đứng ngoài chờ hết lệch?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/init-funding-20261225-1655.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T09:55:40Z",
       "status": "pending"
     }
   ]
