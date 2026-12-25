@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "chip-tvl-20261225-1302",
-      "text": "TVL 61,69 triệu đô cao hơn cả vốn hoá 37,88 triệu, vậy mà $CHIP vẫn chỉ +8,2% lên 0,01894!\n\nVol 24h 13,05 triệu bằng 34,4% vốn hoá, OI phái sinh 15,50 triệu; chưa rõ tin riêng kéo, đỉnh ngày 0,01986 đã bị xả xuống, 7 ngày mới +8,18%.\n\nMình nghiêng long hồi chứ không đuổi đỉnh, funding OKX +0,0090%, OI OKX 0,98 triệu; giữ được 0,0185 mới canh, thủng 0,0180 kèm vol mình bỏ.\n\nLưu hành mới 2/10 tỷ, FDV 189,39 triệu gấp 5 lần vốn hoá, ae đừng nhìn TVL mà quên đống cung chưa ra!",
-      "orbit_text": "TVL 61,69 triệu đô cao hơn cả vốn hoá 37,88 triệu, vậy mà $CHIP vẫn chỉ +8,2% lên 0,01894!\n\nVol 24h 13,05 triệu bằng 34,4% vốn hoá, OI phái sinh 15,50 triệu; chưa rõ tin riêng kéo, đỉnh ngày 0,01986 đã bị xả xuống, 7 ngày mới +8,18%.\n\nMình nghiêng long hồi chứ không đuổi đỉnh, funding OKX +0,0090%, OI OKX 0,98 triệu; giữ được 0,0185 mới canh, thủng 0,0180 kèm vol mình bỏ.\n\nLưu hành mới 2/10 tỷ, FDV 189,39 triệu gấp 5 lần vốn hoá, ae đừng nhìn TVL mà quên đống cung chưa ra!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/chip-tvl-20261225-1302.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T06:02:53Z",
-      "status": "pending"
-    },
-    {
       "id": "flock-funding-20261225-1328",
       "text": "Funding OKX +0,0135% mà OI chỉ 0,28 triệu đô, $FLOCK +8,95% lên 0,02856 quét hai đầu rất dễ!\n\nVol 24h 2,6 triệu đô tăng 107,2%, bằng 16,53% vốn hoá 15,76 triệu, thanh khoản 7,59% vốn hoá; chưa rõ tin riêng kéo, 7 ngày +5,89%.\n\nMình không long đuổi gần đỉnh 0,02906, chỉ canh hồi 0,0278-0,0280 nếu giữ; thủng 0,0274 kèm vol mình đứng ngoài, vượt 0,0291 tính lại.\n\nLưu hành 552,04 triệu/1 tỷ, FDV 28,56 triệu, holders 129,3k ví, ae long theo funding nóng hay chờ quét xuống mới vào?",
       "orbit_text": "Funding OKX +0,0135% mà OI chỉ 0,28 triệu đô, $FLOCK +8,95% lên 0,02856 quét hai đầu rất dễ!\n\nVol 24h 2,6 triệu đô tăng 107,2%, bằng 16,53% vốn hoá 15,76 triệu, thanh khoản 7,59% vốn hoá; chưa rõ tin riêng kéo, 7 ngày +5,89%.\n\nMình không long đuổi gần đỉnh 0,02906, chỉ canh hồi 0,0278-0,0280 nếu giữ; thủng 0,0274 kèm vol mình đứng ngoài, vượt 0,0291 tính lại.\n\nLưu hành 552,04 triệu/1 tỷ, FDV 28,56 triệu, holders 129,3k ví, ae long theo funding nóng hay chờ quét xuống mới vào?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zec-shortliq-20261225-1442.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T07:42:43Z",
+      "status": "pending"
+    },
+    {
+      "id": "jto-tvl-20261225-1513",
+      "text": "TVL 602,76 triệu đô gấp 6,2 lần vốn hoá 97,15 triệu mà $JTO mới +11,9% lên 0,1759 sát đỉnh 0,1766 ae.\n\nVol 24h 13,85 triệu bằng 14,26% vốn hoá, OI phái sinh 24,32 triệu; 7 ngày +16,32% nên xu hướng ngắn vẫn nghiêng lên.\n\nMình không đuổi long sát đỉnh, canh hồi 0,168-0,170 giữ được mới long ngắn vì funding OKX +0,005%, OI OKX 1,47 triệu; mất 0,165 mình bỏ.\n\nLưu hành 552,3 triệu, FDV 175,89 triệu, holders 89,67k ví, ae cược phá đỉnh kéo tiếp hay long đuổi sát đỉnh dễ bị xả ngược?",
+      "orbit_text": "TVL 602,76 triệu đô gấp 6,2 lần vốn hoá 97,15 triệu mà $JTO mới +11,9% lên 0,1759 sát đỉnh 0,1766 ae.\n\nVol 24h 13,85 triệu bằng 14,26% vốn hoá, OI phái sinh 24,32 triệu; 7 ngày +16,32% nên xu hướng ngắn vẫn nghiêng lên.\n\nMình không đuổi long sát đỉnh, canh hồi 0,168-0,170 giữ được mới long ngắn vì funding OKX +0,005%, OI OKX 1,47 triệu; mất 0,165 mình bỏ.\n\nLưu hành 552,3 triệu, FDV 175,89 triệu, holders 89,67k ví, ae cược phá đỉnh kéo tiếp hay long đuổi sát đỉnh dễ bị xả ngược?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/jto-tvl-20261225-1513.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T08:14:04Z",
       "status": "pending"
     }
   ]
