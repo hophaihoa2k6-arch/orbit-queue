@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "gala-funding-20261225-0832",
-      "text": "Funding âm -0,439% mà $GALA vẫn +16,3% lên 0,000949, short trả tiền để cản tàu à ae?\n\nVol 24h 51,56 triệu đô, hơn vốn hoá 49,62 triệu, vol/vốn hoá 103,8%; biên ngày 0,000811-0,001022, giá đã lùi khỏi đỉnh, chưa rõ tin riêng nào kéo.\n\nMình chưa short ngược khi funding OKX âm sâu, OI 1,34 triệu còn bé, long đuổi cũng ngại; chờ hồi 0,000900 giữ được mới xét, thủng 0,000880 kèm vol mình bỏ.\n\nLưu hành 52,31 tỷ, cách đỉnh cũ 0,825 tới -99,9%, ae cược squeeze qua 0,001022 hay xả về 0,000850?",
-      "orbit_text": "Funding âm -0,439% mà $GALA vẫn +16,3% lên 0,000949, short trả tiền để cản tàu à ae?\n\nVol 24h 51,56 triệu đô, hơn vốn hoá 49,62 triệu, vol/vốn hoá 103,8%; biên ngày 0,000811-0,001022, giá đã lùi khỏi đỉnh, chưa rõ tin riêng nào kéo.\n\nMình chưa short ngược khi funding OKX âm sâu, OI 1,34 triệu còn bé, long đuổi cũng ngại; chờ hồi 0,000900 giữ được mới xét, thủng 0,000880 kèm vol mình bỏ.\n\nLưu hành 52,31 tỷ, cách đỉnh cũ 0,825 tới -99,9%, ae cược squeeze qua 0,001022 hay xả về 0,000850?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/gala-funding-20261225-0832.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T01:33:12Z",
-      "status": "pending"
-    },
-    {
       "id": "baby-wick-20261225-0902",
       "text": "Chọc 0,006396 rồi tụt về 0,005034, $BABY còn +8,68% mà ai long đuổi đỉnh đã âm gần 21%, ae thấy giống xả hàng không?\n\nVol 24h 39,1 triệu đô tăng khoảng 1.200%, bằng 141,05% vốn hoá 27,74 triệu; FDV 55,98 triệu, chưa rõ tin riêng kéo.\n\nMình chưa short ngược vì funding OKX -0,099%, OI chỉ 0,80 triệu còn mỏng; chờ giữ trên 0,005300 mới xét long, thủng 0,004850 kèm vol mình bỏ.\n\nLưu hành 5,51/11,13 tỷ, cách đỉnh cũ 0,166 tới -97,0%, ae cược squeeze lên 0,005900 hay về test 0,004614?",
       "orbit_text": "Chọc 0,006396 rồi tụt về 0,005034, $BABY còn +8,68% mà ai long đuổi đỉnh đã âm gần 21%, ae thấy giống xả hàng không?\n\nVol 24h 39,1 triệu đô tăng khoảng 1.200%, bằng 141,05% vốn hoá 27,74 triệu; FDV 55,98 triệu, chưa rõ tin riêng kéo.\n\nMình chưa short ngược vì funding OKX -0,099%, OI chỉ 0,80 triệu còn mỏng; chờ giữ trên 0,005300 mới xét long, thủng 0,004850 kèm vol mình bỏ.\n\nLưu hành 5,51/11,13 tỷ, cách đỉnh cũ 0,166 tới -97,0%, ae cược squeeze lên 0,005900 hay về test 0,004614?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/celo-funding-20261225-1023.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T03:23:41Z",
+      "status": "pending"
+    },
+    {
+      "id": "flow-oi-20261225-1042",
+      "text": "OI phái sinh $FLOW 10,001 triệu bằng 45,5% vốn hoá 21,969 triệu, giá +9,7% lên 0,01283 mà funding OKX vẫn âm?\n\nVol 24h 4,701 triệu bằng 21,4% vốn hoá, biên ngày 0,01166-0,01334, 7 ngày +14,65% nhưng 30 ngày vẫn -11,31%, chưa rõ tin dắt.\n\nMình không short đuổi khi funding OKX -0,0215%, OI OKX 0,489 triệu, chỉ canh long hồi 0,0122-0,0124 giữ được; mất 0,0119 kèm vol mình bỏ.\n\nLưu hành 1,712 tỷ bằng tổng cung, FDV 21,969 triệu, ae cược short bị squeeze qua 0,01334 hay đây là đỉnh xả?",
+      "orbit_text": "OI phái sinh $FLOW 10,001 triệu bằng 45,5% vốn hoá 21,969 triệu, giá +9,7% lên 0,01283 mà funding OKX vẫn âm?\n\nVol 24h 4,701 triệu bằng 21,4% vốn hoá, biên ngày 0,01166-0,01334, 7 ngày +14,65% nhưng 30 ngày vẫn -11,31%, chưa rõ tin dắt.\n\nMình không short đuổi khi funding OKX -0,0215%, OI OKX 0,489 triệu, chỉ canh long hồi 0,0122-0,0124 giữ được; mất 0,0119 kèm vol mình bỏ.\n\nLưu hành 1,712 tỷ bằng tổng cung, FDV 21,969 triệu, ae cược short bị squeeze qua 0,01334 hay đây là đỉnh xả?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/flow-oi-20261225-1042.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T03:43:12Z",
       "status": "pending"
     }
   ]
