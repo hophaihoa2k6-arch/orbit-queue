@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "init-funding-20261225-1655",
-      "text": "Funding OKX âm -0,631% mỗi giờ mà $INIT vẫn +5,6% lên 0,2609, short trả phí cực đắt để gồng ae.\n\nOI phái sinh 95,41 triệu gấp 1,65 lần vốn hoá 57,84 triệu, vol 24h 7,74 triệu; hợp đồng OKX 0,2513 thấp hơn spot 3,7%, OI OKX 5,34 triệu.\n\nMình không short đuổi lúc funding âm sâu, chỉ canh long hồi 0,248-0,252 giữ được mới vào, short cover là giật nhanh; thủng 0,242 mình bỏ.\n\nLưu hành 221,68/1.000 triệu, FDV 260,89 triệu gấp 4,5 lần vốn hoá, ae long ăn funding hay đứng ngoài chờ hết lệch?",
-      "orbit_text": "Funding OKX âm -0,631% mỗi giờ mà $INIT vẫn +5,6% lên 0,2609, short trả phí cực đắt để gồng ae.\n\nOI phái sinh 95,41 triệu gấp 1,65 lần vốn hoá 57,84 triệu, vol 24h 7,74 triệu; hợp đồng OKX 0,2513 thấp hơn spot 3,7%, OI OKX 5,34 triệu.\n\nMình không short đuổi lúc funding âm sâu, chỉ canh long hồi 0,248-0,252 giữ được mới vào, short cover là giật nhanh; thủng 0,242 mình bỏ.\n\nLưu hành 221,68/1.000 triệu, FDV 260,89 triệu gấp 4,5 lần vốn hoá, ae long ăn funding hay đứng ngoài chờ hết lệch?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/init-funding-20261225-1655.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T09:55:40Z",
-      "status": "pending"
-    },
-    {
       "id": "slx-tvl-20261225-1718",
       "text": "TVL 185,16 triệu gấp 14,1 lần vốn hoá 13,14 triệu mà $SLX +10,9% lên 0,02385, token bị định giá quá rẻ hả ae?\n\nVol 24h 4,781 triệu bằng 36,4% vốn hoá, OI phái sinh 4,687 triệu bằng 35,7%; 30 ngày vẫn -28,53%, cách đỉnh cũ -96,38%.\n\nMình chưa long đuổi sát đỉnh 0,02396, chờ hồi 0,0232-0,0235 giữ được mới canh long vì funding OKX +0,0025%, OI 0,88 triệu; thủng 0,0228 mình bỏ.\n\nLưu hành 550,78/1.000 triệu, FDV 23,85 triệu gấp 1,8 lần vốn hoá, ae long vì TVL dày hay short vì giá chạy xa?",
       "orbit_text": "TVL 185,16 triệu gấp 14,1 lần vốn hoá 13,14 triệu mà $SLX +10,9% lên 0,02385, token bị định giá quá rẻ hả ae?\n\nVol 24h 4,781 triệu bằng 36,4% vốn hoá, OI phái sinh 4,687 triệu bằng 35,7%; 30 ngày vẫn -28,53%, cách đỉnh cũ -96,38%.\n\nMình chưa long đuổi sát đỉnh 0,02396, chờ hồi 0,0232-0,0235 giữ được mới canh long vì funding OKX +0,0025%, OI 0,88 triệu; thủng 0,0228 mình bỏ.\n\nLưu hành 550,78/1.000 triệu, FDV 23,85 triệu gấp 1,8 lần vốn hoá, ae long vì TVL dày hay short vì giá chạy xa?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zil-dump-20261225-1846.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T11:47:05Z",
+      "status": "pending"
+    },
+    {
+      "id": "bat-funding-20261225-1918",
+      "text": "Funding OKX âm sâu -0,0810% mà $BAT vẫn +11,2% lên 0,07048, short đang trả tiền khá đau ae ạ.\n\nVol 24h 28,91 triệu đô bằng 27,4% vốn hoá 105,43 triệu, lưu hành 1,496 tỷ token gần như đã ra hết.\n\nMình không short chặn đỉnh 0,07253 vì OI OKX chỉ 1,12 triệu quá mỏng so vol, chờ hồi 0,0675-0,0685 giữ được mới long ngắn; mất 0,066 mình bỏ.\n\n7 ngày +14,47% nhưng 30 ngày vẫn -4,59%, cú này mà quét qua 0,07253 thì short còn bị ép thêm một nhịp nữa!",
+      "orbit_text": "Funding OKX âm sâu -0,0810% mà $BAT vẫn +11,2% lên 0,07048, short đang trả tiền khá đau ae ạ.\n\nVol 24h 28,91 triệu đô bằng 27,4% vốn hoá 105,43 triệu, lưu hành 1,496 tỷ token gần như đã ra hết.\n\nMình không short chặn đỉnh 0,07253 vì OI OKX chỉ 1,12 triệu quá mỏng so vol, chờ hồi 0,0675-0,0685 giữ được mới long ngắn; mất 0,066 mình bỏ.\n\n7 ngày +14,47% nhưng 30 ngày vẫn -4,59%, cú này mà quét qua 0,07253 thì short còn bị ép thêm một nhịp nữa!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/bat-funding-20261225-1918.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T12:18:30Z",
       "status": "pending"
     }
   ]
