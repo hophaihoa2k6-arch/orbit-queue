@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dna-oi-20261225-1232",
-      "text": "OI phái sinh 19,03 triệu đô lớn hơn vốn hoá 16,63 triệu, $DNA lại rơi 10,5% về 0,1279 ae?\n\nVol 24h 9,95 triệu bằng gần 60% vốn hoá, FDV 127,95 triệu gấp 7,7 lần; giá từ 0,143 tụt xuống đáy 0,1263, 7 ngày cũng -9,07%, chưa rõ tin xấu nào ép mạnh vậy.\n\nMình chưa bắt đáy, funding OKX vẫn +0,005% và OI OKX 0,71 triệu, long còn trả phí; chỉ canh khi lấy lại 0,132, thủng 0,1257 mình đứng ngoài.\n\nLưu hành 130/1.000 triệu, từ đỉnh 0,318 còn -59,8%, ae thấy đây là rũ long hay bắt đầu xả tiếp?",
-      "orbit_text": "OI phái sinh 19,03 triệu đô lớn hơn vốn hoá 16,63 triệu, $DNA lại rơi 10,5% về 0,1279 ae?\n\nVol 24h 9,95 triệu bằng gần 60% vốn hoá, FDV 127,95 triệu gấp 7,7 lần; giá từ 0,143 tụt xuống đáy 0,1263, 7 ngày cũng -9,07%, chưa rõ tin xấu nào ép mạnh vậy.\n\nMình chưa bắt đáy, funding OKX vẫn +0,005% và OI OKX 0,71 triệu, long còn trả phí; chỉ canh khi lấy lại 0,132, thủng 0,1257 mình đứng ngoài.\n\nLưu hành 130/1.000 triệu, từ đỉnh 0,318 còn -59,8%, ae thấy đây là rũ long hay bắt đầu xả tiếp?",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/dna-oi-20261225-1232.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T05:32:56Z",
-      "status": "pending"
-    },
-    {
       "id": "chip-tvl-20261225-1302",
       "text": "TVL 61,69 triệu đô cao hơn cả vốn hoá 37,88 triệu, vậy mà $CHIP vẫn chỉ +8,2% lên 0,01894!\n\nVol 24h 13,05 triệu bằng 34,4% vốn hoá, OI phái sinh 15,50 triệu; chưa rõ tin riêng kéo, đỉnh ngày 0,01986 đã bị xả xuống, 7 ngày mới +8,18%.\n\nMình nghiêng long hồi chứ không đuổi đỉnh, funding OKX +0,0090%, OI OKX 0,98 triệu; giữ được 0,0185 mới canh, thủng 0,0180 kèm vol mình bỏ.\n\nLưu hành mới 2/10 tỷ, FDV 189,39 triệu gấp 5 lần vốn hoá, ae đừng nhìn TVL mà quên đống cung chưa ra!",
       "orbit_text": "TVL 61,69 triệu đô cao hơn cả vốn hoá 37,88 triệu, vậy mà $CHIP vẫn chỉ +8,2% lên 0,01894!\n\nVol 24h 13,05 triệu bằng 34,4% vốn hoá, OI phái sinh 15,50 triệu; chưa rõ tin riêng kéo, đỉnh ngày 0,01986 đã bị xả xuống, 7 ngày mới +8,18%.\n\nMình nghiêng long hồi chứ không đuổi đỉnh, funding OKX +0,0090%, OI OKX 0,98 triệu; giữ được 0,0185 mới canh, thủng 0,0180 kèm vol mình bỏ.\n\nLưu hành mới 2/10 tỷ, FDV 189,39 triệu gấp 5 lần vốn hoá, ae đừng nhìn TVL mà quên đống cung chưa ra!",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/core-thinmcap-20261225-1417.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T07:17:38.761071Z",
+      "status": "pending"
+    },
+    {
+      "id": "zec-shortliq-20261225-1442",
+      "text": "Short bị thanh lý 14,17 triệu đô trong 24h, chiếm 76% tổng 18,48 triệu, $ZEC chọc 820,91 rồi lùi quanh 805 ae!\n\nVol 24h 1,117 tỷ bằng 8,05% vốn hoá 13,874 tỷ, 7 ngày +25,6%; quỹ ETF hút thêm 20,5 triệu hôm 23/12, đỉnh ngày chưa qua được.\n\nMình không đuổi long sát 820, canh hồi 785-795 giữ được mới long ngắn vì funding OKX +0,01%, OI OKX 154,3 triệu; mất 770 mình bỏ.\n\nLưu hành 17,101/21 triệu, OI phái sinh 2,117 tỷ, short lại quanh đỉnh này dễ bị ép tiếp lắm ae!",
+      "orbit_text": "Short bị thanh lý 14,17 triệu đô trong 24h, chiếm 76% tổng 18,48 triệu, $ZEC chọc 820,91 rồi lùi quanh 805 ae!\n\nVol 24h 1,117 tỷ bằng 8,05% vốn hoá 13,874 tỷ, 7 ngày +25,6%; quỹ ETF hút thêm 20,5 triệu hôm 23/12, đỉnh ngày chưa qua được.\n\nMình không đuổi long sát 820, canh hồi 785-795 giữ được mới long ngắn vì funding OKX +0,01%, OI OKX 154,3 triệu; mất 770 mình bỏ.\n\nLưu hành 17,101/21 triệu, OI phái sinh 2,117 tỷ, short lại quanh đỉnh này dễ bị ép tiếp lắm ae!",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/zec-shortliq-20261225-1442.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T07:42:43Z",
       "status": "pending"
     }
   ]
