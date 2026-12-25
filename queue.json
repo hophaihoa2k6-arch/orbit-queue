@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "pnut-migration-20261225-1747",
-      "text": "Đổi mạng xong $PNUT bay +60,8% lên 0,01421 mà 30 ngày vẫn -45,7%, cú hồi dữ ae!\n\nVol 24h 11,03 triệu đô bằng 77,6% vốn hoá 14,21 triệu, biên 0,007738-0,01532; nạp rút OKX mở lại từ 23/12 sau đổi mạng 1:1, vài nơi khác lại hẹn gỡ niêm yết.\n\nMình chưa long đuổi sát đỉnh vì thanh khoản meme mỏng, giá lệch các nơi còn lớn; chờ hồi 0,0120-0,0125 giữ được mới xét, thủng 0,0115 kèm vol mình bỏ.\n\nLưu hành đủ 1/1 tỷ, cách đỉnh cũ -99,4%, ae giữ spot canh phá 0,01532 đừng fomo đuổi đỉnh nhé!",
-      "orbit_text": "Đổi mạng xong $PNUT bay +60,8% lên 0,01421 mà 30 ngày vẫn -45,7%, cú hồi dữ ae!\n\nVol 24h 11,03 triệu đô bằng 77,6% vốn hoá 14,21 triệu, biên 0,007738-0,01532; nạp rút OKX mở lại từ 23/12 sau đổi mạng 1:1, vài nơi khác lại hẹn gỡ niêm yết.\n\nMình chưa long đuổi sát đỉnh vì thanh khoản meme mỏng, giá lệch các nơi còn lớn; chờ hồi 0,0120-0,0125 giữ được mới xét, thủng 0,0115 kèm vol mình bỏ.\n\nLưu hành đủ 1/1 tỷ, cách đỉnh cũ -99,4%, ae giữ spot canh phá 0,01532 đừng fomo đuổi đỉnh nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/pnut-migration-20261225-1747.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T10:47:32Z",
-      "status": "pending"
-    },
-    {
       "id": "morpho-tvl-20261225-1816",
       "text": "TVL 9,05 tỷ gấp gần 8 lần vốn hoá mà $MORPHO mới +7,4% lên 1,60, sát đỉnh ngày 1,62 ae.\n\nVol 24h 18,73 triệu đô chỉ bằng 1,6% vốn hoá 1,14 tỷ, FDV 1,60 tỷ; lưu hành 710,26/1.000 triệu, cơ chế chia tối đa 25% lãi vay cho token vẫn chưa bật.\n\nMình chờ long hồi 1,54-1,56 thay vì đuổi 1,60 vì funding OKX +0,004%, OI 2,59 triệu quá mỏng so vốn hoá; mất 1,49 mình bỏ.\n\nCách đỉnh cũ 4,17 vẫn -61,7%, ae thấy TVL 9 tỷ là đệm thật hay token chưa ăn được dòng phí thì vẫn chỉ là kỳ vọng?",
       "orbit_text": "TVL 9,05 tỷ gấp gần 8 lần vốn hoá mà $MORPHO mới +7,4% lên 1,60, sát đỉnh ngày 1,62 ae.\n\nVol 24h 18,73 triệu đô chỉ bằng 1,6% vốn hoá 1,14 tỷ, FDV 1,60 tỷ; lưu hành 710,26/1.000 triệu, cơ chế chia tối đa 25% lãi vay cho token vẫn chưa bật.\n\nMình chờ long hồi 1,54-1,56 thay vì đuổi 1,60 vì funding OKX +0,004%, OI 2,59 triệu quá mỏng so vốn hoá; mất 1,49 mình bỏ.\n\nCách đỉnh cũ 4,17 vẫn -61,7%, ae thấy TVL 9 tỷ là đệm thật hay token chưa ăn được dòng phí thì vẫn chỉ là kỳ vọng?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/egld-oi-20261225-1942.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T12:42:06Z",
+      "status": "pending"
+    },
+    {
+      "id": "night-funding-20261225-1955",
+      "text": "Funding OKX âm -0,014% mà $NIGHT vẫn +6,2% lên 0,03893 sát đỉnh 0,03947, short đang trả tiền cản tàu à?\n\nVol 24h 14,483 triệu chỉ bằng 2,24% vốn hoá 646,602 triệu, OI phái sinh 17,962 triệu; 7 ngày +14,9% còn 30 ngày -17,12%, chưa rõ tin kéo riêng.\n\nMình không short đuổi khi OI OKX mới 2,89 triệu, canh long hồi 0,0378-0,0382 giữ được; mất 0,0372 kèm vol mình bỏ, phá 0,03947 mới tính squeeze tiếp.\n\nLưu hành 16,607 tỷ/24 tỷ, FDV 934,429 triệu, vol mỏng thế này đừng short mù sát đỉnh nhé!",
+      "orbit_text": "Funding OKX âm -0,014% mà $NIGHT vẫn +6,2% lên 0,03893 sát đỉnh 0,03947, short đang trả tiền cản tàu à?\n\nVol 24h 14,483 triệu chỉ bằng 2,24% vốn hoá 646,602 triệu, OI phái sinh 17,962 triệu; 7 ngày +14,9% còn 30 ngày -17,12%, chưa rõ tin kéo riêng.\n\nMình không short đuổi khi OI OKX mới 2,89 triệu, canh long hồi 0,0378-0,0382 giữ được; mất 0,0372 kèm vol mình bỏ, phá 0,03947 mới tính squeeze tiếp.\n\nLưu hành 16,607 tỷ/24 tỷ, FDV 934,429 triệu, vol mỏng thế này đừng short mù sát đỉnh nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/night-funding-20261225-1955.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T12:55:30Z",
       "status": "pending"
     }
   ]
