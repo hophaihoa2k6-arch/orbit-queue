@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "celo-funding-20261225-1023",
-      "text": "Funding OKX âm -0,040% mà $CELO vẫn +8,34% lên 0,05209, short trả phí thế này có bị ép tiếp không ae?\n\nVol 24h 11,51 triệu đô tăng 351,9%, bằng 35,98% vốn hoá 31,85 triệu; nạp/rút một sàn Hàn khóa tạm từ 0h nay vì nâng cấp mạng, giá chọc 0,05596 rồi lùi.\n\nMình không đuổi long sát đỉnh, canh hồi 0,0505-0,0512 giữ được mới xét vì OI OKX chỉ 0,39 triệu; mất 0,0495 kèm vol mình bỏ.\n\nLưu hành 611,52/1.000 triệu, FDV 52,09 triệu, short đông mà vol nổ thế này dễ bị squeeze qua 0,056 lắm ae!",
-      "orbit_text": "Funding OKX âm -0,040% mà $CELO vẫn +8,34% lên 0,05209, short trả phí thế này có bị ép tiếp không ae?\n\nVol 24h 11,51 triệu đô tăng 351,9%, bằng 35,98% vốn hoá 31,85 triệu; nạp/rút một sàn Hàn khóa tạm từ 0h nay vì nâng cấp mạng, giá chọc 0,05596 rồi lùi.\n\nMình không đuổi long sát đỉnh, canh hồi 0,0505-0,0512 giữ được mới xét vì OI OKX chỉ 0,39 triệu; mất 0,0495 kèm vol mình bỏ.\n\nLưu hành 611,52/1.000 triệu, FDV 52,09 triệu, short đông mà vol nổ thế này dễ bị squeeze qua 0,056 lắm ae!",
-      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/celo-funding-20261225-1023.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T03:23:41Z",
-      "status": "pending"
-    },
-    {
       "id": "flow-oi-20261225-1042",
       "text": "OI phái sinh $FLOW 10,001 triệu bằng 45,5% vốn hoá 21,969 triệu, giá +9,7% lên 0,01283 mà funding OKX vẫn âm?\n\nVol 24h 4,701 triệu bằng 21,4% vốn hoá, biên ngày 0,01166-0,01334, 7 ngày +14,65% nhưng 30 ngày vẫn -11,31%, chưa rõ tin dắt.\n\nMình không short đuổi khi funding OKX -0,0215%, OI OKX 0,489 triệu, chỉ canh long hồi 0,0122-0,0124 giữ được; mất 0,0119 kèm vol mình bỏ.\n\nLưu hành 1,712 tỷ bằng tổng cung, FDV 21,969 triệu, ae cược short bị squeeze qua 0,01334 hay đây là đỉnh xả?",
       "orbit_text": "OI phái sinh $FLOW 10,001 triệu bằng 45,5% vốn hoá 21,969 triệu, giá +9,7% lên 0,01283 mà funding OKX vẫn âm?\n\nVol 24h 4,701 triệu bằng 21,4% vốn hoá, biên ngày 0,01166-0,01334, 7 ngày +14,65% nhưng 30 ngày vẫn -11,31%, chưa rõ tin dắt.\n\nMình không short đuổi khi funding OKX -0,0215%, OI OKX 0,489 triệu, chỉ canh long hồi 0,0122-0,0124 giữ được; mất 0,0119 kèm vol mình bỏ.\n\nLưu hành 1,712 tỷ bằng tổng cung, FDV 21,969 triệu, ae cược short bị squeeze qua 0,01334 hay đây là đỉnh xả?",
@@ -43,6 +34,15 @@
       "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/dgai-fdv-20261225-1205.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T05:02:23Z",
+      "status": "pending"
+    },
+    {
+      "id": "dna-oi-20261225-1232",
+      "text": "OI phái sinh 19,03 triệu đô lớn hơn vốn hoá 16,63 triệu, $DNA lại rơi 10,5% về 0,1279 ae?\n\nVol 24h 9,95 triệu bằng gần 60% vốn hoá, FDV 127,95 triệu gấp 7,7 lần; giá từ 0,143 tụt xuống đáy 0,1263, 7 ngày cũng -9,07%, chưa rõ tin xấu nào ép mạnh vậy.\n\nMình chưa bắt đáy, funding OKX vẫn +0,005% và OI OKX 0,71 triệu, long còn trả phí; chỉ canh khi lấy lại 0,132, thủng 0,1257 mình đứng ngoài.\n\nLưu hành 130/1.000 triệu, từ đỉnh 0,318 còn -59,8%, ae thấy đây là rũ long hay bắt đầu xả tiếp?",
+      "orbit_text": "OI phái sinh 19,03 triệu đô lớn hơn vốn hoá 16,63 triệu, $DNA lại rơi 10,5% về 0,1279 ae?\n\nVol 24h 9,95 triệu bằng gần 60% vốn hoá, FDV 127,95 triệu gấp 7,7 lần; giá từ 0,143 tụt xuống đáy 0,1263, 7 ngày cũng -9,07%, chưa rõ tin xấu nào ép mạnh vậy.\n\nMình chưa bắt đáy, funding OKX vẫn +0,005% và OI OKX 0,71 triệu, long còn trả phí; chỉ canh khi lấy lại 0,132, thủng 0,1257 mình đứng ngoài.\n\nLưu hành 130/1.000 triệu, từ đỉnh 0,318 còn -59,8%, ae thấy đây là rũ long hay bắt đầu xả tiếp?",
+      "image_url": "https://raw.githubusercontent.com/hophaihoa2k6-arch/orbit-queue/main/images/dna-oi-20261225-1232.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T05:32:56Z",
       "status": "pending"
     }
   ]
