@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jto-tvl-20261225-1513",
-      "text": "TVL 602,76 triệu đô gấp 6,2 lần vốn hoá 97,15 triệu mà $JTO mới +11,9% lên 0,1759 sát đỉnh 0,1766 ae.\n\nVol 24h 13,85 triệu bằng 14,26% vốn hoá, OI phái sinh 24,32 triệu; 7 ngày +16,32% nên xu hướng ngắn vẫn nghiêng lên.\n\nMình không đuổi long sát đỉnh, canh hồi 0,168-0,170 giữ được mới long ngắn vì funding OKX +0,005%, OI OKX 1,47 triệu; mất 0,165 mình bỏ.\n\nLưu hành 552,3 triệu, FDV 175,89 triệu, holders 89,67k ví, ae cược phá đỉnh kéo tiếp hay long đuổi sát đỉnh dễ bị xả ngược?",
-      "orbit_text": "TVL 602,76 triệu đô gấp 6,2 lần vốn hoá 97,15 triệu mà $JTO mới +11,9% lên 0,1759 sát đỉnh 0,1766 ae.\n\nVol 24h 13,85 triệu bằng 14,26% vốn hoá, OI phái sinh 24,32 triệu; 7 ngày +16,32% nên xu hướng ngắn vẫn nghiêng lên.\n\nMình không đuổi long sát đỉnh, canh hồi 0,168-0,170 giữ được mới long ngắn vì funding OKX +0,005%, OI OKX 1,47 triệu; mất 0,165 mình bỏ.\n\nLưu hành 552,3 triệu, FDV 175,89 triệu, holders 89,67k ví, ae cược phá đỉnh kéo tiếp hay long đuổi sát đỉnh dễ bị xả ngược?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/jto-tvl-20261225-1513.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-25T08:14:04Z",
-      "status": "pending"
-    },
-    {
       "id": "ake-oi-20261225-1622",
       "text": "OI phái sinh 23,20 triệu gấp 2,5 lần vốn hoá 9,22 triệu mà $AKE hồi +8,3% lên 0,0004046 ae.\n\nVol 24h 6,17 triệu bằng 67% vốn hoá, thanh khoản chỉ 3,22%; 7 ngày -31,67% nên là hồi trong xu hướng giảm, chưa đảo chiều.\n\nMình không đuổi long sát đỉnh 0,0004161, canh hồi 0,000390-0,000395 giữ được mới long, funding OKX +0,0085%, OI OKX 1,63 triệu; mất 0,000385 mình bỏ.\n\nLưu hành 22,80/100 tỷ, FDV 40,46 triệu gấp 4,4 lần vốn hoá, holders 46,93k ví, mỏng vậy long đuổi dễ bị quét hai đầu ae ạ!",
       "orbit_text": "OI phái sinh 23,20 triệu gấp 2,5 lần vốn hoá 9,22 triệu mà $AKE hồi +8,3% lên 0,0004046 ae.\n\nVol 24h 6,17 triệu bằng 67% vốn hoá, thanh khoản chỉ 3,22%; 7 ngày -31,67% nên là hồi trong xu hướng giảm, chưa đảo chiều.\n\nMình không đuổi long sát đỉnh 0,0004161, canh hồi 0,000390-0,000395 giữ được mới long, funding OKX +0,0085%, OI OKX 1,63 triệu; mất 0,000385 mình bỏ.\n\nLưu hành 22,80/100 tỷ, FDV 40,46 triệu gấp 4,4 lần vốn hoá, holders 46,93k ví, mỏng vậy long đuổi dễ bị quét hai đầu ae ạ!",
@@ -25,6 +16,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/init-funding-20261225-1655.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-25T09:55:40Z",
+      "status": "pending"
+    },
+    {
+      "id": "slx-tvl-20261225-1718",
+      "text": "TVL 185,16 triệu gấp 14,1 lần vốn hoá 13,14 triệu mà $SLX +10,9% lên 0,02385, token bị định giá quá rẻ hả ae?\n\nVol 24h 4,781 triệu bằng 36,4% vốn hoá, OI phái sinh 4,687 triệu bằng 35,7%; 30 ngày vẫn -28,53%, cách đỉnh cũ -96,38%.\n\nMình chưa long đuổi sát đỉnh 0,02396, chờ hồi 0,0232-0,0235 giữ được mới canh long vì funding OKX +0,0025%, OI 0,88 triệu; thủng 0,0228 mình bỏ.\n\nLưu hành 550,78/1.000 triệu, FDV 23,85 triệu gấp 1,8 lần vốn hoá, ae long vì TVL dày hay short vì giá chạy xa?",
+      "orbit_text": "TVL 185,16 triệu gấp 14,1 lần vốn hoá 13,14 triệu mà $SLX +10,9% lên 0,02385, token bị định giá quá rẻ hả ae?\n\nVol 24h 4,781 triệu bằng 36,4% vốn hoá, OI phái sinh 4,687 triệu bằng 35,7%; 30 ngày vẫn -28,53%, cách đỉnh cũ -96,38%.\n\nMình chưa long đuổi sát đỉnh 0,02396, chờ hồi 0,0232-0,0235 giữ được mới canh long vì funding OKX +0,0025%, OI 0,88 triệu; thủng 0,0228 mình bỏ.\n\nLưu hành 550,78/1.000 triệu, FDV 23,85 triệu gấp 1,8 lần vốn hoá, ae long vì TVL dày hay short vì giá chạy xa?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/slx-tvl-20261225-1718.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-25T10:18:39Z",
       "status": "pending"
     }
   ]
