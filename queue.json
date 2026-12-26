@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "edge-thinvol-20261226-1038",
-      "text": "Giá +9,15% lên 0,2307 mà vol 24h giảm 22,49% còn 1,68 triệu đô, $EDGE kéo kiểu này ae thấy mỏng không?\n\nVol chỉ bằng 2,08% vốn hoá 80,77 triệu, thanh khoản/vốn hoá 0,96%, FDV 228,48 triệu; 7 ngày +18,5%, 30 ngày vẫn -13,6%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh 0,2357, funding OKX +0,005%, OI OKX 1,62 triệu chưa nóng; hồi giữ 0,224-0,226 mới long ngắn, thủng 0,218 mình bỏ.\n\nLưu hành 350 triệu/1 tỷ, holder 16,53 nghìn, ae chờ phá 0,236 mới đuổi hay canh short khi vol teo vậy?",
-      "orbit_text": "Giá +9,15% lên 0,2307 mà vol 24h giảm 22,49% còn 1,68 triệu đô, $EDGE kéo kiểu này ae thấy mỏng không?\n\nVol chỉ bằng 2,08% vốn hoá 80,77 triệu, thanh khoản/vốn hoá 0,96%, FDV 228,48 triệu; 7 ngày +18,5%, 30 ngày vẫn -13,6%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh 0,2357, funding OKX +0,005%, OI OKX 1,62 triệu chưa nóng; hồi giữ 0,224-0,226 mới long ngắn, thủng 0,218 mình bỏ.\n\nLưu hành 350 triệu/1 tỷ, holder 16,53 nghìn, ae chờ phá 0,236 mới đuổi hay canh short khi vol teo vậy?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/edge-thinvol-20261226-1038.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-26T03:40:11Z",
-      "status": "pending"
-    },
-    {
       "id": "cc-holders-20261226-1058",
       "text": "Holder chỉ 650 mà vốn hoá $CC đã 3,65 tỷ đô, giá +7,94% lên 0,09045, ae thấy lạ không?\n\nVol 24h 27,75 triệu tăng 110,1%, vẫn chỉ bằng 0,7588% vốn hoá; 7 ngày +16,3%, 30 ngày +15,3%, chưa rõ tin riêng, đỉnh ngày OKX 0,09266 rồi lùi.\n\nMình chưa đuổi long sát đỉnh, funding OKX -0,002% gần như phẳng, OI OKX 2,73 triệu quá nhỏ so vốn hoá; hồi giữ 0,0875-0,0885 mới xét, mất 0,0855 mình bỏ.\n\nLưu hành 40,28 tỷ bằng tổng cung, FDV cũng 3,65 tỷ, vol mỏng thế này phá 0,0927 dễ chạy thêm lắm ae!",
       "orbit_text": "Holder chỉ 650 mà vốn hoá $CC đã 3,65 tỷ đô, giá +7,94% lên 0,09045, ae thấy lạ không?\n\nVol 24h 27,75 triệu tăng 110,1%, vẫn chỉ bằng 0,7588% vốn hoá; 7 ngày +16,3%, 30 ngày +15,3%, chưa rõ tin riêng, đỉnh ngày OKX 0,09266 rồi lùi.\n\nMình chưa đuổi long sát đỉnh, funding OKX -0,002% gần như phẳng, OI OKX 2,73 triệu quá nhỏ so vốn hoá; hồi giữ 0,0875-0,0885 mới xét, mất 0,0855 mình bỏ.\n\nLưu hành 40,28 tỷ bằng tổng cung, FDV cũng 3,65 tỷ, vol mỏng thế này phá 0,0927 dễ chạy thêm lắm ae!",
@@ -52,6 +43,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/xdp-fdv-20261226-1233.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T05:33:45Z",
+      "status": "pending"
+    },
+    {
+      "id": "kgen-unlock-20261226-1252",
+      "text": "Funding OKX +0,062% mà $KGEN mới +6,3% lên 0,06179, long trả phí hơi gắt ae?\n\nVol 24h 2,46 triệu bằng 15% vốn hoá 16,41 triệu, OI phái sinh 5,88 triệu; tháng 1/2027 còn mở khoá ít nhất 19 triệu token, khoảng 6,87% lưu hành.\n\nMình chờ short quanh 0,0635-0,064 nếu đà yếu đi, OI OKX chỉ 0,16 triệu nên thanh khoản mỏng; đóng nến trên 0,0653 mình bỏ ý short.\n\nLưu hành 265,66/978 triệu, FDV 60,43 triệu gấp 3,7 lần vốn hoá, từ đỉnh 0,6499 còn -90,5%, ae thấy gom trước mở khoá hay bẫy long?",
+      "orbit_text": "Funding OKX +0,062% mà $KGEN mới +6,3% lên 0,06179, long trả phí hơi gắt ae?\n\nVol 24h 2,46 triệu bằng 15% vốn hoá 16,41 triệu, OI phái sinh 5,88 triệu; tháng 1/2027 còn mở khoá ít nhất 19 triệu token, khoảng 6,87% lưu hành.\n\nMình chờ short quanh 0,0635-0,064 nếu đà yếu đi, OI OKX chỉ 0,16 triệu nên thanh khoản mỏng; đóng nến trên 0,0653 mình bỏ ý short.\n\nLưu hành 265,66/978 triệu, FDV 60,43 triệu gấp 3,7 lần vốn hoá, từ đỉnh 0,6499 còn -90,5%, ae thấy gom trước mở khoá hay bẫy long?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/kgen-unlock-20261226-1252.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T05:53:43Z",
       "status": "pending"
     }
   ]
