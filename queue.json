@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "fogo-thinmcap-20261226-1144",
-      "text": "Vốn hoá chỉ 8,006 triệu đô mà $FOGO +6,7% lên 0,001416, vol 24h 2,356 triệu bằng 29,4% vốn hoá, kéo vậy bền không ae?\n\nFDV 13,989 triệu, 7 ngày +16,0% nhưng 30 ngày vẫn -7,6%, chưa rõ tin riêng; biên ngày 0,001288-0,00143, giá sát đỉnh ngày.\n\nMình chưa long đuổi vì funding OKX +0,005%, OI OKX 0,483 triệu còn nhỏ; hồi 0,00136-0,00138 giữ được mới xét, mất 0,00133 kèm vol mình bỏ.\n\nLưu hành 5,654/9,88 tỷ, từ đỉnh 0,06255 vẫn -97,7%, vốn mỏng thế này đuổi long sát đỉnh dễ bị quét lắm ae!",
-      "orbit_text": "Vốn hoá chỉ 8,006 triệu đô mà $FOGO +6,7% lên 0,001416, vol 24h 2,356 triệu bằng 29,4% vốn hoá, kéo vậy bền không ae?\n\nFDV 13,989 triệu, 7 ngày +16,0% nhưng 30 ngày vẫn -7,6%, chưa rõ tin riêng; biên ngày 0,001288-0,00143, giá sát đỉnh ngày.\n\nMình chưa long đuổi vì funding OKX +0,005%, OI OKX 0,483 triệu còn nhỏ; hồi 0,00136-0,00138 giữ được mới xét, mất 0,00133 kèm vol mình bỏ.\n\nLưu hành 5,654/9,88 tỷ, từ đỉnh 0,06255 vẫn -97,7%, vốn mỏng thế này đuổi long sát đỉnh dễ bị quét lắm ae!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/fogo-thinmcap-20261226-1144.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-26T04:44:36Z",
-      "status": "pending"
-    },
-    {
       "id": "t-tvl-20261226-1214",
       "text": "TVL 136,91 triệu gấp 3,34 lần vốn hoá 40,96 triệu mà $T +7,8% lên 0,003671, ae thấy rẻ hay bẫy?\n\nVol 24h 9,76 triệu bằng 23,83% vốn hoá, OI phái sinh 3,23 triệu; 7 ngày +8,38%, 30 ngày vẫn -6,61%, chưa rõ tin riêng kéo nhịp này.\n\nMình nghiêng chờ mua/long ngắn khi hồi giữ 0,00355-0,00360, không đuổi sát đỉnh 0,00377; mất 0,00350 mình bỏ, đóng trên 0,00377 mới tính tiếp.\n\nCung lưu hành 11,155/11,155 tỷ ra hết, từ đỉnh 0,2269 vẫn -98,38%, ae cược TVL kéo giá hay vol này là sóng ngắn?",
       "orbit_text": "TVL 136,91 triệu gấp 3,34 lần vốn hoá 40,96 triệu mà $T +7,8% lên 0,003671, ae thấy rẻ hay bẫy?\n\nVol 24h 9,76 triệu bằng 23,83% vốn hoá, OI phái sinh 3,23 triệu; 7 ngày +8,38%, 30 ngày vẫn -6,61%, chưa rõ tin riêng kéo nhịp này.\n\nMình nghiêng chờ mua/long ngắn khi hồi giữ 0,00355-0,00360, không đuổi sát đỉnh 0,00377; mất 0,00350 mình bỏ, đóng trên 0,00377 mới tính tiếp.\n\nCung lưu hành 11,155/11,155 tỷ ra hết, từ đỉnh 0,2269 vẫn -98,38%, ae cược TVL kéo giá hay vol này là sóng ngắn?",
@@ -52,6 +43,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/yb-longliq-20261226-1343.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T06:43:58.562859Z",
+      "status": "pending"
+    },
+    {
+      "id": "2z-funding-20261226-1402",
+      "text": "Funding OKX âm -0,059% mà $2Z vẫn +6,6% lên 0,01427, short đang trả phí cản cây nến chưa chịu gãy.\n\nVol 24h 6,31 triệu tăng 144,19%, bằng 12,35% vốn hoá 49,56 triệu, biên 0,01311-0,01453; 7 ngày +4,81% còn 30 ngày -14,29%, chưa rõ tin riêng.\n\nMình nghiêng long hồi 0,0139-0,0140 giữ được vì OI OKX mới 0,449 triệu, thanh khoản chỉ 2,66% vốn hoá nên ép short dễ giật; mất 0,0137 kèm vol mình bỏ.\n\nLưu hành 3,47 tỷ/9,99 tỷ, FDV 142,79 triệu, đừng short mù khi funding âm sâu thế này nhé!",
+      "orbit_text": "Funding OKX âm -0,059% mà $2Z vẫn +6,6% lên 0,01427, short đang trả phí cản cây nến chưa chịu gãy.\n\nVol 24h 6,31 triệu tăng 144,19%, bằng 12,35% vốn hoá 49,56 triệu, biên 0,01311-0,01453; 7 ngày +4,81% còn 30 ngày -14,29%, chưa rõ tin riêng.\n\nMình nghiêng long hồi 0,0139-0,0140 giữ được vì OI OKX mới 0,449 triệu, thanh khoản chỉ 2,66% vốn hoá nên ép short dễ giật; mất 0,0137 kèm vol mình bỏ.\n\nLưu hành 3,47 tỷ/9,99 tỷ, FDV 142,79 triệu, đừng short mù khi funding âm sâu thế này nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/2z-funding-20261226-1402.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T07:02:47Z",
       "status": "pending"
     }
   ]
