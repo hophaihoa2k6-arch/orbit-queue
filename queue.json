@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ondo-unlock-20261226-1427",
-      "text": "Unlock 1,71 tỷ $ONDO 17-18/1 bằng hơn 35% lưu hành 4,869 tỷ, giá -5,1% về 0,1551 sát đáy 0,1545 ae.\n\nVol 24h 56,82 triệu bằng 7,5% vốn hoá 755,25 triệu, 7 ngày -30,8%; TVL 968,49 triệu cao hơn vốn hoá nhưng OI phái sinh 124,88 triệu vẫn đè giá.\n\nMình chưa bắt đáy, chỉ canh long ngắn nếu giữ 0,1545 và lấy lại 0,160 vì funding OKX -0,009%, OI OKX 7,53 triệu; mất 0,150 mình bỏ.\n\nFDV 1,551 tỷ gấp đôi vốn hoá, ae cược short đông bị ép ngược hay unlock còn kéo $ONDO thủng đáy nữa?",
-      "orbit_text": "Unlock 1,71 tỷ $ONDO 17-18/1 bằng hơn 35% lưu hành 4,869 tỷ, giá -5,1% về 0,1551 sát đáy 0,1545 ae.\n\nVol 24h 56,82 triệu bằng 7,5% vốn hoá 755,25 triệu, 7 ngày -30,8%; TVL 968,49 triệu cao hơn vốn hoá nhưng OI phái sinh 124,88 triệu vẫn đè giá.\n\nMình chưa bắt đáy, chỉ canh long ngắn nếu giữ 0,1545 và lấy lại 0,160 vì funding OKX -0,009%, OI OKX 7,53 triệu; mất 0,150 mình bỏ.\n\nFDV 1,551 tỷ gấp đôi vốn hoá, ae cược short đông bị ép ngược hay unlock còn kéo $ONDO thủng đáy nữa?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ondo-unlock-20261226-1427.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-26T07:27:53Z",
-      "status": "pending"
-    },
-    {
       "id": "h-unlock-20261226-1458",
       "text": "Mở khoá khoảng 266,5 triệu $H hôm 25/12, hôm nay giá rớt -10,56% về 0,00398, vốn hoá còn 9,77 triệu đô ae.\n\nVol 24h 2,34 triệu bằng 24% vốn hoá, 7 ngày -7,27%, 30 ngày -65,15%; lượng mở khoá bằng khoảng 10,9% lưu hành 2,449 tỷ nên áp lực cung chưa nhẹ.\n\nMình chưa bắt long vì funding OKX +0,005% phẳng, OI OKX 0,482 triệu mỏng; chỉ canh hồi nếu giữ 0,00383 và lấy lại 0,00413, mất đáy mình bỏ.\n\nFDV 39,90 triệu gấp 4,1 lần vốn hoá, bắt đáy kiểu này dễ dính thêm một nhịp xả nữa lắm!",
       "orbit_text": "Mở khoá khoảng 266,5 triệu $H hôm 25/12, hôm nay giá rớt -10,56% về 0,00398, vốn hoá còn 9,77 triệu đô ae.\n\nVol 24h 2,34 triệu bằng 24% vốn hoá, 7 ngày -7,27%, 30 ngày -65,15%; lượng mở khoá bằng khoảng 10,9% lưu hành 2,449 tỷ nên áp lực cung chưa nhẹ.\n\nMình chưa bắt long vì funding OKX +0,005% phẳng, OI OKX 0,482 triệu mỏng; chỉ canh hồi nếu giữ 0,00383 và lấy lại 0,00413, mất đáy mình bỏ.\n\nFDV 39,90 triệu gấp 4,1 lần vốn hoá, bắt đáy kiểu này dễ dính thêm một nhịp xả nữa lắm!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/xpl-oi-20261226-1602.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T09:02:56Z",
+      "status": "pending"
+    },
+    {
+      "id": "move-oi-20261226-1628",
+      "text": "OI phái sinh 88,40 triệu gấp 3,3 lần vốn hoá 26,90 triệu, $MOVE vẫn +46,4% lên 0,005401, kèo này không còn là pump thường ae.\n\nVol 24h 79 triệu gần gấp 3 vốn hoá, FDV 53,92 triệu, biên 0,003602-0,005817; chưa rõ tin riêng nào kéo nổi kiểu này.\n\nMình không short ngược khi funding OKX -0,894%, OI OKX 2,86 triệu, perp rẻ hơn spot 6%; long chờ hồi giữ 0,0050, thủng 0,0048 mình bỏ.\n\nLưu hành 4,99/10 tỷ, giá cách đỉnh cũ 1,45 tới -99,62%, short trả tiền đắt vậy mà vẫn chưa chịu buông!",
+      "orbit_text": "OI phái sinh 88,40 triệu gấp 3,3 lần vốn hoá 26,90 triệu, $MOVE vẫn +46,4% lên 0,005401, kèo này không còn là pump thường ae.\n\nVol 24h 79 triệu gần gấp 3 vốn hoá, FDV 53,92 triệu, biên 0,003602-0,005817; chưa rõ tin riêng nào kéo nổi kiểu này.\n\nMình không short ngược khi funding OKX -0,894%, OI OKX 2,86 triệu, perp rẻ hơn spot 6%; long chờ hồi giữ 0,0050, thủng 0,0048 mình bỏ.\n\nLưu hành 4,99/10 tỷ, giá cách đỉnh cũ 1,45 tới -99,62%, short trả tiền đắt vậy mà vẫn chưa chịu buông!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/move-oi-20261226-1628.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T09:29:03Z",
       "status": "pending"
     }
   ]
