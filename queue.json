@@ -26,6 +26,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T01:38:29Z",
       "status": "pending"
+    },
+    {
+      "id": "me-funding-20261226-0906",
+      "text": "Vol tăng 284,6% trong một ngày mà $ME mới +13,2% lên 0,03268, tiền vào đang bị ai hấp thụ vậy ae?\n\nVol 24h 13,91 triệu đô bằng 61,06% vốn hoá 22,52 triệu, FDV 32,68 triệu; biên spot trên OKX 0,02867-0,03426, chưa rõ tin riêng nào kéo.\n\nMình chưa short ngược vì funding OKX âm -0,238%, OI chỉ 0,40 triệu còn mỏng; long chờ hồi 0,0315 giữ được mới tính, thủng 0,0305 kèm vol mình bỏ.\n\nLưu hành 689,31/999,98 triệu, holders 150,8k, tháng -20,1%, ae cược squeeze qua 0,03426 hay xả về 0,0300?",
+      "orbit_text": "Vol tăng 284,6% trong một ngày mà $ME mới +13,2% lên 0,03268, tiền vào đang bị ai hấp thụ vậy ae?\n\nVol 24h 13,91 triệu đô bằng 61,06% vốn hoá 22,52 triệu, FDV 32,68 triệu; biên spot trên OKX 0,02867-0,03426, chưa rõ tin riêng nào kéo.\n\nMình chưa short ngược vì funding OKX âm -0,238%, OI chỉ 0,40 triệu còn mỏng; long chờ hồi 0,0315 giữ được mới tính, thủng 0,0305 kèm vol mình bỏ.\n\nLưu hành 689,31/999,98 triệu, holders 150,8k, tháng -20,1%, ae cược squeeze qua 0,03426 hay xả về 0,0300?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/me-funding-20261226-0906.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T02:08:21Z",
+      "status": "pending"
     }
   ]
 }
