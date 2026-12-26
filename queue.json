@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cc-holders-20261226-1058",
-      "text": "Holder chỉ 650 mà vốn hoá $CC đã 3,65 tỷ đô, giá +7,94% lên 0,09045, ae thấy lạ không?\n\nVol 24h 27,75 triệu tăng 110,1%, vẫn chỉ bằng 0,7588% vốn hoá; 7 ngày +16,3%, 30 ngày +15,3%, chưa rõ tin riêng, đỉnh ngày OKX 0,09266 rồi lùi.\n\nMình chưa đuổi long sát đỉnh, funding OKX -0,002% gần như phẳng, OI OKX 2,73 triệu quá nhỏ so vốn hoá; hồi giữ 0,0875-0,0885 mới xét, mất 0,0855 mình bỏ.\n\nLưu hành 40,28 tỷ bằng tổng cung, FDV cũng 3,65 tỷ, vol mỏng thế này phá 0,0927 dễ chạy thêm lắm ae!",
-      "orbit_text": "Holder chỉ 650 mà vốn hoá $CC đã 3,65 tỷ đô, giá +7,94% lên 0,09045, ae thấy lạ không?\n\nVol 24h 27,75 triệu tăng 110,1%, vẫn chỉ bằng 0,7588% vốn hoá; 7 ngày +16,3%, 30 ngày +15,3%, chưa rõ tin riêng, đỉnh ngày OKX 0,09266 rồi lùi.\n\nMình chưa đuổi long sát đỉnh, funding OKX -0,002% gần như phẳng, OI OKX 2,73 triệu quá nhỏ so vốn hoá; hồi giữ 0,0875-0,0885 mới xét, mất 0,0855 mình bỏ.\n\nLưu hành 40,28 tỷ bằng tổng cung, FDV cũng 3,65 tỷ, vol mỏng thế này phá 0,0927 dễ chạy thêm lắm ae!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/cc-holders-20261226-1058.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-26T03:58:42Z",
-      "status": "pending"
-    },
-    {
       "id": "magic-oi-20261226-1122",
       "text": "OI phái sinh 24,67 triệu bằng 92,8% vốn hoá 26,58 triệu, $MAGIC +5,6% lên 0,07836 mà funding OKX gần phẳng?\n\nVol 24h 7,25 triệu bằng 27,3% vốn hoá, FDV 27,25 triệu; 7 ngày +5,0%, 30 ngày +16,7%, chưa rõ tin riêng, biên 0,0737-0,0809.\n\nMình chưa short đuổi vì funding OKX +0,003%, OI OKX 1,31 triệu nhỏ hơn nhiều OI chung; canh long hồi 0,076-0,077 giữ được, mất 0,0745 mình bỏ.\n\nLưu hành 339,2/347,7 triệu, từ đỉnh 6,32 vẫn -98,8%, ae cược phá 0,0809 squeeze tiếp hay xả về 0,0745?",
       "orbit_text": "OI phái sinh 24,67 triệu bằng 92,8% vốn hoá 26,58 triệu, $MAGIC +5,6% lên 0,07836 mà funding OKX gần phẳng?\n\nVol 24h 7,25 triệu bằng 27,3% vốn hoá, FDV 27,25 triệu; 7 ngày +5,0%, 30 ngày +16,7%, chưa rõ tin riêng, biên 0,0737-0,0809.\n\nMình chưa short đuổi vì funding OKX +0,003%, OI OKX 1,31 triệu nhỏ hơn nhiều OI chung; canh long hồi 0,076-0,077 giữ được, mất 0,0745 mình bỏ.\n\nLưu hành 339,2/347,7 triệu, từ đỉnh 6,32 vẫn -98,8%, ae cược phá 0,0809 squeeze tiếp hay xả về 0,0745?",
@@ -52,6 +43,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/kgen-unlock-20261226-1252.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T05:53:43Z",
+      "status": "pending"
+    },
+    {
+      "id": "pons-dump-20261226-1318",
+      "text": "Rớt -8,78% về 0,1335 mà funding OKX vẫn dương +0,005%, $PONS long bắt đáy hơi vội!\n\nVol 24h 17,37 triệu bằng 19,72% vốn hoá 88,93 triệu, thanh khoản 8,67% vốn hoá; chưa rõ tin riêng kéo xuống, 7 ngày -9,59% dù 30 ngày còn +52%.\n\nMình nghiêng chờ short hồi 0,137-0,140 hơn long đuổi, OI OKX 3,57 triệu; lấy lại 0,140 mình bỏ short, thủng 0,1321 mới xác nhận xả tiếp.\n\nLưu hành 665,81 triệu, holders 106,86k ví, giá cách đỉnh lịch sử -86,2%, ae đừng thấy rẻ là lao vào bắt dao rơi nhé!",
+      "orbit_text": "Rớt -8,78% về 0,1335 mà funding OKX vẫn dương +0,005%, $PONS long bắt đáy hơi vội!\n\nVol 24h 17,37 triệu bằng 19,72% vốn hoá 88,93 triệu, thanh khoản 8,67% vốn hoá; chưa rõ tin riêng kéo xuống, 7 ngày -9,59% dù 30 ngày còn +52%.\n\nMình nghiêng chờ short hồi 0,137-0,140 hơn long đuổi, OI OKX 3,57 triệu; lấy lại 0,140 mình bỏ short, thủng 0,1321 mới xác nhận xả tiếp.\n\nLưu hành 665,81 triệu, holders 106,86k ví, giá cách đỉnh lịch sử -86,2%, ae đừng thấy rẻ là lao vào bắt dao rơi nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/pons-dump-20261226-1318.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T06:18:29Z",
       "status": "pending"
     }
   ]
