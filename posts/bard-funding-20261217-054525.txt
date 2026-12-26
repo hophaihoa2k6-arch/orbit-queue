@@ -1,7 +1,0 @@
-$BARD +18% mà short vẫn trả funding -0,35%/giờ cho long, ai nuôi ai đây ae?
-
-Binance ghi $BARD quanh 0,0807, +17,6% 24h, vol spot 10,8 triệu USDT, nhưng đã râu 0,1009 rồi tụt; OKX funding -0,35%/giờ, OI swap 1,22 triệu, swap 0,0788 thấp hơn spot.
-
-Mình không short đuổi lúc funding âm sâu, dễ bị squeeze tiếp, cũng không long khi râu 0,10 chưa lấy lại; mất 0,076 mình bỏ long, đóng trên 0,084 kèm vol mới tính lại.
-
-Ae long ăn funding chờ squeeze hay short vì râu 0,10 là đỉnh phân phối?
