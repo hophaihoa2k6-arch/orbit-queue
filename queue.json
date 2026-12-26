@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "pons-dump-20261226-1318",
-      "text": "Rớt -8,78% về 0,1335 mà funding OKX vẫn dương +0,005%, $PONS long bắt đáy hơi vội!\n\nVol 24h 17,37 triệu bằng 19,72% vốn hoá 88,93 triệu, thanh khoản 8,67% vốn hoá; chưa rõ tin riêng kéo xuống, 7 ngày -9,59% dù 30 ngày còn +52%.\n\nMình nghiêng chờ short hồi 0,137-0,140 hơn long đuổi, OI OKX 3,57 triệu; lấy lại 0,140 mình bỏ short, thủng 0,1321 mới xác nhận xả tiếp.\n\nLưu hành 665,81 triệu, holders 106,86k ví, giá cách đỉnh lịch sử -86,2%, ae đừng thấy rẻ là lao vào bắt dao rơi nhé!",
-      "orbit_text": "Rớt -8,78% về 0,1335 mà funding OKX vẫn dương +0,005%, $PONS long bắt đáy hơi vội!\n\nVol 24h 17,37 triệu bằng 19,72% vốn hoá 88,93 triệu, thanh khoản 8,67% vốn hoá; chưa rõ tin riêng kéo xuống, 7 ngày -9,59% dù 30 ngày còn +52%.\n\nMình nghiêng chờ short hồi 0,137-0,140 hơn long đuổi, OI OKX 3,57 triệu; lấy lại 0,140 mình bỏ short, thủng 0,1321 mới xác nhận xả tiếp.\n\nLưu hành 665,81 triệu, holders 106,86k ví, giá cách đỉnh lịch sử -86,2%, ae đừng thấy rẻ là lao vào bắt dao rơi nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/pons-dump-20261226-1318.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-26T06:18:29Z",
-      "status": "pending"
-    },
-    {
       "id": "yb-longliq-20261226-1343",
       "text": "Long cháy 9,2k đô, short cháy 0, mà $YB vẫn -8,81% xuống 0,04870 sau cú rơi từ 0,0537, ae bắt đáy sớm chưa?\n\nVol 24h 4,65 triệu đô bằng 38,52% vốn hoá 12,08 triệu, FDV 48,7 triệu; thanh khoản chỉ 1,58% vốn hoá, lưu hành 248,14/765,22 triệu.\n\nMình chưa long vội vì funding OKX -0,064%, OI 0,258 triệu, short đang trả phí nên dễ bị ép ngược; chờ giữ 0,0473-0,048 rồi tính, mất 0,0468 mình bỏ.\n\n7 ngày -20,56%, chưa rõ tin riêng, ae thấy đây là đáy ép short hay còn một nhịp quét nữa?",
       "orbit_text": "Long cháy 9,2k đô, short cháy 0, mà $YB vẫn -8,81% xuống 0,04870 sau cú rơi từ 0,0537, ae bắt đáy sớm chưa?\n\nVol 24h 4,65 triệu đô bằng 38,52% vốn hoá 12,08 triệu, FDV 48,7 triệu; thanh khoản chỉ 1,58% vốn hoá, lưu hành 248,14/765,22 triệu.\n\nMình chưa long vội vì funding OKX -0,064%, OI 0,258 triệu, short đang trả phí nên dễ bị ép ngược; chờ giữ 0,0473-0,048 rồi tính, mất 0,0468 mình bỏ.\n\n7 ngày -20,56%, chưa rõ tin riêng, ae thấy đây là đáy ép short hay còn một nhịp quét nữa?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/h-unlock-20261226-1458.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T08:06:00Z",
+      "status": "pending"
+    },
+    {
+      "id": "zbt-oi-20261226-1522",
+      "text": "7 ngày +15,04%, 30 ngày +15,54% mà $ZBT mới 0,05958 và vẫn cách đỉnh cũ -94,19%, ae thấy rẻ hay bẫy hồi?\n\nOI phái sinh 9,14 triệu bằng 46,3% vốn hoá 19,73 triệu, vol 24h 2,90 triệu; FDV 59,57 triệu gấp 3 lần, lưu hành mới 331,24/1.000 triệu.\n\nMình chưa long đuổi gần đỉnh ngày 0,06081 khi funding OKX +0,0152%, OI OKX 0,366 triệu mỏng; chờ hồi 0,0573-0,0580 giữ được mới canh, thủng 0,0565 mình bỏ.\n\nLong ăn nhịp hồi 2 tuần hay short vì 66,9% cung chưa lưu hành mới dễ thở hơn ae?",
+      "orbit_text": "7 ngày +15,04%, 30 ngày +15,54% mà $ZBT mới 0,05958 và vẫn cách đỉnh cũ -94,19%, ae thấy rẻ hay bẫy hồi?\n\nOI phái sinh 9,14 triệu bằng 46,3% vốn hoá 19,73 triệu, vol 24h 2,90 triệu; FDV 59,57 triệu gấp 3 lần, lưu hành mới 331,24/1.000 triệu.\n\nMình chưa long đuổi gần đỉnh ngày 0,06081 khi funding OKX +0,0152%, OI OKX 0,366 triệu mỏng; chờ hồi 0,0573-0,0580 giữ được mới canh, thủng 0,0565 mình bỏ.\n\nLong ăn nhịp hồi 2 tuần hay short vì 66,9% cung chưa lưu hành mới dễ thở hơn ae?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zbt-oi-20261226-1522.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T08:23:15Z",
       "status": "pending"
     }
   ]
