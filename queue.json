@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "xpl-oi-20261226-1602",
-      "text": "OI 44,19 triệu bằng 35% vốn hoá mà $XPL vẫn -7,8% về 0,02418, sát đáy ngày 0,02417 ae.\n\nVol 24h 23,5 triệu bằng 18,6% vốn hoá 126,17 triệu, FDV 241,85 triệu; 30 ngày -48,7%, lưu hành 5,217/10 tỷ nên áp lực cung chưa nhẹ.\n\nMình chưa bắt long ở đáy vì funding OKX +0,005% chưa âm, OI OKX 3,36 triệu; chờ hồi 0,0255-0,0257 hụt lực mới xét short, đóng trên 0,0265 mình bỏ.\n\nCách đỉnh cũ 1,68 tới -98,6%, ae thấy OI lớn vậy là sắp quét short hay long còn kẹt nhiều nên giá chưa tạo đáy?",
-      "orbit_text": "OI 44,19 triệu bằng 35% vốn hoá mà $XPL vẫn -7,8% về 0,02418, sát đáy ngày 0,02417 ae.\n\nVol 24h 23,5 triệu bằng 18,6% vốn hoá 126,17 triệu, FDV 241,85 triệu; 30 ngày -48,7%, lưu hành 5,217/10 tỷ nên áp lực cung chưa nhẹ.\n\nMình chưa bắt long ở đáy vì funding OKX +0,005% chưa âm, OI OKX 3,36 triệu; chờ hồi 0,0255-0,0257 hụt lực mới xét short, đóng trên 0,0265 mình bỏ.\n\nCách đỉnh cũ 1,68 tới -98,6%, ae thấy OI lớn vậy là sắp quét short hay long còn kẹt nhiều nên giá chưa tạo đáy?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/xpl-oi-20261226-1602.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-26T09:02:56Z",
-      "status": "pending"
-    },
-    {
       "id": "move-oi-20261226-1628",
       "text": "OI phái sinh 88,40 triệu gấp 3,3 lần vốn hoá 26,90 triệu, $MOVE vẫn +46,4% lên 0,005401, kèo này không còn là pump thường ae.\n\nVol 24h 79 triệu gần gấp 3 vốn hoá, FDV 53,92 triệu, biên 0,003602-0,005817; chưa rõ tin riêng nào kéo nổi kiểu này.\n\nMình không short ngược khi funding OKX -0,894%, OI OKX 2,86 triệu, perp rẻ hơn spot 6%; long chờ hồi giữ 0,0050, thủng 0,0048 mình bỏ.\n\nLưu hành 4,99/10 tỷ, giá cách đỉnh cũ 1,45 tới -99,62%, short trả tiền đắt vậy mà vẫn chưa chịu buông!",
       "orbit_text": "OI phái sinh 88,40 triệu gấp 3,3 lần vốn hoá 26,90 triệu, $MOVE vẫn +46,4% lên 0,005401, kèo này không còn là pump thường ae.\n\nVol 24h 79 triệu gần gấp 3 vốn hoá, FDV 53,92 triệu, biên 0,003602-0,005817; chưa rõ tin riêng nào kéo nổi kiểu này.\n\nMình không short ngược khi funding OKX -0,894%, OI OKX 2,86 triệu, perp rẻ hơn spot 6%; long chờ hồi giữ 0,0050, thủng 0,0048 mình bỏ.\n\nLưu hành 4,99/10 tỷ, giá cách đỉnh cũ 1,45 tới -99,62%, short trả tiền đắt vậy mà vẫn chưa chịu buông!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/sahara-funding-20261226-1758.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T10:58:13Z",
+      "status": "pending"
+    },
+    {
+      "id": "vana-funding-20261226-1824",
+      "text": "Funding OKX âm -0,269% mà $VANA vừa quét 0,7085, +11,29% trong 24h, short trả phí thế này dễ bị ép tiếp.\n\nVol 24h 9,13 triệu tăng 487,9%, vol/vốn hoá 39,16%, vốn hoá 21,31 triệu; OI OKX mới 0,373 triệu, premium -1,14%, chưa rõ tin kéo.\n\nMình không short đuổi, canh long hồi 0,645-0,655 giữ được; mất 0,632 kèm vol mình bỏ, phá lại 0,718 mới tính squeeze tiếp.\n\nLưu hành 30,08/120 triệu, FDV 85,02 triệu, holders 1,05k ví, râu quét hai đầu dễ lắm, đừng dí lệnh sát đỉnh nhé!",
+      "orbit_text": "Funding OKX âm -0,269% mà $VANA vừa quét 0,7085, +11,29% trong 24h, short trả phí thế này dễ bị ép tiếp.\n\nVol 24h 9,13 triệu tăng 487,9%, vol/vốn hoá 39,16%, vốn hoá 21,31 triệu; OI OKX mới 0,373 triệu, premium -1,14%, chưa rõ tin kéo.\n\nMình không short đuổi, canh long hồi 0,645-0,655 giữ được; mất 0,632 kèm vol mình bỏ, phá lại 0,718 mới tính squeeze tiếp.\n\nLưu hành 30,08/120 triệu, FDV 85,02 triệu, holders 1,05k ví, râu quét hai đầu dễ lắm, đừng dí lệnh sát đỉnh nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/vana-funding-20261226-1824.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T11:24:30Z",
       "status": "pending"
     }
   ]
