@@ -17,6 +17,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T01:20:03Z",
       "status": "pending"
+    },
+    {
+      "id": "move-funding-20261226-0838",
+      "text": "$MOVE dựng +25,77% lên 0,004571 mà funding OKX âm -0,74%, short trả tiền để cản tàu à ae?\n\nVol 24h 21,28 triệu tăng 729,1%, bằng 91,72% vốn hoá 22,8 triệu; FDV 45,71 triệu gấp 2 lần, tháng -32,8%, chưa rõ tin riêng kéo.\n\nMình không short ngược, OI OKX 0,59 triệu mỏng, perp rẻ hơn spot 5,17% dễ quét qua đỉnh ngày 0,004647; long chờ hồi 0,00425-0,00430 giữ được mới tính, thủng 0,00405 bỏ.\n\nLưu hành 4,98/10 tỷ, holders 39,79k, cách đỉnh cũ 1,45 tới -99,69%, ae long tiếp hay chờ nguội?",
+      "orbit_text": "$MOVE dựng +25,77% lên 0,004571 mà funding OKX âm -0,74%, short trả tiền để cản tàu à ae?\n\nVol 24h 21,28 triệu tăng 729,1%, bằng 91,72% vốn hoá 22,8 triệu; FDV 45,71 triệu gấp 2 lần, tháng -32,8%, chưa rõ tin riêng kéo.\n\nMình không short ngược, OI OKX 0,59 triệu mỏng, perp rẻ hơn spot 5,17% dễ quét qua đỉnh ngày 0,004647; long chờ hồi 0,00425-0,00430 giữ được mới tính, thủng 0,00405 bỏ.\n\nLưu hành 4,98/10 tỷ, holders 39,79k, cách đỉnh cũ 1,45 tới -99,69%, ae long tiếp hay chờ nguội?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/move-funding-20261226-0838.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T01:38:29Z",
+      "status": "pending"
     }
   ]
 }
