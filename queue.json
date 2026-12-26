@@ -1,24 +1,6 @@
 {
   "jobs": [
     {
-      "id": "yb-longliq-20261226-1343",
-      "text": "Long cháy 9,2k đô, short cháy 0, mà $YB vẫn -8,81% xuống 0,04870 sau cú rơi từ 0,0537, ae bắt đáy sớm chưa?\n\nVol 24h 4,65 triệu đô bằng 38,52% vốn hoá 12,08 triệu, FDV 48,7 triệu; thanh khoản chỉ 1,58% vốn hoá, lưu hành 248,14/765,22 triệu.\n\nMình chưa long vội vì funding OKX -0,064%, OI 0,258 triệu, short đang trả phí nên dễ bị ép ngược; chờ giữ 0,0473-0,048 rồi tính, mất 0,0468 mình bỏ.\n\n7 ngày -20,56%, chưa rõ tin riêng, ae thấy đây là đáy ép short hay còn một nhịp quét nữa?",
-      "orbit_text": "Long cháy 9,2k đô, short cháy 0, mà $YB vẫn -8,81% xuống 0,04870 sau cú rơi từ 0,0537, ae bắt đáy sớm chưa?\n\nVol 24h 4,65 triệu đô bằng 38,52% vốn hoá 12,08 triệu, FDV 48,7 triệu; thanh khoản chỉ 1,58% vốn hoá, lưu hành 248,14/765,22 triệu.\n\nMình chưa long vội vì funding OKX -0,064%, OI 0,258 triệu, short đang trả phí nên dễ bị ép ngược; chờ giữ 0,0473-0,048 rồi tính, mất 0,0468 mình bỏ.\n\n7 ngày -20,56%, chưa rõ tin riêng, ae thấy đây là đáy ép short hay còn một nhịp quét nữa?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/yb-longliq-20261226-1343.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-26T06:43:58.562859Z",
-      "status": "pending"
-    },
-    {
-      "id": "2z-funding-20261226-1402",
-      "text": "Funding OKX âm -0,059% mà $2Z vẫn +6,6% lên 0,01427, short đang trả phí cản cây nến chưa chịu gãy.\n\nVol 24h 6,31 triệu tăng 144,19%, bằng 12,35% vốn hoá 49,56 triệu, biên 0,01311-0,01453; 7 ngày +4,81% còn 30 ngày -14,29%, chưa rõ tin riêng.\n\nMình nghiêng long hồi 0,0139-0,0140 giữ được vì OI OKX mới 0,449 triệu, thanh khoản chỉ 2,66% vốn hoá nên ép short dễ giật; mất 0,0137 kèm vol mình bỏ.\n\nLưu hành 3,47 tỷ/9,99 tỷ, FDV 142,79 triệu, đừng short mù khi funding âm sâu thế này nhé!",
-      "orbit_text": "Funding OKX âm -0,059% mà $2Z vẫn +6,6% lên 0,01427, short đang trả phí cản cây nến chưa chịu gãy.\n\nVol 24h 6,31 triệu tăng 144,19%, bằng 12,35% vốn hoá 49,56 triệu, biên 0,01311-0,01453; 7 ngày +4,81% còn 30 ngày -14,29%, chưa rõ tin riêng.\n\nMình nghiêng long hồi 0,0139-0,0140 giữ được vì OI OKX mới 0,449 triệu, thanh khoản chỉ 2,66% vốn hoá nên ép short dễ giật; mất 0,0137 kèm vol mình bỏ.\n\nLưu hành 3,47 tỷ/9,99 tỷ, FDV 142,79 triệu, đừng short mù khi funding âm sâu thế này nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/2z-funding-20261226-1402.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-26T07:02:47Z",
-      "status": "pending"
-    },
-    {
       "id": "ondo-unlock-20261226-1427",
       "text": "Unlock 1,71 tỷ $ONDO 17-18/1 bằng hơn 35% lưu hành 4,869 tỷ, giá -5,1% về 0,1551 sát đáy 0,1545 ae.\n\nVol 24h 56,82 triệu bằng 7,5% vốn hoá 755,25 triệu, 7 ngày -30,8%; TVL 968,49 triệu cao hơn vốn hoá nhưng OI phái sinh 124,88 triệu vẫn đè giá.\n\nMình chưa bắt đáy, chỉ canh long ngắn nếu giữ 0,1545 và lấy lại 0,160 vì funding OKX -0,009%, OI OKX 7,53 triệu; mất 0,150 mình bỏ.\n\nFDV 1,551 tỷ gấp đôi vốn hoá, ae cược short đông bị ép ngược hay unlock còn kéo $ONDO thủng đáy nữa?",
       "orbit_text": "Unlock 1,71 tỷ $ONDO 17-18/1 bằng hơn 35% lưu hành 4,869 tỷ, giá -5,1% về 0,1551 sát đáy 0,1545 ae.\n\nVol 24h 56,82 triệu bằng 7,5% vốn hoá 755,25 triệu, 7 ngày -30,8%; TVL 968,49 triệu cao hơn vốn hoá nhưng OI phái sinh 124,88 triệu vẫn đè giá.\n\nMình chưa bắt đáy, chỉ canh long ngắn nếu giữ 0,1545 và lấy lại 0,160 vì funding OKX -0,009%, OI OKX 7,53 triệu; mất 0,150 mình bỏ.\n\nFDV 1,551 tỷ gấp đôi vốn hoá, ae cược short đông bị ép ngược hay unlock còn kéo $ONDO thủng đáy nữa?",
@@ -52,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/btw-concentration-20261226-1543.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T08:43:35Z",
+      "status": "pending"
+    },
+    {
+      "id": "xpl-oi-20261226-1602",
+      "text": "OI 44,19 triệu bằng 35% vốn hoá mà $XPL vẫn -7,8% về 0,02418, sát đáy ngày 0,02417 ae.\n\nVol 24h 23,5 triệu bằng 18,6% vốn hoá 126,17 triệu, FDV 241,85 triệu; 30 ngày -48,7%, lưu hành 5,217/10 tỷ nên áp lực cung chưa nhẹ.\n\nMình chưa bắt long ở đáy vì funding OKX +0,005% chưa âm, OI OKX 3,36 triệu; chờ hồi 0,0255-0,0257 hụt lực mới xét short, đóng trên 0,0265 mình bỏ.\n\nCách đỉnh cũ 1,68 tới -98,6%, ae thấy OI lớn vậy là sắp quét short hay long còn kẹt nhiều nên giá chưa tạo đáy?",
+      "orbit_text": "OI 44,19 triệu bằng 35% vốn hoá mà $XPL vẫn -7,8% về 0,02418, sát đáy ngày 0,02417 ae.\n\nVol 24h 23,5 triệu bằng 18,6% vốn hoá 126,17 triệu, FDV 241,85 triệu; 30 ngày -48,7%, lưu hành 5,217/10 tỷ nên áp lực cung chưa nhẹ.\n\nMình chưa bắt long ở đáy vì funding OKX +0,005% chưa âm, OI OKX 3,36 triệu; chờ hồi 0,0255-0,0257 hụt lực mới xét short, đóng trên 0,0265 mình bỏ.\n\nCách đỉnh cũ 1,68 tới -98,6%, ae thấy OI lớn vậy là sắp quét short hay long còn kẹt nhiều nên giá chưa tạo đáy?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/xpl-oi-20261226-1602.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T09:02:56Z",
       "status": "pending"
     }
   ]
