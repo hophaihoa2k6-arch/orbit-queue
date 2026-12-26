@@ -44,6 +44,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T02:24:12Z",
       "status": "pending"
+    },
+    {
+      "id": "recall-oi-20261226-0952",
+      "text": "Vốn hoá chỉ 5,04 triệu mà OI phái sinh 13,40 triệu, $RECALL bật 17,0% lên 0,01764 kiểu này long/short đều dễ bị quét.\n\nVol 24h 1,431 triệu bằng 28,4% vốn hoá, FDV 17,64 triệu gấp 3,5 lần; biên ngày 0,01503-0,01847, chưa rõ tin riêng nào kéo.\n\nMình chưa đuổi long vì funding OKX +0,005%, OI OKX chỉ 0,18 triệu còn mỏng; chờ hồi giữ 0,0168, thủng 0,0162 kèm vol mình bỏ.\n\nLưu hành 285,65 triệu/1 tỷ, giá vẫn cách đỉnh cũ 0,821 tới -97,9%, ae cược squeeze qua 0,01847 hay xả về 0,01503?",
+      "orbit_text": "Vốn hoá chỉ 5,04 triệu mà OI phái sinh 13,40 triệu, $RECALL bật 17,0% lên 0,01764 kiểu này long/short đều dễ bị quét.\n\nVol 24h 1,431 triệu bằng 28,4% vốn hoá, FDV 17,64 triệu gấp 3,5 lần; biên ngày 0,01503-0,01847, chưa rõ tin riêng nào kéo.\n\nMình chưa đuổi long vì funding OKX +0,005%, OI OKX chỉ 0,18 triệu còn mỏng; chờ hồi giữ 0,0168, thủng 0,0162 kèm vol mình bỏ.\n\nLưu hành 285,65 triệu/1 tỷ, giá vẫn cách đỉnh cũ 0,821 tới -97,9%, ae cược squeeze qua 0,01847 hay xả về 0,01503?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/recall-oi-20261226-0952.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T02:52:48Z",
+      "status": "pending"
     }
   ]
 }
