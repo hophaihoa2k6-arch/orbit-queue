@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dot-dump-20261226-1656",
-      "text": "Rơi -6,8% về 0,5339 sát đáy ngày, $DOT xả một mạch từ 0,5817 mà chưa thấy nhịp hồi nào ra hồn ae ạ.\n\nVol 24h 49,97 triệu đô bằng 5,45% vốn hoá 917,60 triệu; 7 ngày -10,64%, 30 ngày -20,55%, chưa rõ tin riêng nào kéo nó yếu hơn mặt bằng chung.\n\nMình chưa bắt long ở đáy, nghiêng chờ short nhịp hồi 0,555-0,560 vì funding OKX -0,0199%, OI OKX 5,88 triệu; lấy lại 0,570 kèm vol mình bỏ.\n\nLưu hành 1,718 tỷ, trần 2,1 tỷ, giá cách đỉnh lịch sử -99,03%, ae bắt đáy 0,5339 hay chờ hồi mới short?",
-      "orbit_text": "Rơi -6,8% về 0,5339 sát đáy ngày, $DOT xả một mạch từ 0,5817 mà chưa thấy nhịp hồi nào ra hồn ae ạ.\n\nVol 24h 49,97 triệu đô bằng 5,45% vốn hoá 917,60 triệu; 7 ngày -10,64%, 30 ngày -20,55%, chưa rõ tin riêng nào kéo nó yếu hơn mặt bằng chung.\n\nMình chưa bắt long ở đáy, nghiêng chờ short nhịp hồi 0,555-0,560 vì funding OKX -0,0199%, OI OKX 5,88 triệu; lấy lại 0,570 kèm vol mình bỏ.\n\nLưu hành 1,718 tỷ, trần 2,1 tỷ, giá cách đỉnh lịch sử -99,03%, ae bắt đáy 0,5339 hay chờ hồi mới short?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/dot-dump-20261226-1656.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-26T09:57:06Z",
-      "status": "pending"
-    },
-    {
       "id": "wlfi-oi-20261226-1727",
       "text": "OI 69,03 triệu bằng 39,4% vốn hoá 175,09 triệu, $WLFI -6,8% xuống 0,006566 mà short vẫn đông?\n\nVol 24h 15,65 triệu bằng 8,94% vốn hoá, FDV 634,46 triệu; 7 ngày -7,31%, 30 ngày -84,45%, biên 0,006537-0,007062, chưa rõ tin riêng hôm nay.\n\nMình chưa bắt long ở đáy, funding OKX -0,0079% là short đang trả tiền, OI OKX 3,15 triệu; chỉ canh long khi lấy lại 0,00675 kèm vol, thủng 0,00650 mình bỏ.\n\nLưu hành 26,664/96,623 tỷ, cách đỉnh lịch sử -98,02%, đáy này thủng nữa thì bắt dao đau lắm ae!",
       "orbit_text": "OI 69,03 triệu bằng 39,4% vốn hoá 175,09 triệu, $WLFI -6,8% xuống 0,006566 mà short vẫn đông?\n\nVol 24h 15,65 triệu bằng 8,94% vốn hoá, FDV 634,46 triệu; 7 ngày -7,31%, 30 ngày -84,45%, biên 0,006537-0,007062, chưa rõ tin riêng hôm nay.\n\nMình chưa bắt long ở đáy, funding OKX -0,0079% là short đang trả tiền, OI OKX 3,15 triệu; chỉ canh long khi lấy lại 0,00675 kèm vol, thủng 0,00650 mình bỏ.\n\nLưu hành 26,664/96,623 tỷ, cách đỉnh lịch sử -98,02%, đáy này thủng nữa thì bắt dao đau lắm ae!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/grvt-unlock-20261226-1852.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T11:53:08Z",
+      "status": "pending"
+    },
+    {
+      "id": "useless-month-20261226-1922",
+      "text": "Tháng +72,7% mà $USELESS hôm nay vẫn +8,02% lên 0,1265, meme này leo dai thật ae.\n\nVol 24h 13,78 triệu tăng 39,7%, bằng 10,89% vốn hoá 126,42 triệu, thanh khoản 3,14%; tuần +28,76%, chưa rõ tin riêng.\n\nMình chưa long đuổi gần đỉnh ngày 0,1332, funding OKX +0,005% trung tính, OI 2,89 triệu; hồi 0,122-0,124 giữ được mới long ngắn, mất 0,120 mình bỏ.\n\nLưu hành 999,07/1.000 triệu gần hết, holders 73,91k, từ đỉnh 0,4346 vẫn -70,84%, sóng này còn dư địa mà dễ quét hai đầu lắm ae ạ!",
+      "orbit_text": "Tháng +72,7% mà $USELESS hôm nay vẫn +8,02% lên 0,1265, meme này leo dai thật ae.\n\nVol 24h 13,78 triệu tăng 39,7%, bằng 10,89% vốn hoá 126,42 triệu, thanh khoản 3,14%; tuần +28,76%, chưa rõ tin riêng.\n\nMình chưa long đuổi gần đỉnh ngày 0,1332, funding OKX +0,005% trung tính, OI 2,89 triệu; hồi 0,122-0,124 giữ được mới long ngắn, mất 0,120 mình bỏ.\n\nLưu hành 999,07/1.000 triệu gần hết, holders 73,91k, từ đỉnh 0,4346 vẫn -70,84%, sóng này còn dư địa mà dễ quét hai đầu lắm ae ạ!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/useless-month-20261226-1922.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T12:23:30Z",
       "status": "pending"
     }
   ]
