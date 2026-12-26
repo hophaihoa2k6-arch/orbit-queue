@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "at-squeeze-20261226-0801",
-      "text": "Nhảy 38,18% lên 0,05962 mà $AT vẫn cách đỉnh cũ -93,12%, hồi dữ mà nền còn thấp ae.\n\nVol 75,52 triệu tăng 1.301%, bằng 378,08% vốn hoá 19,87 triệu, liq/vốn hoá 4,25%; 7 ngày +22,98%, 30 ngày vẫn -5,94%, chưa rõ tin kéo.\n\nMình không short đuổi, funding OKX -0,193% với OI 0,88 triệu thì short trả phí nặng dễ quét qua đỉnh ngày 0,0614; long canh hồi 0,055-0,057, mất 0,053 bỏ.\n\nLưu hành 333,33/999,99 triệu, FDV 59,62 triệu, ae cược phá 0,0614 chạy tiếp hay vol quay vòng xong là xả?",
-      "orbit_text": "Nhảy 38,18% lên 0,05962 mà $AT vẫn cách đỉnh cũ -93,12%, hồi dữ mà nền còn thấp ae.\n\nVol 75,52 triệu tăng 1.301%, bằng 378,08% vốn hoá 19,87 triệu, liq/vốn hoá 4,25%; 7 ngày +22,98%, 30 ngày vẫn -5,94%, chưa rõ tin kéo.\n\nMình không short đuổi, funding OKX -0,193% với OI 0,88 triệu thì short trả phí nặng dễ quét qua đỉnh ngày 0,0614; long canh hồi 0,055-0,057, mất 0,053 bỏ.\n\nLưu hành 333,33/999,99 triệu, FDV 59,62 triệu, ae cược phá 0,0614 chạy tiếp hay vol quay vòng xong là xả?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/at-squeeze-20261226-0801.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-26T01:01:56Z",
-      "status": "pending"
-    },
-    {
       "id": "wet-squeeze-20261226-0818",
       "text": "Funding OKX -0,96% mà $WET vẫn dựng cột +23,61% lên 0,04489, short trả phí đau thật ae.\n\nVol 17,4 triệu tăng 371,1%, bằng 234,44% vốn hoá 7,66 triệu, liq/vốn hoá 0,85%; tuần +39,54%, chưa rõ tin kéo, FDV 44,89 triệu gấp 5,9 lần.\n\nMình không short ngược, funding âm sâu với OI 0,74 triệu mỏng dễ quét qua đỉnh ngày 0,04785; long canh hồi 0,041-0,042 giữ được mới tính, thủng 0,0395 bỏ.\n\nLưu hành 170,74/999,99 triệu, holders 3,75k, thanh khoản mỏng quét hai đầu là thường!",
       "orbit_text": "Funding OKX -0,96% mà $WET vẫn dựng cột +23,61% lên 0,04489, short trả phí đau thật ae.\n\nVol 17,4 triệu tăng 371,1%, bằng 234,44% vốn hoá 7,66 triệu, liq/vốn hoá 0,85%; tuần +39,54%, chưa rõ tin kéo, FDV 44,89 triệu gấp 5,9 lần.\n\nMình không short ngược, funding âm sâu với OI 0,74 triệu mỏng dễ quét qua đỉnh ngày 0,04785; long canh hồi 0,041-0,042 giữ được mới tính, thủng 0,0395 bỏ.\n\nLưu hành 170,74/999,99 triệu, holders 3,75k, thanh khoản mỏng quét hai đầu là thường!",
@@ -52,6 +43,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/recall-oi-20261226-0952.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T02:52:48Z",
+      "status": "pending"
+    },
+    {
+      "id": "rls-volmcap-20261226-1012",
+      "text": "Vốn hoá chỉ 3,06 triệu mà vol 24h $RLS tới 2,67 triệu, bằng 87,19% vốn hoá, giá bật 15,22% lên 0,001102.\n\nVol tăng 8,27%, thanh khoản/vốn hoá 2,79%, FDV 11,02 triệu gấp 3,6 lần vốn hoá; 7 ngày +27,8%, chưa rõ tin riêng nào kéo.\n\nMình chưa đuổi long gần đỉnh 0,001173, funding OKX +0,005%, OI OKX 0,29 triệu còn mỏng; chờ hồi giữ 0,00105, thủng 0,00100 kèm vol mình bỏ.\n\nLưu hành 2,78 tỷ/10 tỷ, holder 50,74 nghìn, cung ngoài hơn 72%, ae short sớm coi chừng bị quét qua đỉnh thêm nhịp nữa!",
+      "orbit_text": "Vốn hoá chỉ 3,06 triệu mà vol 24h $RLS tới 2,67 triệu, bằng 87,19% vốn hoá, giá bật 15,22% lên 0,001102.\n\nVol tăng 8,27%, thanh khoản/vốn hoá 2,79%, FDV 11,02 triệu gấp 3,6 lần vốn hoá; 7 ngày +27,8%, chưa rõ tin riêng nào kéo.\n\nMình chưa đuổi long gần đỉnh 0,001173, funding OKX +0,005%, OI OKX 0,29 triệu còn mỏng; chờ hồi giữ 0,00105, thủng 0,00100 kèm vol mình bỏ.\n\nLưu hành 2,78 tỷ/10 tỷ, holder 50,74 nghìn, cung ngoài hơn 72%, ae short sớm coi chừng bị quét qua đỉnh thêm nhịp nữa!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/rls-volmcap-20261226-1012.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T03:12:11Z",
       "status": "pending"
     }
   ]
