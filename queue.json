@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cap-oi-20261226-0923",
-      "text": "OI phái sinh 68,06 triệu đô bằng hơn nửa vốn hoá 133,53 triệu, $CAP vẫn kéo +11,5% lên 0,1068!\n\nVol 24h 71,58 triệu bằng 53,6% vốn hoá, TVL 106,15 triệu; biên ngày 0,09517-0,109, 7 ngày +16,9%, chưa rõ tin riêng nào giải thích nhịp này.\n\nMình không đuổi sát đỉnh, funding OKX +0,005% và OI OKX 4,71 triệu chưa quá nóng; long chờ hồi giữ 0,103, thủng 0,100 kèm vol mình bỏ.\n\nLưu hành mới 1,25/10 tỷ, FDV 1,068 tỷ gấp 8 lần vốn hoá, ae đừng để con số TVL làm quên đống cung chưa ra!",
-      "orbit_text": "OI phái sinh 68,06 triệu đô bằng hơn nửa vốn hoá 133,53 triệu, $CAP vẫn kéo +11,5% lên 0,1068!\n\nVol 24h 71,58 triệu bằng 53,6% vốn hoá, TVL 106,15 triệu; biên ngày 0,09517-0,109, 7 ngày +16,9%, chưa rõ tin riêng nào giải thích nhịp này.\n\nMình không đuổi sát đỉnh, funding OKX +0,005% và OI OKX 4,71 triệu chưa quá nóng; long chờ hồi giữ 0,103, thủng 0,100 kèm vol mình bỏ.\n\nLưu hành mới 1,25/10 tỷ, FDV 1,068 tỷ gấp 8 lần vốn hoá, ae đừng để con số TVL làm quên đống cung chưa ra!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/cap-oi-20261226-0923.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-26T02:24:12Z",
-      "status": "pending"
-    },
-    {
       "id": "recall-oi-20261226-0952",
       "text": "Vốn hoá chỉ 5,04 triệu mà OI phái sinh 13,40 triệu, $RECALL bật 17,0% lên 0,01764 kiểu này long/short đều dễ bị quét.\n\nVol 24h 1,431 triệu bằng 28,4% vốn hoá, FDV 17,64 triệu gấp 3,5 lần; biên ngày 0,01503-0,01847, chưa rõ tin riêng nào kéo.\n\nMình chưa đuổi long vì funding OKX +0,005%, OI OKX chỉ 0,18 triệu còn mỏng; chờ hồi giữ 0,0168, thủng 0,0162 kèm vol mình bỏ.\n\nLưu hành 285,65 triệu/1 tỷ, giá vẫn cách đỉnh cũ 0,821 tới -97,9%, ae cược squeeze qua 0,01847 hay xả về 0,01503?",
       "orbit_text": "Vốn hoá chỉ 5,04 triệu mà OI phái sinh 13,40 triệu, $RECALL bật 17,0% lên 0,01764 kiểu này long/short đều dễ bị quét.\n\nVol 24h 1,431 triệu bằng 28,4% vốn hoá, FDV 17,64 triệu gấp 3,5 lần; biên ngày 0,01503-0,01847, chưa rõ tin riêng nào kéo.\n\nMình chưa đuổi long vì funding OKX +0,005%, OI OKX chỉ 0,18 triệu còn mỏng; chờ hồi giữ 0,0168, thủng 0,0162 kèm vol mình bỏ.\n\nLưu hành 285,65 triệu/1 tỷ, giá vẫn cách đỉnh cũ 0,821 tới -97,9%, ae cược squeeze qua 0,01847 hay xả về 0,01503?",
@@ -52,6 +43,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/magic-oi-20261226-1122.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-26T04:22:45Z",
+      "status": "pending"
+    },
+    {
+      "id": "fogo-thinmcap-20261226-1144",
+      "text": "Vốn hoá chỉ 8,006 triệu đô mà $FOGO +6,7% lên 0,001416, vol 24h 2,356 triệu bằng 29,4% vốn hoá, kéo vậy bền không ae?\n\nFDV 13,989 triệu, 7 ngày +16,0% nhưng 30 ngày vẫn -7,6%, chưa rõ tin riêng; biên ngày 0,001288-0,00143, giá sát đỉnh ngày.\n\nMình chưa long đuổi vì funding OKX +0,005%, OI OKX 0,483 triệu còn nhỏ; hồi 0,00136-0,00138 giữ được mới xét, mất 0,00133 kèm vol mình bỏ.\n\nLưu hành 5,654/9,88 tỷ, từ đỉnh 0,06255 vẫn -97,7%, vốn mỏng thế này đuổi long sát đỉnh dễ bị quét lắm ae!",
+      "orbit_text": "Vốn hoá chỉ 8,006 triệu đô mà $FOGO +6,7% lên 0,001416, vol 24h 2,356 triệu bằng 29,4% vốn hoá, kéo vậy bền không ae?\n\nFDV 13,989 triệu, 7 ngày +16,0% nhưng 30 ngày vẫn -7,6%, chưa rõ tin riêng; biên ngày 0,001288-0,00143, giá sát đỉnh ngày.\n\nMình chưa long đuổi vì funding OKX +0,005%, OI OKX 0,483 triệu còn nhỏ; hồi 0,00136-0,00138 giữ được mới xét, mất 0,00133 kèm vol mình bỏ.\n\nLưu hành 5,654/9,88 tỷ, từ đỉnh 0,06255 vẫn -97,7%, vốn mỏng thế này đuổi long sát đỉnh dễ bị quét lắm ae!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/fogo-thinmcap-20261226-1144.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-26T04:44:36Z",
       "status": "pending"
     }
   ]
