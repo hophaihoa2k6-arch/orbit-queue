@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cfg-volmcap-20261227-1322",
-      "text": "Đỉnh 0,069 rồi tụt về 0,06125 mà $CFG vẫn +4,04%, cú giật này xả gần 11% từ đỉnh ae.\n\nVol 24h 34,47 triệu tăng 339,2%, bằng 98,18% vốn hoá 35,23 triệu; 7 ngày +16,25%, 30 ngày +19,52%, chưa rõ tin riêng.\n\nMình chưa đuổi long khi thanh khoản chỉ 1,94% vốn hoá, chờ hồi 0,0588-0,0595 giữ được mới tính; thủng 0,0573 kèm vol mình bỏ.\n\nLưu hành 577,15/697,16 triệu, FDV 42,55 triệu, vol gần bằng vốn hoá thế này đừng fomo sát đỉnh nhé!",
-      "orbit_text": "Đỉnh 0,069 rồi tụt về 0,06125 mà $CFG vẫn +4,04%, cú giật này xả gần 11% từ đỉnh ae.\n\nVol 24h 34,47 triệu tăng 339,2%, bằng 98,18% vốn hoá 35,23 triệu; 7 ngày +16,25%, 30 ngày +19,52%, chưa rõ tin riêng.\n\nMình chưa đuổi long khi thanh khoản chỉ 1,94% vốn hoá, chờ hồi 0,0588-0,0595 giữ được mới tính; thủng 0,0573 kèm vol mình bỏ.\n\nLưu hành 577,15/697,16 triệu, FDV 42,55 triệu, vol gần bằng vốn hoá thế này đừng fomo sát đỉnh nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/cfg-volmcap-20261227-1322.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-27T06:25:09Z",
-      "status": "pending"
-    },
-    {
       "id": "me-oi-20261227-1353",
       "text": "OI phái sinh 60,114 triệu gấp 3,1 lần vốn hoá 19,32 triệu, $ME rớt -17,3% về 0,03034 từ đỉnh 0,0377 ae.\n\nVol 24h 32,587 triệu bằng 169% vốn hoá, 7 ngày còn +3,67%, 30 ngày -30,26%; chưa rõ tin riêng, xả sau nhịp giật hôm qua.\n\nMình chưa bắt long vì funding OKX +0,0005% chưa âm sâu, OI OKX 0,872 triệu; chỉ canh hồi nếu giữ 0,02994 và lấy lại 0,032, mất 0,029 mình bỏ.\n\nFDV 30,335 triệu, lưu hành 636,867/999,99 triệu, ae cược short ép tiếp hay phe long bị quét xong sẽ bật ngược?",
       "orbit_text": "OI phái sinh 60,114 triệu gấp 3,1 lần vốn hoá 19,32 triệu, $ME rớt -17,3% về 0,03034 từ đỉnh 0,0377 ae.\n\nVol 24h 32,587 triệu bằng 169% vốn hoá, 7 ngày còn +3,67%, 30 ngày -30,26%; chưa rõ tin riêng, xả sau nhịp giật hôm qua.\n\nMình chưa bắt long vì funding OKX +0,0005% chưa âm sâu, OI OKX 0,872 triệu; chỉ canh hồi nếu giữ 0,02994 và lấy lại 0,032, mất 0,029 mình bỏ.\n\nFDV 30,335 triệu, lưu hành 636,867/999,99 triệu, ae cược short ép tiếp hay phe long bị quét xong sẽ bật ngược?",
@@ -35,6 +26,27 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-27T07:59:23Z",
       "status": "pending"
+    },
+    {
+      "job_id": "sahara-funding-20261227-1532",
+      "coin": "SAHARA",
+      "topic": "SAHARA +21,14% len 0,004631 funding OKX -0,839% perp discount 3,6% vs spot vol 91,83M +1704% =397,09% mcap 23,1M FDV 46,31M OI OKX 1,09M liq/mcap 0,21% holders 119,52k circ 4,98/10B",
+      "text": "Funding OKX -0,839% mà $SAHARA vẫn dựng +21,14% lên 0,004631, short trả tiền để đứng ngược sóng à ae?\n\nVol 24h 91,83 triệu tăng 1.704%, bằng 397,09% vốn hoá 23,1 triệu, FDV 46,31 triệu; perp OKX 0,00441 thấp hơn spot 0,00458 khoảng 3,6%, OI 1,09 triệu.\n\nMình không short ngược funding âm này, cũng không đuổi sát 0,00510; long chờ hồi 0,00435-0,00440 giữ được, thủng 0,00420 kèm vol mình bỏ.\n\nLưu hành 4,98/10 tỷ, holders 119,52k, liq/mcap chỉ 0,21%, quét hai đầu này ae cẩn thận!",
+      "chars": 480,
+      "quality_score": 8,
+      "image_path": "~/workspace/square-orbit/posts/sahara-funding-20261227-1532.png",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/sahara-funding-20261227-1532.png",
+      "square_url": "orbit-only",
+      "status": "pending",
+      "sources": [
+        "OKX spot+SWAP listed verified live spot 0.004577 open24h 0.003824 hi 0.0051 lo 0.003823 perp 0.004411 funding -0.839% OI $1.086M fresh ~15:32 VN 27/12",
+        "CoinMarketCap screenshot sahara-ai $0.004631 +21.14% mcap $23.1M vol $91.83M +1704% vol/mcap 397.09% liq/mcap 0.21% FDV $46.31M holders 119.52K circ 4.98/10B (microlink; thum.io 403 + mshots also tried; cropped header/right rail/bottom, TradingView+watermark whited, verified visually clean)",
+        "CoinGecko sahara-ai 0.004628 +21.64% mcap $23.16M vol $87.67M FDV $46.43M ATH 0.160529 -97.12% circ 4.989B cross-check; zero external names in text, banned scan clean"
+      ],
+      "prev_verification": "Orbit profile fetch 2026-12-27 15:30 VN region banner only, no posts visible; recent jobs incl jellyjelly-oi-20261227-1458 unverified, do not requeue",
+      "prepared_at_vn": "2026-12-27T15:33:20.169878+07:00",
+      "blocker": "exec execution-risk block on queue clone dir listing; worker did not run git in clone",
+      "queued_at": "2026-12-27T08:34:35Z"
     }
   ]
 }
