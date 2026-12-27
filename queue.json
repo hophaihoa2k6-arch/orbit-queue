@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "api3-funding-20261227-1048",
-      "text": "Funding OKX -0,113% mà $API3 vẫn +4,4% lên 0,1544, short trả phí vậy sao giá chưa chịu gãy ae?\n\nVol 24h 11,079 triệu bằng 42,9% vốn hoá 25,817 triệu, OI phái sinh 7,592 triệu; biên ngày 0,1453-0,1598, 7 ngày +3,24% nhưng 30 ngày vẫn -16,19%.\n\nMình canh ép short nếu giữ trên 0,152, không đuổi sát 0,1598; mất 0,150 mình bỏ, đóng trên 0,1598 mới tính nhịp tiếp.\n\nLưu hành 167,217/200 triệu, FDV 30,879 triệu, từ đỉnh 10,3 vẫn -98,5% — ae thấy short đang kẹt hay đây chỉ là hồi kỹ thuật?",
-      "orbit_text": "Funding OKX -0,113% mà $API3 vẫn +4,4% lên 0,1544, short trả phí vậy sao giá chưa chịu gãy ae?\n\nVol 24h 11,079 triệu bằng 42,9% vốn hoá 25,817 triệu, OI phái sinh 7,592 triệu; biên ngày 0,1453-0,1598, 7 ngày +3,24% nhưng 30 ngày vẫn -16,19%.\n\nMình canh ép short nếu giữ trên 0,152, không đuổi sát 0,1598; mất 0,150 mình bỏ, đóng trên 0,1598 mới tính nhịp tiếp.\n\nLưu hành 167,217/200 triệu, FDV 30,879 triệu, từ đỉnh 10,3 vẫn -98,5% — ae thấy short đang kẹt hay đây chỉ là hồi kỹ thuật?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/api3-funding-20261227-1048.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-27T03:50:46Z",
-      "status": "pending"
-    },
-    {
       "id": "home-pullback-20261227-1116",
       "text": "7 ngày +140,2% rồi 24h quay đầu -11,1% về 0,007515, $HOME đang xả hàng hay chỉ nghỉ lấy đà ae?\n\nVol 24h 30,30 triệu bằng 91,8% vốn hoá 33,02 triệu, OI phái sinh tới 112,62 triệu gấp 3,4 lần vốn hoá; FDV 75,15 triệu, lưu hành 4,393/10 tỷ.\n\nMình chưa bắt đáy khi funding OKX -0,0067%, OI OKX 6,05 triệu còn dày; chờ giữ được 0,00736-0,00745 rồi mới canh long, thủng 0,00730 mình bỏ.\n\nLong chờ hồi sau tuần x2,4 hay short vì OI gấp 3,4 lần vốn hoá mới dễ thở hơn ae?",
       "orbit_text": "7 ngày +140,2% rồi 24h quay đầu -11,1% về 0,007515, $HOME đang xả hàng hay chỉ nghỉ lấy đà ae?\n\nVol 24h 30,30 triệu bằng 91,8% vốn hoá 33,02 triệu, OI phái sinh tới 112,62 triệu gấp 3,4 lần vốn hoá; FDV 75,15 triệu, lưu hành 4,393/10 tỷ.\n\nMình chưa bắt đáy khi funding OKX -0,0067%, OI OKX 6,05 triệu còn dày; chờ giữ được 0,00736-0,00745 rồi mới canh long, thủng 0,00730 mình bỏ.\n\nLong chờ hồi sau tuần x2,4 hay short vì OI gấp 3,4 lần vốn hoá mới dễ thở hơn ae?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/tao-burn-20261227-1232.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-27T05:33:39Z",
+      "status": "pending"
+    },
+    {
+      "id": "pixel-liquidity-20261227-1252",
+      "text": "Vol 24h gấp 1,71 lần vốn hoá mà thanh khoản chỉ 0,49% vốn hoá, $PIXEL +6,69% lên 0,002616 kiểu này giật rất dễ.\n\nVol đạt 16,11 triệu đô tăng 16,28%, vốn hoá 9,44 triệu, FDV 13,08 triệu; lưu hành 3,61/5 tỷ, biên 0,002391-0,002714, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh 0,002714, chờ hồi 0,00250-0,00255 giữ được mới tính vì sổ lệnh mỏng; thủng 0,00245 kèm vol mình bỏ.\n\nLong cháy khoảng 20k đô, short cháy 3,3k mà giá vẫn xanh, ae thấy còn ép short tiếp hay sắp xả ngược?",
+      "orbit_text": "Vol 24h gấp 1,71 lần vốn hoá mà thanh khoản chỉ 0,49% vốn hoá, $PIXEL +6,69% lên 0,002616 kiểu này giật rất dễ.\n\nVol đạt 16,11 triệu đô tăng 16,28%, vốn hoá 9,44 triệu, FDV 13,08 triệu; lưu hành 3,61/5 tỷ, biên 0,002391-0,002714, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh 0,002714, chờ hồi 0,00250-0,00255 giữ được mới tính vì sổ lệnh mỏng; thủng 0,00245 kèm vol mình bỏ.\n\nLong cháy khoảng 20k đô, short cháy 3,3k mà giá vẫn xanh, ae thấy còn ép short tiếp hay sắp xả ngược?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/pixel-liquidity-20261227-1252.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-27T05:53:17Z",
       "status": "pending"
     }
   ]
