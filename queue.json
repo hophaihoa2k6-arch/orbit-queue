@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ol-microcap-20261227-0908",
-      "text": "Vốn hoá chỉ 1,88 triệu mà $OL dựng cột +11,38% lên 0,002252, gần chạm đỉnh ngày 0,002318 rồi ae.\n\nVol 24h 245,97 nghìn tăng 21,57%, bằng 13,1% vốn hoá, thanh khoản/vốn hoá 3,62%; 7 ngày vẫn -11,33%, chưa rõ tin riêng nào kéo.\n\nMình chưa đuổi long sát đỉnh, funding OKX +0,005%, OI OKX 0,30 triệu còn mỏng; hồi giữ 0,00215-0,00218 mới xét, thủng 0,00210 mình bỏ.\n\nLưu hành 839,7/5.000 triệu, FDV 11,2 triệu gấp gần 6 lần vốn hoá, holders 5,81 nghìn, vốn bé thế này quét hai đầu đau lắm!",
-      "orbit_text": "Vốn hoá chỉ 1,88 triệu mà $OL dựng cột +11,38% lên 0,002252, gần chạm đỉnh ngày 0,002318 rồi ae.\n\nVol 24h 245,97 nghìn tăng 21,57%, bằng 13,1% vốn hoá, thanh khoản/vốn hoá 3,62%; 7 ngày vẫn -11,33%, chưa rõ tin riêng nào kéo.\n\nMình chưa đuổi long sát đỉnh, funding OKX +0,005%, OI OKX 0,30 triệu còn mỏng; hồi giữ 0,00215-0,00218 mới xét, thủng 0,00210 mình bỏ.\n\nLưu hành 839,7/5.000 triệu, FDV 11,2 triệu gấp gần 6 lần vốn hoá, holders 5,81 nghìn, vốn bé thế này quét hai đầu đau lắm!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ol-microcap-20261227-0908.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-27T02:09:37Z",
-      "status": "pending"
-    },
-    {
       "id": "eden-longliq-20261227-0932",
       "text": "Thanh lý long 90,9 nghìn đô, short chỉ 48 đô, $EDEN -8,75% về 0,05082 thì long bị quét sạch chưa ae?\n\nVol 24h 11,59 triệu giảm 19,48%, bằng 57,01% vốn hoá 20,42 triệu, thanh khoản 1,81% vốn hoá; 7 ngày -32,4%, 30 ngày +21,08%, chưa rõ tin riêng.\n\nMình chưa bắt đáy sát 0,05017, funding OKX -0,007%, OI OKX 1,48 triệu; chờ short hồi 0,052-0,0525, lấy lại 0,0535 mình bỏ.\n\nLưu hành 401,93/1.000 triệu, FDV 50,82 triệu, holders 12,72 nghìn, thủng 0,0502 còn râu đỏ hay ae dám long ăn hồi?",
       "orbit_text": "Thanh lý long 90,9 nghìn đô, short chỉ 48 đô, $EDEN -8,75% về 0,05082 thì long bị quét sạch chưa ae?\n\nVol 24h 11,59 triệu giảm 19,48%, bằng 57,01% vốn hoá 20,42 triệu, thanh khoản 1,81% vốn hoá; 7 ngày -32,4%, 30 ngày +21,08%, chưa rõ tin riêng.\n\nMình chưa bắt đáy sát 0,05017, funding OKX -0,007%, OI OKX 1,48 triệu; chờ short hồi 0,052-0,0525, lấy lại 0,0535 mình bỏ.\n\nLưu hành 401,93/1.000 triệu, FDV 50,82 triệu, holders 12,72 nghìn, thủng 0,0502 còn râu đỏ hay ae dám long ăn hồi?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/api3-funding-20261227-1048.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-27T03:50:46Z",
+      "status": "pending"
+    },
+    {
+      "id": "home-pullback-20261227-1116",
+      "text": "7 ngày +140,2% rồi 24h quay đầu -11,1% về 0,007515, $HOME đang xả hàng hay chỉ nghỉ lấy đà ae?\n\nVol 24h 30,30 triệu bằng 91,8% vốn hoá 33,02 triệu, OI phái sinh tới 112,62 triệu gấp 3,4 lần vốn hoá; FDV 75,15 triệu, lưu hành 4,393/10 tỷ.\n\nMình chưa bắt đáy khi funding OKX -0,0067%, OI OKX 6,05 triệu còn dày; chờ giữ được 0,00736-0,00745 rồi mới canh long, thủng 0,00730 mình bỏ.\n\nLong chờ hồi sau tuần x2,4 hay short vì OI gấp 3,4 lần vốn hoá mới dễ thở hơn ae?",
+      "orbit_text": "7 ngày +140,2% rồi 24h quay đầu -11,1% về 0,007515, $HOME đang xả hàng hay chỉ nghỉ lấy đà ae?\n\nVol 24h 30,30 triệu bằng 91,8% vốn hoá 33,02 triệu, OI phái sinh tới 112,62 triệu gấp 3,4 lần vốn hoá; FDV 75,15 triệu, lưu hành 4,393/10 tỷ.\n\nMình chưa bắt đáy khi funding OKX -0,0067%, OI OKX 6,05 triệu còn dày; chờ giữ được 0,00736-0,00745 rồi mới canh long, thủng 0,00730 mình bỏ.\n\nLong chờ hồi sau tuần x2,4 hay short vì OI gấp 3,4 lần vốn hoá mới dễ thở hơn ae?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/home-pullback-20261227-1116.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-27T04:17:20Z",
       "status": "pending"
     }
   ]
