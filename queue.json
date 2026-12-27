@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "pippin-oi-20261227-1733",
-      "text": "80% cung nằm trong cụm ví liên kết mà $PIPPIN +5,7% lên 0,01022 sát đỉnh ngày, ae có dám long không?\n\nVol 24h 1,033 triệu bằng 10,1% vốn hoá 10,223 triệu, OI phái sinh 8,561 triệu bằng 83,7% vốn hoá; chưa rõ tin riêng hôm nay.\n\nMình chưa đuổi long sát 0,01025, funding OKX +0,005%, OI OKX 0,641 triệu; chỉ canh hồi 0,00985-0,00995 giữ được mới xét, thủng 0,00961 mình bỏ.\n\nLưu hành 999,927 triệu/trần 1 tỷ, 30 ngày -45,5%, cách đỉnh lịch sử -98,86%; OI dày vậy là ép short hay bẫy long ae?",
-      "orbit_text": "80% cung nằm trong cụm ví liên kết mà $PIPPIN +5,7% lên 0,01022 sát đỉnh ngày, ae có dám long không?\n\nVol 24h 1,033 triệu bằng 10,1% vốn hoá 10,223 triệu, OI phái sinh 8,561 triệu bằng 83,7% vốn hoá; chưa rõ tin riêng hôm nay.\n\nMình chưa đuổi long sát 0,01025, funding OKX +0,005%, OI OKX 0,641 triệu; chỉ canh hồi 0,00985-0,00995 giữ được mới xét, thủng 0,00961 mình bỏ.\n\nLưu hành 999,927 triệu/trần 1 tỷ, 30 ngày -45,5%, cách đỉnh lịch sử -98,86%; OI dày vậy là ép short hay bẫy long ae?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/pippin-oi-20261227-1733.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-27T10:34:51Z",
-      "status": "pending"
-    },
-    {
       "id": "cashcat-oi-20261227-1801",
       "text": "OI phái sinh 16,773 triệu bằng 31,4% vốn hoá mà $CASHCAT vừa dựng +14,1% lên 0,05417, long đang đông lên nhanh ae!\n\nVol 24h 11,739 triệu bằng 22% vốn hoá 53,482 triệu, biên ngày 0,04637-0,05469; funding OKX +0,012%, OI OKX 1,265 triệu, 7 ngày mới +4,14%.\n\nMình chưa long đuổi sát đỉnh ngày, chờ giữ được trên 0,052 rồi tính tiếp, thủng vùng này là nhịp dựng dễ bị trả lại.\n\nAe cẩn thận, meme dựng đứng kiểu này quay đầu cũng nhanh lắm!",
       "orbit_text": "OI phái sinh 16,773 triệu bằng 31,4% vốn hoá mà $CASHCAT vừa dựng +14,1% lên 0,05417, long đang đông lên nhanh ae!\n\nVol 24h 11,739 triệu bằng 22% vốn hoá 53,482 triệu, biên ngày 0,04637-0,05469; funding OKX +0,012%, OI OKX 1,265 triệu, 7 ngày mới +4,14%.\n\nMình chưa long đuổi sát đỉnh ngày, chờ giữ được trên 0,052 rồi tính tiếp, thủng vùng này là nhịp dựng dễ bị trả lại.\n\nAe cẩn thận, meme dựng đứng kiểu này quay đầu cũng nhanh lắm!",
@@ -34,6 +25,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/bard-funding-20261227-1907.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-27T12:08:21Z",
+      "status": "pending"
+    },
+    {
+      "id": "uni-funding-20261227-1936",
+      "text": "Giá tăng 6,51% lên 4,68 mà funding OKX vẫn âm -0,0075%, $UNI đang kéo short vào bẫy hay chỉ hồi kỹ thuật ae?\n\nVol 24h 208,61 triệu tăng 12,18%, bằng 7,11% vốn hoá 2,91 tỷ, FDV 4,14 tỷ; TVL 2,67 tỷ nên vốn hoá/TVL chỉ 1,08, chưa rõ tin riêng.\n\nMình nghiêng long khi giữ trên 4,60, OI OKX 23,41 triệu còn vừa, short trả funding dễ bị squeeze lên 4,74; mất 4,52 mình bỏ.\n\nLưu hành 621,35/883,62 triệu, từ đỉnh 44,92 vẫn -89,56%, ae long theo đà này hay chờ chỉnh về 4,52 mới vào?",
+      "orbit_text": "Giá tăng 6,51% lên 4,68 mà funding OKX vẫn âm -0,0075%, $UNI đang kéo short vào bẫy hay chỉ hồi kỹ thuật ae?\n\nVol 24h 208,61 triệu tăng 12,18%, bằng 7,11% vốn hoá 2,91 tỷ, FDV 4,14 tỷ; TVL 2,67 tỷ nên vốn hoá/TVL chỉ 1,08, chưa rõ tin riêng.\n\nMình nghiêng long khi giữ trên 4,60, OI OKX 23,41 triệu còn vừa, short trả funding dễ bị squeeze lên 4,74; mất 4,52 mình bỏ.\n\nLưu hành 621,35/883,62 triệu, từ đỉnh 44,92 vẫn -89,56%, ae long theo đà này hay chờ chỉnh về 4,52 mới vào?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/uni-funding-20261227-1936.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-27T12:37:19Z",
       "status": "pending"
     }
   ]
