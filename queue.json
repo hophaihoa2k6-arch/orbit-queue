@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "strn-spike-20261227-0952",
-      "text": "Đỉnh 0,0641 rồi tụt về 0,04983 mà $STRN vẫn xanh +4,9%, cây kim này quét long lẫn short ae.\n\nVol 24h 17,941 triệu gấp 2,32 lần vốn hoá 7,723 triệu, biên 0,046-0,0641; TVL 139,568 triệu, OI phái sinh 3,284 triệu, chưa rõ tin riêng.\n\nMình không đuổi long giữa biên, chỉ canh ép short nếu giữ 0,0495 vì funding OKX -0,069%, OI OKX 1,32 triệu; thủng 0,0475 mình bỏ, lấy lại 0,055 mới tính tiếp.\n\nLưu hành 155/1.000 triệu, FDV 49,827 triệu, ae thấy short trả phí bị ép hay đỉnh kim còn xả tiếp?",
-      "orbit_text": "Đỉnh 0,0641 rồi tụt về 0,04983 mà $STRN vẫn xanh +4,9%, cây kim này quét long lẫn short ae.\n\nVol 24h 17,941 triệu gấp 2,32 lần vốn hoá 7,723 triệu, biên 0,046-0,0641; TVL 139,568 triệu, OI phái sinh 3,284 triệu, chưa rõ tin riêng.\n\nMình không đuổi long giữa biên, chỉ canh ép short nếu giữ 0,0495 vì funding OKX -0,069%, OI OKX 1,32 triệu; thủng 0,0475 mình bỏ, lấy lại 0,055 mới tính tiếp.\n\nLưu hành 155/1.000 triệu, FDV 49,827 triệu, ae thấy short trả phí bị ép hay đỉnh kim còn xả tiếp?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/strn-spike-20261227-0952.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-27T02:53:01Z",
-      "status": "pending"
-    },
-    {
       "id": "anime-funding-20261227-1022",
       "text": "Funding OKX của $ANIME âm tới -0,182% mà giá vẫn +8,0% lên 0,002195, short đang trả phí rất nặng ae.\n\nVol 24h 12,612 triệu còn cao hơn vốn hoá 12,157 triệu, OI phái sinh 6,446 triệu bằng 53% vốn hoá; biên ngày 0,002007-0,002212, chưa rõ tin riêng.\n\nMình chỉ canh ép short nếu giữ trên 0,00210 vì OI OKX mới 0,333 triệu, mỏng hơn mặt bằng chung; mất 0,00205 mình bỏ, qua 0,002212 mới tính tiếp.\n\nLưu hành 5,539/10 tỷ, FDV 21,949 triệu, short đông thế này một nhịp quét nữa là cháy khét!",
       "orbit_text": "Funding OKX của $ANIME âm tới -0,182% mà giá vẫn +8,0% lên 0,002195, short đang trả phí rất nặng ae.\n\nVol 24h 12,612 triệu còn cao hơn vốn hoá 12,157 triệu, OI phái sinh 6,446 triệu bằng 53% vốn hoá; biên ngày 0,002007-0,002212, chưa rõ tin riêng.\n\nMình chỉ canh ép short nếu giữ trên 0,00210 vì OI OKX mới 0,333 triệu, mỏng hơn mặt bằng chung; mất 0,00205 mình bỏ, qua 0,002212 mới tính tiếp.\n\nLưu hành 5,539/10 tỷ, FDV 21,949 triệu, short đông thế này một nhịp quét nữa là cháy khét!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/wet-oi-20261227-1142.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-27T04:42:55Z",
+      "status": "pending"
+    },
+    {
+      "id": "move-reversal-20261227-1208",
+      "text": "Hôm qua còn xanh +46% mà nay $MOVE -22,1% về 0,004374, ai long đuổi đỉnh 0,005817 đang toát mồ hôi ae.\n\nVol 24h 57,82 triệu gấp 2,6 lần vốn hoá 21,85 triệu, OI phái sinh 118,99 triệu gấp 5,4 lần vốn hoá, FDV 43,78 triệu; biên 0,004227-0,005817.\n\nMình chưa bắt đáy vì funding OKX -0,089% còn âm, OI OKX 1,55 triệu; chờ hồi 0,0047-0,0048 hụt lực mới xét short, đóng trên 0,00495 mình bỏ.\n\nLưu hành 4,99/10 tỷ, 7 ngày vẫn +18,6% nên đây là xả sau pump hay mới quét long, ae nghiêng bên nào?",
+      "orbit_text": "Hôm qua còn xanh +46% mà nay $MOVE -22,1% về 0,004374, ai long đuổi đỉnh 0,005817 đang toát mồ hôi ae.\n\nVol 24h 57,82 triệu gấp 2,6 lần vốn hoá 21,85 triệu, OI phái sinh 118,99 triệu gấp 5,4 lần vốn hoá, FDV 43,78 triệu; biên 0,004227-0,005817.\n\nMình chưa bắt đáy vì funding OKX -0,089% còn âm, OI OKX 1,55 triệu; chờ hồi 0,0047-0,0048 hụt lực mới xét short, đóng trên 0,00495 mình bỏ.\n\nLưu hành 4,99/10 tỷ, 7 ngày vẫn +18,6% nên đây là xả sau pump hay mới quét long, ae nghiêng bên nào?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/move-reversal-20261227-1208.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-27T05:08:34Z",
       "status": "pending"
     }
   ]

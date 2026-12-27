@@ -1,7 +1,0 @@
-Đỉnh 0,0641 rồi tụt về 0,04983 mà $STRN vẫn xanh +4,9%, cây kim này quét long lẫn short ae.
-
-Vol 24h 17,941 triệu gấp 2,32 lần vốn hoá 7,723 triệu, biên 0,046-0,0641; TVL 139,568 triệu, OI phái sinh 3,284 triệu, chưa rõ tin riêng.
-
-Mình không đuổi long giữa biên, chỉ canh ép short nếu giữ 0,0495 vì funding OKX -0,069%, OI OKX 1,32 triệu; thủng 0,0475 mình bỏ, lấy lại 0,055 mới tính tiếp.
-
-Lưu hành 155/1.000 triệu, FDV 49,827 triệu, ae thấy short trả phí bị ép hay đỉnh kim còn xả tiếp?
