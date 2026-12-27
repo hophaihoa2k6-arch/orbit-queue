@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "home-pullback-20261227-1116",
-      "text": "7 ngày +140,2% rồi 24h quay đầu -11,1% về 0,007515, $HOME đang xả hàng hay chỉ nghỉ lấy đà ae?\n\nVol 24h 30,30 triệu bằng 91,8% vốn hoá 33,02 triệu, OI phái sinh tới 112,62 triệu gấp 3,4 lần vốn hoá; FDV 75,15 triệu, lưu hành 4,393/10 tỷ.\n\nMình chưa bắt đáy khi funding OKX -0,0067%, OI OKX 6,05 triệu còn dày; chờ giữ được 0,00736-0,00745 rồi mới canh long, thủng 0,00730 mình bỏ.\n\nLong chờ hồi sau tuần x2,4 hay short vì OI gấp 3,4 lần vốn hoá mới dễ thở hơn ae?",
-      "orbit_text": "7 ngày +140,2% rồi 24h quay đầu -11,1% về 0,007515, $HOME đang xả hàng hay chỉ nghỉ lấy đà ae?\n\nVol 24h 30,30 triệu bằng 91,8% vốn hoá 33,02 triệu, OI phái sinh tới 112,62 triệu gấp 3,4 lần vốn hoá; FDV 75,15 triệu, lưu hành 4,393/10 tỷ.\n\nMình chưa bắt đáy khi funding OKX -0,0067%, OI OKX 6,05 triệu còn dày; chờ giữ được 0,00736-0,00745 rồi mới canh long, thủng 0,00730 mình bỏ.\n\nLong chờ hồi sau tuần x2,4 hay short vì OI gấp 3,4 lần vốn hoá mới dễ thở hơn ae?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/home-pullback-20261227-1116.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-27T04:17:20Z",
-      "status": "pending"
-    },
-    {
       "id": "wet-oi-20261227-1142",
       "text": "OI phái sinh 9,34 triệu lớn hơn vốn hoá 8,32 triệu, $WET rớt -15,4% về 0,03615 thì long mỏng lắm ae!\n\nVol 24h 3,39 triệu bằng 40,8% vốn hoá, FDV 36,16 triệu gấp 4,3 lần; 7 ngày vẫn +12,1%, chưa rõ tin riêng nên giống xả sau nhịp hồi hơn.\n\nMình chờ short hồi 0,0385-0,0390 nếu giá yếu, funding OKX +0,005%, OI OKX chỉ 0,52 triệu; lấy lại 0,0395 mình bỏ short.\n\nLưu hành 230/1.000 triệu, từ đỉnh 0,333 còn -89,1%, ae đừng thấy vốn hoá bé mà bắt đáy khi OI dày hơn vốn hoá nhé!",
       "orbit_text": "OI phái sinh 9,34 triệu lớn hơn vốn hoá 8,32 triệu, $WET rớt -15,4% về 0,03615 thì long mỏng lắm ae!\n\nVol 24h 3,39 triệu bằng 40,8% vốn hoá, FDV 36,16 triệu gấp 4,3 lần; 7 ngày vẫn +12,1%, chưa rõ tin riêng nên giống xả sau nhịp hồi hơn.\n\nMình chờ short hồi 0,0385-0,0390 nếu giá yếu, funding OKX +0,005%, OI OKX chỉ 0,52 triệu; lấy lại 0,0395 mình bỏ short.\n\nLưu hành 230/1.000 triệu, từ đỉnh 0,333 còn -89,1%, ae đừng thấy vốn hoá bé mà bắt đáy khi OI dày hơn vốn hoá nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/pixel-liquidity-20261227-1252.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-27T05:53:17Z",
+      "status": "pending"
+    },
+    {
+      "id": "cfg-volmcap-20261227-1322",
+      "text": "Đỉnh 0,069 rồi tụt về 0,06125 mà $CFG vẫn +4,04%, cú giật này xả gần 11% từ đỉnh ae.\n\nVol 24h 34,47 triệu tăng 339,2%, bằng 98,18% vốn hoá 35,23 triệu; 7 ngày +16,25%, 30 ngày +19,52%, chưa rõ tin riêng.\n\nMình chưa đuổi long khi thanh khoản chỉ 1,94% vốn hoá, chờ hồi 0,0588-0,0595 giữ được mới tính; thủng 0,0573 kèm vol mình bỏ.\n\nLưu hành 577,15/697,16 triệu, FDV 42,55 triệu, vol gần bằng vốn hoá thế này đừng fomo sát đỉnh nhé!",
+      "orbit_text": "Đỉnh 0,069 rồi tụt về 0,06125 mà $CFG vẫn +4,04%, cú giật này xả gần 11% từ đỉnh ae.\n\nVol 24h 34,47 triệu tăng 339,2%, bằng 98,18% vốn hoá 35,23 triệu; 7 ngày +16,25%, 30 ngày +19,52%, chưa rõ tin riêng.\n\nMình chưa đuổi long khi thanh khoản chỉ 1,94% vốn hoá, chờ hồi 0,0588-0,0595 giữ được mới tính; thủng 0,0573 kèm vol mình bỏ.\n\nLưu hành 577,15/697,16 triệu, FDV 42,55 triệu, vol gần bằng vốn hoá thế này đừng fomo sát đỉnh nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/cfg-volmcap-20261227-1322.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-27T06:25:09Z",
       "status": "pending"
     }
   ]
