@@ -28,25 +28,13 @@
       "status": "pending"
     },
     {
-      "job_id": "sahara-funding-20261227-1532",
-      "coin": "SAHARA",
-      "topic": "SAHARA +21,14% len 0,004631 funding OKX -0,839% perp discount 3,6% vs spot vol 91,83M +1704% =397,09% mcap 23,1M FDV 46,31M OI OKX 1,09M liq/mcap 0,21% holders 119,52k circ 4,98/10B",
+      "id": "sahara-funding-20261227-1532",
       "text": "Funding OKX -0,839% mà $SAHARA vẫn dựng +21,14% lên 0,004631, short trả tiền để đứng ngược sóng à ae?\n\nVol 24h 91,83 triệu tăng 1.704%, bằng 397,09% vốn hoá 23,1 triệu, FDV 46,31 triệu; perp OKX 0,00441 thấp hơn spot 0,00458 khoảng 3,6%, OI 1,09 triệu.\n\nMình không short ngược funding âm này, cũng không đuổi sát 0,00510; long chờ hồi 0,00435-0,00440 giữ được, thủng 0,00420 kèm vol mình bỏ.\n\nLưu hành 4,98/10 tỷ, holders 119,52k, liq/mcap chỉ 0,21%, quét hai đầu này ae cẩn thận!",
-      "chars": 480,
-      "quality_score": 8,
-      "image_path": "~/workspace/square-orbit/posts/sahara-funding-20261227-1532.png",
+      "orbit_text": "Funding OKX -0,839% mà $SAHARA vẫn dựng +21,14% lên 0,004631, short trả tiền để đứng ngược sóng à ae?\n\nVol 24h 91,83 triệu tăng 1.704%, bằng 397,09% vốn hoá 23,1 triệu, FDV 46,31 triệu; perp OKX 0,00441 thấp hơn spot 0,00458 khoảng 3,6%, OI 1,09 triệu.\n\nMình không short ngược funding âm này, cũng không đuổi sát 0,00510; long chờ hồi 0,00435-0,00440 giữ được, thủng 0,00420 kèm vol mình bỏ.\n\nLưu hành 4,98/10 tỷ, holders 119,52k, liq/mcap chỉ 0,21%, quét hai đầu này ae cẩn thận!",
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/sahara-funding-20261227-1532.png",
       "square_url": "orbit-only",
-      "status": "pending",
-      "sources": [
-        "OKX spot+SWAP listed verified live spot 0.004577 open24h 0.003824 hi 0.0051 lo 0.003823 perp 0.004411 funding -0.839% OI $1.086M fresh ~15:32 VN 27/12",
-        "CoinMarketCap screenshot sahara-ai $0.004631 +21.14% mcap $23.1M vol $91.83M +1704% vol/mcap 397.09% liq/mcap 0.21% FDV $46.31M holders 119.52K circ 4.98/10B (microlink; thum.io 403 + mshots also tried; cropped header/right rail/bottom, TradingView+watermark whited, verified visually clean)",
-        "CoinGecko sahara-ai 0.004628 +21.64% mcap $23.16M vol $87.67M FDV $46.43M ATH 0.160529 -97.12% circ 4.989B cross-check; zero external names in text, banned scan clean"
-      ],
-      "prev_verification": "Orbit profile fetch 2026-12-27 15:30 VN region banner only, no posts visible; recent jobs incl jellyjelly-oi-20261227-1458 unverified, do not requeue",
-      "prepared_at_vn": "2026-12-27T15:33:20.169878+07:00",
-      "blocker": "exec execution-risk block on queue clone dir listing; worker did not run git in clone",
-      "queued_at": "2026-12-27T08:34:35Z"
+      "queued_at": "2026-12-27T08:35:33Z",
+      "status": "pending"
     }
   ]
 }
