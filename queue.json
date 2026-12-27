@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "move-reversal-20261227-1208",
-      "text": "Hôm qua còn xanh +46% mà nay $MOVE -22,1% về 0,004374, ai long đuổi đỉnh 0,005817 đang toát mồ hôi ae.\n\nVol 24h 57,82 triệu gấp 2,6 lần vốn hoá 21,85 triệu, OI phái sinh 118,99 triệu gấp 5,4 lần vốn hoá, FDV 43,78 triệu; biên 0,004227-0,005817.\n\nMình chưa bắt đáy vì funding OKX -0,089% còn âm, OI OKX 1,55 triệu; chờ hồi 0,0047-0,0048 hụt lực mới xét short, đóng trên 0,00495 mình bỏ.\n\nLưu hành 4,99/10 tỷ, 7 ngày vẫn +18,6% nên đây là xả sau pump hay mới quét long, ae nghiêng bên nào?",
-      "orbit_text": "Hôm qua còn xanh +46% mà nay $MOVE -22,1% về 0,004374, ai long đuổi đỉnh 0,005817 đang toát mồ hôi ae.\n\nVol 24h 57,82 triệu gấp 2,6 lần vốn hoá 21,85 triệu, OI phái sinh 118,99 triệu gấp 5,4 lần vốn hoá, FDV 43,78 triệu; biên 0,004227-0,005817.\n\nMình chưa bắt đáy vì funding OKX -0,089% còn âm, OI OKX 1,55 triệu; chờ hồi 0,0047-0,0048 hụt lực mới xét short, đóng trên 0,00495 mình bỏ.\n\nLưu hành 4,99/10 tỷ, 7 ngày vẫn +18,6% nên đây là xả sau pump hay mới quét long, ae nghiêng bên nào?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/move-reversal-20261227-1208.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-27T05:08:34Z",
-      "status": "pending"
-    },
-    {
       "id": "tao-burn-20261227-1232",
       "text": "Đốt khoảng 1.044 $TAO/ngày nghe ghê, nhưng chỉ gần 188k đô, chưa bằng 0,14% vol 24h 142,51 triệu đô!\n\nGiá 180,63 đô còn +4,6% sau khi chạm 190,03 rồi trượt 4,9%; vốn hoá 2,119 tỷ, OI toàn thị trường 254,04 triệu, lưu hành 11,733/21 triệu.\n\nMình chờ long 174-176 hơn đuổi 180, funding OKX +0,01% chưa nóng, OI OKX 12,94 triệu; mất 170,95 mình bỏ, lấy lại 186 mới tính phá đỉnh.\n\nĐốt token là điểm cộng thật, nhưng ae đừng trả giá pump cho lượng đốt quá nhỏ so với lực xả ngắn hạn nhé!",
       "orbit_text": "Đốt khoảng 1.044 $TAO/ngày nghe ghê, nhưng chỉ gần 188k đô, chưa bằng 0,14% vol 24h 142,51 triệu đô!\n\nGiá 180,63 đô còn +4,6% sau khi chạm 190,03 rồi trượt 4,9%; vốn hoá 2,119 tỷ, OI toàn thị trường 254,04 triệu, lưu hành 11,733/21 triệu.\n\nMình chờ long 174-176 hơn đuổi 180, funding OKX +0,01% chưa nóng, OI OKX 12,94 triệu; mất 170,95 mình bỏ, lấy lại 186 mới tính phá đỉnh.\n\nĐốt token là điểm cộng thật, nhưng ae đừng trả giá pump cho lượng đốt quá nhỏ so với lực xả ngắn hạn nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/me-oi-20261227-1353.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-27T06:56:07Z",
+      "status": "pending"
+    },
+    {
+      "id": "beat-oi-20261227-1427",
+      "text": "+10,87% lên 0,04866 mà $BEAT vẫn cách đỉnh cũ 11,23 tới -99,57%, ae gọi đây là hồi thật hay chỉ nảy từ đáy?\n\nOI phái sinh 16,13 triệu bằng 88% vốn hoá 18,28 triệu, vol giao ngay 24h chỉ 2,08 triệu; FDV 48,68 triệu gấp 2,66 lần.\n\nMình chưa long đuổi khi funding OKX +0,0192%, OI OKX 2,03 triệu; vol phái sinh OKX 8,54 triệu gấp 4,1 lần giao ngay, chỉ canh hồi 0,0465-0,0475, thủng 0,0455 mình bỏ.\n\nĐỉnh ngày 0,05158 chưa lấy lại mà lao vào long ở đây dễ thành thanh khoản cho phe short lắm!",
+      "orbit_text": "+10,87% lên 0,04866 mà $BEAT vẫn cách đỉnh cũ 11,23 tới -99,57%, ae gọi đây là hồi thật hay chỉ nảy từ đáy?\n\nOI phái sinh 16,13 triệu bằng 88% vốn hoá 18,28 triệu, vol giao ngay 24h chỉ 2,08 triệu; FDV 48,68 triệu gấp 2,66 lần.\n\nMình chưa long đuổi khi funding OKX +0,0192%, OI OKX 2,03 triệu; vol phái sinh OKX 8,54 triệu gấp 4,1 lần giao ngay, chỉ canh hồi 0,0465-0,0475, thủng 0,0455 mình bỏ.\n\nĐỉnh ngày 0,05158 chưa lấy lại mà lao vào long ở đây dễ thành thanh khoản cho phe short lắm!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/beat-oi-20261227-1427.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-27T07:28:05Z",
       "status": "pending"
     }
   ]
