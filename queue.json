@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jellyjelly-oi-20261227-1458",
-      "text": "OI phái sinh 17,146 triệu bằng 64% vốn hoá 26,771 triệu mà $JELLYJELLY +11,1% lên 0,02677, ae thấy long gồng hay short kẹt?\n\nVol 24h chỉ 2,73 triệu, 7 ngày +4,10% nhưng 30 ngày vẫn -32,15%; biên ngày 0,02384-0,02685, giá đang sát đỉnh ngày.\n\nMình chưa long đuổi khi funding OKX +0,005%, OI OKX 0,95 triệu; chờ hồi 0,0258-0,0260 giữ được mới canh, thủng 0,0252 mình bỏ.\n\nLưu hành 999,999 triệu, cách đỉnh cũ 0,473 tới -94,33%, OI dày phá 0,02724 là squeeze hay xả ngược về 0,02401 ae?",
-      "orbit_text": "OI phái sinh 17,146 triệu bằng 64% vốn hoá 26,771 triệu mà $JELLYJELLY +11,1% lên 0,02677, ae thấy long gồng hay short kẹt?\n\nVol 24h chỉ 2,73 triệu, 7 ngày +4,10% nhưng 30 ngày vẫn -32,15%; biên ngày 0,02384-0,02685, giá đang sát đỉnh ngày.\n\nMình chưa long đuổi khi funding OKX +0,005%, OI OKX 0,95 triệu; chờ hồi 0,0258-0,0260 giữ được mới canh, thủng 0,0252 mình bỏ.\n\nLưu hành 999,999 triệu, cách đỉnh cũ 0,473 tới -94,33%, OI dày phá 0,02724 là squeeze hay xả ngược về 0,02401 ae?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/jellyjelly-oi-20261227-1458.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-27T07:59:23Z",
-      "status": "pending"
-    },
-    {
       "id": "sahara-funding-20261227-1532",
       "text": "Funding OKX -0,839% mà $SAHARA vẫn dựng +21,14% lên 0,004631, short trả tiền để đứng ngược sóng à ae?\n\nVol 24h 91,83 triệu tăng 1.704%, bằng 397,09% vốn hoá 23,1 triệu, FDV 46,31 triệu; perp OKX 0,00441 thấp hơn spot 0,00458 khoảng 3,6%, OI 1,09 triệu.\n\nMình không short ngược funding âm này, cũng không đuổi sát 0,00510; long chờ hồi 0,00435-0,00440 giữ được, thủng 0,00420 kèm vol mình bỏ.\n\nLưu hành 4,98/10 tỷ, holders 119,52k, liq/mcap chỉ 0,21%, quét hai đầu này ae cẩn thận!",
       "orbit_text": "Funding OKX -0,839% mà $SAHARA vẫn dựng +21,14% lên 0,004631, short trả tiền để đứng ngược sóng à ae?\n\nVol 24h 91,83 triệu tăng 1.704%, bằng 397,09% vốn hoá 23,1 triệu, FDV 46,31 triệu; perp OKX 0,00441 thấp hơn spot 0,00458 khoảng 3,6%, OI 1,09 triệu.\n\nMình không short ngược funding âm này, cũng không đuổi sát 0,00510; long chờ hồi 0,00435-0,00440 giữ được, thủng 0,00420 kèm vol mình bỏ.\n\nLưu hành 4,98/10 tỷ, holders 119,52k, liq/mcap chỉ 0,21%, quét hai đầu này ae cẩn thận!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/joe-rebound-20261227-1637.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-27T09:36:21Z",
+      "status": "pending"
+    },
+    {
+      "id": "allo-oi-20261227-1702",
+      "text": "Tháng +47,5% mà tuần chỉ +0,53%, $ALLO +6,8% lên 0,1795 sát đỉnh ngày 0,1821 ae.\n\nVol 24h 5,971 triệu bằng 12,6% vốn hoá 47,248 triệu, OI phái sinh 23,687 triệu bằng nửa vốn hoá, FDV 141,67 triệu gấp 3 lần.\n\nMình chưa đuổi long sát đỉnh, chỉ nghiêng long khi giữ 0,175 và phá 0,1821 kèm vol, funding OKX +0,005%, OI OKX 2,346 triệu; thủng 0,171 mình bỏ.\n\nLưu hành 263,236/789,297 triệu, trần 1 tỷ, cách đỉnh lịch sử -88,77%, phá đỉnh là còn chạy nữa ae!",
+      "orbit_text": "Tháng +47,5% mà tuần chỉ +0,53%, $ALLO +6,8% lên 0,1795 sát đỉnh ngày 0,1821 ae.\n\nVol 24h 5,971 triệu bằng 12,6% vốn hoá 47,248 triệu, OI phái sinh 23,687 triệu bằng nửa vốn hoá, FDV 141,67 triệu gấp 3 lần.\n\nMình chưa đuổi long sát đỉnh, chỉ nghiêng long khi giữ 0,175 và phá 0,1821 kèm vol, funding OKX +0,005%, OI OKX 2,346 triệu; thủng 0,171 mình bỏ.\n\nLưu hành 263,236/789,297 triệu, trần 1 tỷ, cách đỉnh lịch sử -88,77%, phá đỉnh là còn chạy nữa ae!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/allo-oi-20261227-1702.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-27T10:02:22Z",
       "status": "pending"
     }
   ]
