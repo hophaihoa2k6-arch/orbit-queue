@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "anime-funding-20261227-1022",
-      "text": "Funding OKX của $ANIME âm tới -0,182% mà giá vẫn +8,0% lên 0,002195, short đang trả phí rất nặng ae.\n\nVol 24h 12,612 triệu còn cao hơn vốn hoá 12,157 triệu, OI phái sinh 6,446 triệu bằng 53% vốn hoá; biên ngày 0,002007-0,002212, chưa rõ tin riêng.\n\nMình chỉ canh ép short nếu giữ trên 0,00210 vì OI OKX mới 0,333 triệu, mỏng hơn mặt bằng chung; mất 0,00205 mình bỏ, qua 0,002212 mới tính tiếp.\n\nLưu hành 5,539/10 tỷ, FDV 21,949 triệu, short đông thế này một nhịp quét nữa là cháy khét!",
-      "orbit_text": "Funding OKX của $ANIME âm tới -0,182% mà giá vẫn +8,0% lên 0,002195, short đang trả phí rất nặng ae.\n\nVol 24h 12,612 triệu còn cao hơn vốn hoá 12,157 triệu, OI phái sinh 6,446 triệu bằng 53% vốn hoá; biên ngày 0,002007-0,002212, chưa rõ tin riêng.\n\nMình chỉ canh ép short nếu giữ trên 0,00210 vì OI OKX mới 0,333 triệu, mỏng hơn mặt bằng chung; mất 0,00205 mình bỏ, qua 0,002212 mới tính tiếp.\n\nLưu hành 5,539/10 tỷ, FDV 21,949 triệu, short đông thế này một nhịp quét nữa là cháy khét!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/anime-funding-20261227-1022.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-27T03:22:41Z",
-      "status": "pending"
-    },
-    {
       "id": "api3-funding-20261227-1048",
       "text": "Funding OKX -0,113% mà $API3 vẫn +4,4% lên 0,1544, short trả phí vậy sao giá chưa chịu gãy ae?\n\nVol 24h 11,079 triệu bằng 42,9% vốn hoá 25,817 triệu, OI phái sinh 7,592 triệu; biên ngày 0,1453-0,1598, 7 ngày +3,24% nhưng 30 ngày vẫn -16,19%.\n\nMình canh ép short nếu giữ trên 0,152, không đuổi sát 0,1598; mất 0,150 mình bỏ, đóng trên 0,1598 mới tính nhịp tiếp.\n\nLưu hành 167,217/200 triệu, FDV 30,879 triệu, từ đỉnh 10,3 vẫn -98,5% — ae thấy short đang kẹt hay đây chỉ là hồi kỹ thuật?",
       "orbit_text": "Funding OKX -0,113% mà $API3 vẫn +4,4% lên 0,1544, short trả phí vậy sao giá chưa chịu gãy ae?\n\nVol 24h 11,079 triệu bằng 42,9% vốn hoá 25,817 triệu, OI phái sinh 7,592 triệu; biên ngày 0,1453-0,1598, 7 ngày +3,24% nhưng 30 ngày vẫn -16,19%.\n\nMình canh ép short nếu giữ trên 0,152, không đuổi sát 0,1598; mất 0,150 mình bỏ, đóng trên 0,1598 mới tính nhịp tiếp.\n\nLưu hành 167,217/200 triệu, FDV 30,879 triệu, từ đỉnh 10,3 vẫn -98,5% — ae thấy short đang kẹt hay đây chỉ là hồi kỹ thuật?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/move-reversal-20261227-1208.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-27T05:08:34Z",
+      "status": "pending"
+    },
+    {
+      "id": "tao-burn-20261227-1232",
+      "text": "Đốt khoảng 1.044 $TAO/ngày nghe ghê, nhưng chỉ gần 188k đô, chưa bằng 0,14% vol 24h 142,51 triệu đô!\n\nGiá 180,63 đô còn +4,6% sau khi chạm 190,03 rồi trượt 4,9%; vốn hoá 2,119 tỷ, OI toàn thị trường 254,04 triệu, lưu hành 11,733/21 triệu.\n\nMình chờ long 174-176 hơn đuổi 180, funding OKX +0,01% chưa nóng, OI OKX 12,94 triệu; mất 170,95 mình bỏ, lấy lại 186 mới tính phá đỉnh.\n\nĐốt token là điểm cộng thật, nhưng ae đừng trả giá pump cho lượng đốt quá nhỏ so với lực xả ngắn hạn nhé!",
+      "orbit_text": "Đốt khoảng 1.044 $TAO/ngày nghe ghê, nhưng chỉ gần 188k đô, chưa bằng 0,14% vol 24h 142,51 triệu đô!\n\nGiá 180,63 đô còn +4,6% sau khi chạm 190,03 rồi trượt 4,9%; vốn hoá 2,119 tỷ, OI toàn thị trường 254,04 triệu, lưu hành 11,733/21 triệu.\n\nMình chờ long 174-176 hơn đuổi 180, funding OKX +0,01% chưa nóng, OI OKX 12,94 triệu; mất 170,95 mình bỏ, lấy lại 186 mới tính phá đỉnh.\n\nĐốt token là điểm cộng thật, nhưng ae đừng trả giá pump cho lượng đốt quá nhỏ so với lực xả ngắn hạn nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/tao-burn-20261227-1232.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-27T05:33:39Z",
       "status": "pending"
     }
   ]
