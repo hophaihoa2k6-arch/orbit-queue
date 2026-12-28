@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "core-funding-20261228-0803",
-      "text": "Pump +23,8% lên 0,008053 mà funding OKX vẫn -0,289%, short $CORE đang phải trả phí khá chát ae.\n\nVol 24h 11,74 triệu bằng 92,2% vốn hoá 12,68 triệu, FDV 16,91 triệu; tuần +48,8% nhưng tháng vẫn -11,6%, lưu hành 1,575/2,1 tỷ.\n\nMình không short đuổi khi funding âm sâu, cũng chưa long sát đỉnh ngày 0,008449; chờ hồi giữ 0,0076-0,0078 mới xét long, thủng 0,0073 kèm vol mình bỏ.\n\nOI OKX mới 1,07 triệu nên cú quét hai đầu còn dễ, ae đừng để một cây nến xanh kéo vào đúng đỉnh ngắn hạn nhé!",
-      "orbit_text": "Pump +23,8% lên 0,008053 mà funding OKX vẫn -0,289%, short $CORE đang phải trả phí khá chát ae.\n\nVol 24h 11,74 triệu bằng 92,2% vốn hoá 12,68 triệu, FDV 16,91 triệu; tuần +48,8% nhưng tháng vẫn -11,6%, lưu hành 1,575/2,1 tỷ.\n\nMình không short đuổi khi funding âm sâu, cũng chưa long sát đỉnh ngày 0,008449; chờ hồi giữ 0,0076-0,0078 mới xét long, thủng 0,0073 kèm vol mình bỏ.\n\nOI OKX mới 1,07 triệu nên cú quét hai đầu còn dễ, ae đừng để một cây nến xanh kéo vào đúng đỉnh ngắn hạn nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/core-funding-20261228-0803.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-28T01:04:00Z",
-      "status": "pending"
-    },
-    {
       "id": "river-funding-20261228-0823",
       "text": "Funding OKX +0,048% mà $RIVER mới +11,55% lên 1,35 đô, long trả phí khá đắt so với đà này.\n\nVol 24h 10,72 triệu đô tăng 42,58%, vốn hoá 55,83 triệu, vol/vốn hoá 19,17% còn thanh khoản/vốn hoá chỉ 1,91%; đỉnh 1,4462 đã bị xả xuống.\n\nMình không đuổi long 1,35, chờ hồi 1,27-1,29 giữ được mới xét vì OI OKX 7,47 triệu, FDV 135,85 triệu; thủng 1,22 kèm vol mình bỏ, lấy lại 1,40 mới tính tiếp.\n\nLưu hành 41,28/100 triệu, ae thấy funding nóng là còn ép short hay long sắp bị quét ngược?",
       "orbit_text": "Funding OKX +0,048% mà $RIVER mới +11,55% lên 1,35 đô, long trả phí khá đắt so với đà này.\n\nVol 24h 10,72 triệu đô tăng 42,58%, vốn hoá 55,83 triệu, vol/vốn hoá 19,17% còn thanh khoản/vốn hoá chỉ 1,91%; đỉnh 1,4462 đã bị xả xuống.\n\nMình không đuổi long 1,35, chờ hồi 1,27-1,29 giữ được mới xét vì OI OKX 7,47 triệu, FDV 135,85 triệu; thủng 1,22 kèm vol mình bỏ, lấy lại 1,40 mới tính tiếp.\n\nLưu hành 41,28/100 triệu, ae thấy funding nóng là còn ép short hay long sắp bị quét ngược?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/strk-pullback-20261228-0938.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-28T02:39:05Z",
+      "status": "pending"
+    },
+    {
+      "id": "ctc-migration-20261228-1004",
+      "text": "Mai 29/12 bắt đầu chuyển $CTC sang mạng chính, OKX cũng tham gia mà giá đã +7,26% lên 0,06398 ae.\n\nVol 24h 3,1 triệu đô tăng 36,86%, bằng 8,58% vốn hoá 35,61 triệu; holders 852,14 nghìn ví nhưng thanh khoản/vốn hoá gần 0%.\n\nMình chưa đuổi long sát đỉnh ngày 0,06659, chỉ canh khi giữ trên 0,062 và vol còn tăng; thủng 0,060 mình bỏ vì nạp/rút có thể tạm dừng quanh đợt chuyển.\n\nSố dư được chuyển 1:1 không đổi, ae giữ trên OKX chờ chuyển hay chốt trước khi biến động nạp rút?",
+      "orbit_text": "Mai 29/12 bắt đầu chuyển $CTC sang mạng chính, OKX cũng tham gia mà giá đã +7,26% lên 0,06398 ae.\n\nVol 24h 3,1 triệu đô tăng 36,86%, bằng 8,58% vốn hoá 35,61 triệu; holders 852,14 nghìn ví nhưng thanh khoản/vốn hoá gần 0%.\n\nMình chưa đuổi long sát đỉnh ngày 0,06659, chỉ canh khi giữ trên 0,062 và vol còn tăng; thủng 0,060 mình bỏ vì nạp/rút có thể tạm dừng quanh đợt chuyển.\n\nSố dư được chuyển 1:1 không đổi, ae giữ trên OKX chờ chuyển hay chốt trước khi biến động nạp rút?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ctc-migration-20261228-1004.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-28T03:05:23Z",
       "status": "pending"
     }
   ]
