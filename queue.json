@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zil-oi-20261228-1202",
-      "text": "Đỉnh ngày 0,001146 rồi lùi về 0,001085 mà $ZIL vẫn +10,8%, chưa xả hết ae.\n\nVol 24h 10,747 triệu bằng 51% vốn hoá 21,161 triệu, OI phái sinh 11,521 triệu; FDV 22,428 triệu, lưu hành 19,514/21 tỷ nên pha loãng thấp.\n\nMình chưa short đuổi khi funding OKX -0,048% short phải trả phí, OI OKX 892 nghìn; chờ hồi 0,00104-0,00106 giữ được mới xét long, thủng 0,00102 mình bỏ.\n\n7 ngày +23,4%, 30 ngày +24,2% mà vẫn cách đỉnh 0,255 tới -99,6%, ae đừng thấy xanh là đuổi sát đỉnh nhé!",
-      "orbit_text": "Đỉnh ngày 0,001146 rồi lùi về 0,001085 mà $ZIL vẫn +10,8%, chưa xả hết ae.\n\nVol 24h 10,747 triệu bằng 51% vốn hoá 21,161 triệu, OI phái sinh 11,521 triệu; FDV 22,428 triệu, lưu hành 19,514/21 tỷ nên pha loãng thấp.\n\nMình chưa short đuổi khi funding OKX -0,048% short phải trả phí, OI OKX 892 nghìn; chờ hồi 0,00104-0,00106 giữ được mới xét long, thủng 0,00102 mình bỏ.\n\n7 ngày +23,4%, 30 ngày +24,2% mà vẫn cách đỉnh 0,255 tới -99,6%, ae đừng thấy xanh là đuổi sát đỉnh nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zil-oi-20261228-1202.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-28T05:02:34Z",
-      "status": "pending"
-    },
-    {
       "id": "zro-tvl-20261228-1227",
       "text": "TVL 7,026 tỷ đô gấp gần 19 lần vốn hoá 370,23 triệu mà $ZRO vẫn -7,6% về 0,565, long bắt đáy gồng mệt thật ae!\n\nVol 24h 45,95 triệu, OI phái sinh 57,33 triệu bằng 15,5% vốn hoá, biên ngày 0,5563-0,6291; 7 ngày -17,8%, 30 ngày -48%.\n\nMình chưa long vội, funding OKX -0,006% gần trung tính, OI OKX 2,41 triệu; giữ được 0,5563 rồi lấy lại 0,58-0,59 mới xét long, thủng 0,55 mình bỏ.\n\nLưu hành 655,416/1.000 triệu, cách đỉnh 7,47 đô tới -92,4% nên ae đừng thấy rẻ là bắt dao rơi nhé!",
       "orbit_text": "TVL 7,026 tỷ đô gấp gần 19 lần vốn hoá 370,23 triệu mà $ZRO vẫn -7,6% về 0,565, long bắt đáy gồng mệt thật ae!\n\nVol 24h 45,95 triệu, OI phái sinh 57,33 triệu bằng 15,5% vốn hoá, biên ngày 0,5563-0,6291; 7 ngày -17,8%, 30 ngày -48%.\n\nMình chưa long vội, funding OKX -0,006% gần trung tính, OI OKX 2,41 triệu; giữ được 0,5563 rồi lấy lại 0,58-0,59 mới xét long, thủng 0,55 mình bỏ.\n\nLưu hành 655,416/1.000 triệu, cách đỉnh 7,47 đô tới -92,4% nên ae đừng thấy rẻ là bắt dao rơi nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/magic-funding-20261228-1347.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-28T06:48:10Z",
+      "status": "pending"
+    },
+    {
+      "id": "zora-oi-20261228-1419",
+      "text": "OI phái sinh 6,359 triệu bằng 41% vốn hoá 15,539 triệu, $ZORA vẫn rớt -9,6% về 0,003476 sát đáy ngày ae.\n\nVol 24h 8,553 triệu bằng 55% vốn hoá, FDV 34,764 triệu gấp 2,24 lần, lưu hành 4,47/10 tỷ; chưa rõ tin riêng, tuần còn +1,55% còn tháng -14,32%.\n\nMình chưa bắt long vì funding OKX +0,0009% chưa âm, OI OKX chỉ 0,201 triệu; chỉ canh hồi nếu giữ 0,00346 và lấy lại 0,0036, thủng đáy mình bỏ kèo.\n\nĐỉnh ngày 0,003857 còn xa mà lao vào bắt đáy lúc này dễ bị quét thêm một nhịp nữa lắm!",
+      "orbit_text": "OI phái sinh 6,359 triệu bằng 41% vốn hoá 15,539 triệu, $ZORA vẫn rớt -9,6% về 0,003476 sát đáy ngày ae.\n\nVol 24h 8,553 triệu bằng 55% vốn hoá, FDV 34,764 triệu gấp 2,24 lần, lưu hành 4,47/10 tỷ; chưa rõ tin riêng, tuần còn +1,55% còn tháng -14,32%.\n\nMình chưa bắt long vì funding OKX +0,0009% chưa âm, OI OKX chỉ 0,201 triệu; chỉ canh hồi nếu giữ 0,00346 và lấy lại 0,0036, thủng đáy mình bỏ kèo.\n\nĐỉnh ngày 0,003857 còn xa mà lao vào bắt đáy lúc này dễ bị quét thêm một nhịp nữa lắm!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zora-oi-20261228-1419.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-28T07:19:39Z",
       "status": "pending"
     }
   ]
