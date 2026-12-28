@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "strk-pullback-20261228-0938",
-      "text": "Đỉnh 0,06748 rồi rơi về 0,05804, $STRK đã xả gần 14% từ đỉnh dù 24h chỉ -5% ae.\n\nVol 24h 142,959 triệu bằng 30,5% vốn hoá 468,68 triệu, OI phái sinh 200,127 triệu; 7 ngày còn +6,60%, 30 ngày +81,29%, chưa rõ tin riêng.\n\nMình chưa bắt long vội khi funding OKX +0,005%, OI OKX 15,939 triệu; giữ 0,05715 và lấy lại 0,060 mới canh hồi, thủng 0,0565 kèm vol mình bỏ.\n\nLưu hành 8,076/10,205 tỷ, FDV 592,279 triệu, kéo mạnh cả tháng rồi xả kiểu này ae đừng fomo đuổi giá nhé!",
-      "orbit_text": "Đỉnh 0,06748 rồi rơi về 0,05804, $STRK đã xả gần 14% từ đỉnh dù 24h chỉ -5% ae.\n\nVol 24h 142,959 triệu bằng 30,5% vốn hoá 468,68 triệu, OI phái sinh 200,127 triệu; 7 ngày còn +6,60%, 30 ngày +81,29%, chưa rõ tin riêng.\n\nMình chưa bắt long vội khi funding OKX +0,005%, OI OKX 15,939 triệu; giữ 0,05715 và lấy lại 0,060 mới canh hồi, thủng 0,0565 kèm vol mình bỏ.\n\nLưu hành 8,076/10,205 tỷ, FDV 592,279 triệu, kéo mạnh cả tháng rồi xả kiểu này ae đừng fomo đuổi giá nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/strk-pullback-20261228-0938.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-28T02:39:05Z",
-      "status": "pending"
-    },
-    {
       "id": "ctc-migration-20261228-1004",
       "text": "Mai 29/12 bắt đầu chuyển $CTC sang mạng chính, OKX cũng tham gia mà giá đã +7,26% lên 0,06398 ae.\n\nVol 24h 3,1 triệu đô tăng 36,86%, bằng 8,58% vốn hoá 35,61 triệu; holders 852,14 nghìn ví nhưng thanh khoản/vốn hoá gần 0%.\n\nMình chưa đuổi long sát đỉnh ngày 0,06659, chỉ canh khi giữ trên 0,062 và vol còn tăng; thủng 0,060 mình bỏ vì nạp/rút có thể tạm dừng quanh đợt chuyển.\n\nSố dư được chuyển 1:1 không đổi, ae giữ trên OKX chờ chuyển hay chốt trước khi biến động nạp rút?",
       "orbit_text": "Mai 29/12 bắt đầu chuyển $CTC sang mạng chính, OKX cũng tham gia mà giá đã +7,26% lên 0,06398 ae.\n\nVol 24h 3,1 triệu đô tăng 36,86%, bằng 8,58% vốn hoá 35,61 triệu; holders 852,14 nghìn ví nhưng thanh khoản/vốn hoá gần 0%.\n\nMình chưa đuổi long sát đỉnh ngày 0,06659, chỉ canh khi giữ trên 0,062 và vol còn tăng; thủng 0,060 mình bỏ vì nạp/rút có thể tạm dừng quanh đợt chuyển.\n\nSố dư được chuyển 1:1 không đổi, ae giữ trên OKX chờ chuyển hay chốt trước khi biến động nạp rút?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/bigtime-oi-20261228-1133.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-28T04:33:50Z",
+      "status": "pending"
+    },
+    {
+      "id": "zil-oi-20261228-1202",
+      "text": "Đỉnh ngày 0,001146 rồi lùi về 0,001085 mà $ZIL vẫn +10,8%, chưa xả hết ae.\n\nVol 24h 10,747 triệu bằng 51% vốn hoá 21,161 triệu, OI phái sinh 11,521 triệu; FDV 22,428 triệu, lưu hành 19,514/21 tỷ nên pha loãng thấp.\n\nMình chưa short đuổi khi funding OKX -0,048% short phải trả phí, OI OKX 892 nghìn; chờ hồi 0,00104-0,00106 giữ được mới xét long, thủng 0,00102 mình bỏ.\n\n7 ngày +23,4%, 30 ngày +24,2% mà vẫn cách đỉnh 0,255 tới -99,6%, ae đừng thấy xanh là đuổi sát đỉnh nhé!",
+      "orbit_text": "Đỉnh ngày 0,001146 rồi lùi về 0,001085 mà $ZIL vẫn +10,8%, chưa xả hết ae.\n\nVol 24h 10,747 triệu bằng 51% vốn hoá 21,161 triệu, OI phái sinh 11,521 triệu; FDV 22,428 triệu, lưu hành 19,514/21 tỷ nên pha loãng thấp.\n\nMình chưa short đuổi khi funding OKX -0,048% short phải trả phí, OI OKX 892 nghìn; chờ hồi 0,00104-0,00106 giữ được mới xét long, thủng 0,00102 mình bỏ.\n\n7 ngày +23,4%, 30 ngày +24,2% mà vẫn cách đỉnh 0,255 tới -99,6%, ae đừng thấy xanh là đuổi sát đỉnh nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zil-oi-20261228-1202.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-28T05:02:34Z",
       "status": "pending"
     }
   ]
