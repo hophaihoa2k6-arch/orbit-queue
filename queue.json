@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ctc-migration-20261228-1004",
-      "text": "Mai 29/12 bắt đầu chuyển $CTC sang mạng chính, OKX cũng tham gia mà giá đã +7,26% lên 0,06398 ae.\n\nVol 24h 3,1 triệu đô tăng 36,86%, bằng 8,58% vốn hoá 35,61 triệu; holders 852,14 nghìn ví nhưng thanh khoản/vốn hoá gần 0%.\n\nMình chưa đuổi long sát đỉnh ngày 0,06659, chỉ canh khi giữ trên 0,062 và vol còn tăng; thủng 0,060 mình bỏ vì nạp/rút có thể tạm dừng quanh đợt chuyển.\n\nSố dư được chuyển 1:1 không đổi, ae giữ trên OKX chờ chuyển hay chốt trước khi biến động nạp rút?",
-      "orbit_text": "Mai 29/12 bắt đầu chuyển $CTC sang mạng chính, OKX cũng tham gia mà giá đã +7,26% lên 0,06398 ae.\n\nVol 24h 3,1 triệu đô tăng 36,86%, bằng 8,58% vốn hoá 35,61 triệu; holders 852,14 nghìn ví nhưng thanh khoản/vốn hoá gần 0%.\n\nMình chưa đuổi long sát đỉnh ngày 0,06659, chỉ canh khi giữ trên 0,062 và vol còn tăng; thủng 0,060 mình bỏ vì nạp/rút có thể tạm dừng quanh đợt chuyển.\n\nSố dư được chuyển 1:1 không đổi, ae giữ trên OKX chờ chuyển hay chốt trước khi biến động nạp rút?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ctc-migration-20261228-1004.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-28T03:05:23Z",
-      "status": "pending"
-    },
-    {
       "id": "axis-funding-20261228-1035",
       "text": "Funding OKX -0,30% mà $AXIS vẫn +15,8% lên 0,07711, short trả phí cỡ này giá chưa chịu quay đầu ae.\n\nVol 24h 12,337 triệu bằng 95,8% vốn hoá 12,878 triệu, OI phái sinh 13,42 triệu còn lớn hơn cả vốn hoá; biên ngày 0,06584-0,08002.\n\nMình canh ép short nếu giữ trên 0,074, không đuổi sát 0,08002; mất 0,072 mình bỏ, đóng trên 0,08002 mới tính nhịp tiếp.\n\nLưu hành 165/1.000 triệu, FDV 78,048 triệu gấp 6 lần vốn hoá — ae thấy short đang kẹt thật hay chỉ là bẫy kéo xả?",
       "orbit_text": "Funding OKX -0,30% mà $AXIS vẫn +15,8% lên 0,07711, short trả phí cỡ này giá chưa chịu quay đầu ae.\n\nVol 24h 12,337 triệu bằng 95,8% vốn hoá 12,878 triệu, OI phái sinh 13,42 triệu còn lớn hơn cả vốn hoá; biên ngày 0,06584-0,08002.\n\nMình canh ép short nếu giữ trên 0,074, không đuổi sát 0,08002; mất 0,072 mình bỏ, đóng trên 0,08002 mới tính nhịp tiếp.\n\nLưu hành 165/1.000 triệu, FDV 78,048 triệu gấp 6 lần vốn hoá — ae thấy short đang kẹt thật hay chỉ là bẫy kéo xả?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zil-oi-20261228-1202.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-28T05:02:34Z",
+      "status": "pending"
+    },
+    {
+      "id": "zro-tvl-20261228-1227",
+      "text": "TVL 7,026 tỷ đô gấp gần 19 lần vốn hoá 370,23 triệu mà $ZRO vẫn -7,6% về 0,565, long bắt đáy gồng mệt thật ae!\n\nVol 24h 45,95 triệu, OI phái sinh 57,33 triệu bằng 15,5% vốn hoá, biên ngày 0,5563-0,6291; 7 ngày -17,8%, 30 ngày -48%.\n\nMình chưa long vội, funding OKX -0,006% gần trung tính, OI OKX 2,41 triệu; giữ được 0,5563 rồi lấy lại 0,58-0,59 mới xét long, thủng 0,55 mình bỏ.\n\nLưu hành 655,416/1.000 triệu, cách đỉnh 7,47 đô tới -92,4% nên ae đừng thấy rẻ là bắt dao rơi nhé!",
+      "orbit_text": "TVL 7,026 tỷ đô gấp gần 19 lần vốn hoá 370,23 triệu mà $ZRO vẫn -7,6% về 0,565, long bắt đáy gồng mệt thật ae!\n\nVol 24h 45,95 triệu, OI phái sinh 57,33 triệu bằng 15,5% vốn hoá, biên ngày 0,5563-0,6291; 7 ngày -17,8%, 30 ngày -48%.\n\nMình chưa long vội, funding OKX -0,006% gần trung tính, OI OKX 2,41 triệu; giữ được 0,5563 rồi lấy lại 0,58-0,59 mới xét long, thủng 0,55 mình bỏ.\n\nLưu hành 655,416/1.000 triệu, cách đỉnh 7,47 đô tới -92,4% nên ae đừng thấy rẻ là bắt dao rơi nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zro-tvl-20261228-1227.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-28T05:27:54Z",
       "status": "pending"
     }
   ]
