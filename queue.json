@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "stx-funding-20261228-1319",
-      "text": "Funding OKX âm -0,0321% mà $STX vẫn sát đáy 0,1709, short đang đông nhưng giá chưa chịu bật ae.\n\nVol 24h 7,82 triệu đô tăng 52,88% vẫn chỉ bằng 2,4% vốn hoá 324,14 triệu, 7 ngày -11,23% và 30 ngày -34,90%, chưa rõ tin riêng.\n\nMình chưa short đuổi quanh 0,1711, chỉ nghiêng long ngắn nếu giữ 0,1706-0,1709 rồi lấy lại 0,1750 kèm vol; thủng 0,1700 mình bỏ.\n\nOI OKX chỉ 1,40 triệu, lưu hành 1,89/1,89 tỷ nên FDV bằng vốn hoá, cú này dễ squeeze nếu short chen nhau quá đông!",
-      "orbit_text": "Funding OKX âm -0,0321% mà $STX vẫn sát đáy 0,1709, short đang đông nhưng giá chưa chịu bật ae.\n\nVol 24h 7,82 triệu đô tăng 52,88% vẫn chỉ bằng 2,4% vốn hoá 324,14 triệu, 7 ngày -11,23% và 30 ngày -34,90%, chưa rõ tin riêng.\n\nMình chưa short đuổi quanh 0,1711, chỉ nghiêng long ngắn nếu giữ 0,1706-0,1709 rồi lấy lại 0,1750 kèm vol; thủng 0,1700 mình bỏ.\n\nOI OKX chỉ 1,40 triệu, lưu hành 1,89/1,89 tỷ nên FDV bằng vốn hoá, cú này dễ squeeze nếu short chen nhau quá đông!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/stx-funding-20261228-1319.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-28T06:20:12Z",
-      "status": "pending"
-    },
-    {
       "id": "magic-funding-20261228-1347",
       "text": "$MAGIC rớt -10,26% về 0,07075 sát đáy ngày 0,0701 mà funding OKX vẫn -0,017%, short đang trả tiền để giữ vị thế ae?\n\nVol 24h 2,5 triệu giảm 59,37% bằng 10,53% vốn hoá 23,96 triệu, FDV 24,6 triệu; OI OKX 1,26 triệu, tuần -11,43% còn tháng vẫn +5,08%.\n\nMình chưa short đuổi ở đáy, chỉ nghiêng short hồi nếu giá không lấy lại 0,074, còn giữ được trên vùng này mình bỏ kèo vì funding âm dễ squeeze ngược.\n\nAe thấy cú rớt này là xả thật hay chỉ rũ long trước khi bật lại?",
       "orbit_text": "$MAGIC rớt -10,26% về 0,07075 sát đáy ngày 0,0701 mà funding OKX vẫn -0,017%, short đang trả tiền để giữ vị thế ae?\n\nVol 24h 2,5 triệu giảm 59,37% bằng 10,53% vốn hoá 23,96 triệu, FDV 24,6 triệu; OI OKX 1,26 triệu, tuần -11,43% còn tháng vẫn +5,08%.\n\nMình chưa short đuổi ở đáy, chỉ nghiêng short hồi nếu giá không lấy lại 0,074, còn giữ được trên vùng này mình bỏ kèo vì funding âm dễ squeeze ngược.\n\nAe thấy cú rớt này là xả thật hay chỉ rũ long trước khi bật lại?",
@@ -34,6 +25,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/aeon-oi-20261228-1449.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-28T07:51:39Z",
+      "status": "pending"
+    },
+    {
+      "id": "pyth-funding-20261228-1517",
+      "text": "Rơi từ 0,0407 về sát đáy ngày 0,03621, $PYTH -9,4% trong 24h mà vol chỉ 8,334 triệu, ae thấy xả thật hay rũ long?\n\nVốn hoá còn 285,129 triệu, FDV 362,07 triệu, OI phái sinh 21,575 triệu; tuần -13,88%, tháng -22,10%, lưu hành 7,875/10 tỷ.\n\nMình chưa bắt long khi funding OKX -0,0092% mới âm nhẹ, OI OKX 1,210 triệu; chờ giữ 0,03614 và lấy lại 0,0372 mới canh, thủng 0,0358 mình bỏ.\n\nCách đỉnh cũ 1,20 tới -96,97%, giá nằm đáy mà short chưa đông hẳn, cú hồi nếu có sẽ rất gắt đấy ae!",
+      "orbit_text": "Rơi từ 0,0407 về sát đáy ngày 0,03621, $PYTH -9,4% trong 24h mà vol chỉ 8,334 triệu, ae thấy xả thật hay rũ long?\n\nVốn hoá còn 285,129 triệu, FDV 362,07 triệu, OI phái sinh 21,575 triệu; tuần -13,88%, tháng -22,10%, lưu hành 7,875/10 tỷ.\n\nMình chưa bắt long khi funding OKX -0,0092% mới âm nhẹ, OI OKX 1,210 triệu; chờ giữ 0,03614 và lấy lại 0,0372 mới canh, thủng 0,0358 mình bỏ.\n\nCách đỉnh cũ 1,20 tới -96,97%, giá nằm đáy mà short chưa đông hẳn, cú hồi nếu có sẽ rất gắt đấy ae!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/pyth-funding-20261228-1517.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-28T08:21:03Z",
       "status": "pending"
     }
   ]
