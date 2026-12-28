@@ -17,6 +17,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-28T01:23:38Z",
       "status": "pending"
+    },
+    {
+      "id": "o-funding-20261228-0848",
+      "text": "Funding âm tới -0,199% mà $O vẫn -8,82% về 0,1712, short đang trả phí đắt để giữ lệnh ae.\n\nVol 24h 17,89 triệu đô giảm 16,39%, bằng 65,02% vốn hoá 27,39 triệu; thanh khoản chỉ 0,47% vốn hoá, 7 ngày -62,2%, chưa rõ tin riêng.\n\nMình chưa short đuổi sát đáy 0,168 vì OI OKX 1,16 triệu, funding âm sâu dễ quét hồi 0,178-0,183; chỉ xét short ở đó, đóng trên 0,189 mình bỏ.\n\nLưu hành 160/1.000 triệu, FDV 171,2 triệu, từ đỉnh 1,37 đã -87,5%, đoạn này bắt dao hay short đuổi đều dễ cháy ae nhé!",
+      "orbit_text": "Funding âm tới -0,199% mà $O vẫn -8,82% về 0,1712, short đang trả phí đắt để giữ lệnh ae.\n\nVol 24h 17,89 triệu đô giảm 16,39%, bằng 65,02% vốn hoá 27,39 triệu; thanh khoản chỉ 0,47% vốn hoá, 7 ngày -62,2%, chưa rõ tin riêng.\n\nMình chưa short đuổi sát đáy 0,168 vì OI OKX 1,16 triệu, funding âm sâu dễ quét hồi 0,178-0,183; chỉ xét short ở đó, đóng trên 0,189 mình bỏ.\n\nLưu hành 160/1.000 triệu, FDV 171,2 triệu, từ đỉnh 1,37 đã -87,5%, đoạn này bắt dao hay short đuổi đều dễ cháy ae nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/o-funding-20261228-0848.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-28T01:47:29Z",
+      "status": "pending"
     }
   ]
 }
