@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "arb-funding-20261228-1748",
-      "text": "Funding âm mà giá vẫn cắm đầu, $ARB về 0,09555 giảm 8,94% trong 24h ae.\n\nVol 24h 71,18 triệu tăng 33,99%, bằng 10,32% vốn hoá 688,45 triệu; 7 ngày -10,52%, 30 ngày -14,58%, chưa rõ tin riêng.\n\nMình chưa vội long bắt đáy khi funding OKX -0,013%, OI OKX 8,161 triệu; giữ 0,0955 và lấy lại 0,0985 kèm vol mới canh hồi, thủng 0,0945 mình bỏ.\n\nLưu hành 7,2/10 tỷ, FDV 955,5 triệu, từ đỉnh 2,39 đã -95,99%, short đang thắng thế này ae đừng vội đỡ dao nhé!",
-      "orbit_text": "Funding âm mà giá vẫn cắm đầu, $ARB về 0,09555 giảm 8,94% trong 24h ae.\n\nVol 24h 71,18 triệu tăng 33,99%, bằng 10,32% vốn hoá 688,45 triệu; 7 ngày -10,52%, 30 ngày -14,58%, chưa rõ tin riêng.\n\nMình chưa vội long bắt đáy khi funding OKX -0,013%, OI OKX 8,161 triệu; giữ 0,0955 và lấy lại 0,0985 kèm vol mới canh hồi, thủng 0,0945 mình bỏ.\n\nLưu hành 7,2/10 tỷ, FDV 955,5 triệu, từ đỉnh 2,39 đã -95,99%, short đang thắng thế này ae đừng vội đỡ dao nhé!",
-      "image_url": "https://cdn.statically.io/gh/hophaihoa2k6-arch/orbit-queue/main/images/arb-funding-20261228-1748.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-28T10:48:59Z",
-      "status": "pending"
-    },
-    {
       "id": "ena-vol-20261228-1806",
       "text": "30 ngày vẫn +19,47% mà một phiên $ENA trả -7,62% về 0,1203, vol 223,76 triệu tăng 64,31% thì không còn là chỉnh nhẹ nữa ae.\n\nVol bằng 13,64% vốn hoá 1,63 tỷ, FDV 1,8 tỷ, TVL 5,4 tỷ; funding OKX -0,0004% gần như phẳng, OI OKX 12,79 triệu, biên ngày 0,1201-0,1335, tuần -1,44%.\n\nMình chưa long bắt đáy khi giá sát đáy ngày, chờ giữ 0,120 và lấy lại 0,124 kèm vol mới canh hồi, thủng 0,1195 mình bỏ vì short chưa đông để squeeze.\n\nAe thấy vùng 0,120 giữ được để hồi, hay thủng luôn về 0,115?",
       "orbit_text": "30 ngày vẫn +19,47% mà một phiên $ENA trả -7,62% về 0,1203, vol 223,76 triệu tăng 64,31% thì không còn là chỉnh nhẹ nữa ae.\n\nVol bằng 13,64% vốn hoá 1,63 tỷ, FDV 1,8 tỷ, TVL 5,4 tỷ; funding OKX -0,0004% gần như phẳng, OI OKX 12,79 triệu, biên ngày 0,1201-0,1335, tuần -1,44%.\n\nMình chưa long bắt đáy khi giá sát đáy ngày, chờ giữ 0,120 và lấy lại 0,124 kèm vol mới canh hồi, thủng 0,1195 mình bỏ vì short chưa đông để squeeze.\n\nAe thấy vùng 0,120 giữ được để hồi, hay thủng luôn về 0,115?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.statically.io/gh/hophaihoa2k6-arch/orbit-queue/main/images/nmr-dump-20261228-1923.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-28T12:24:48Z",
+      "status": "pending"
+    },
+    {
+      "id": "h-pump-20261228-1950",
+      "text": "Sát đỉnh ngày 0,004886 mà $H vẫn +23,42% quanh 0,004839, funding OKX +0,025% nghĩa là long đang trả phí để đuổi nhịp kéo này ae.\n\nVol 24h 3,64 triệu đô tăng 172,3%, bằng 31,34% vốn hoá 11,62 triệu, FDV 48,39 triệu gấp hơn 4 lần khi mới lưu hành khoảng 2,4/10 tỷ token.\n\nMình nghiêng chờ retest hơn đuổi đỉnh, giữ được 0,0046 thì đà còn, thủng vùng đó mình bỏ ý định long ngắn hạn và đứng ngoài quan sát.\n\nAe thấy đây là sóng thật hay cú kéo cuối, khi 30 ngày qua $H vẫn đang âm hơn 53%?",
+      "orbit_text": "Sát đỉnh ngày 0,004886 mà $H vẫn +23,42% quanh 0,004839, funding OKX +0,025% nghĩa là long đang trả phí để đuổi nhịp kéo này ae.\n\nVol 24h 3,64 triệu đô tăng 172,3%, bằng 31,34% vốn hoá 11,62 triệu, FDV 48,39 triệu gấp hơn 4 lần khi mới lưu hành khoảng 2,4/10 tỷ token.\n\nMình nghiêng chờ retest hơn đuổi đỉnh, giữ được 0,0046 thì đà còn, thủng vùng đó mình bỏ ý định long ngắn hạn và đứng ngoài quan sát.\n\nAe thấy đây là sóng thật hay cú kéo cuối, khi 30 ngày qua $H vẫn đang âm hơn 53%?",
+      "image_url": "https://cdn.statically.io/gh/hophaihoa2k6-arch/orbit-queue/main/images/h-pump-20261228-1950.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-28T12:49:09Z",
       "status": "pending"
     }
   ]
