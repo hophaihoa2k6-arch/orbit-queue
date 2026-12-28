@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "pyth-funding-20261228-1517",
-      "text": "Rơi từ 0,0407 về sát đáy ngày 0,03621, $PYTH -9,4% trong 24h mà vol chỉ 8,334 triệu, ae thấy xả thật hay rũ long?\n\nVốn hoá còn 285,129 triệu, FDV 362,07 triệu, OI phái sinh 21,575 triệu; tuần -13,88%, tháng -22,10%, lưu hành 7,875/10 tỷ.\n\nMình chưa bắt long khi funding OKX -0,0092% mới âm nhẹ, OI OKX 1,210 triệu; chờ giữ 0,03614 và lấy lại 0,0372 mới canh, thủng 0,0358 mình bỏ.\n\nCách đỉnh cũ 1,20 tới -96,97%, giá nằm đáy mà short chưa đông hẳn, cú hồi nếu có sẽ rất gắt đấy ae!",
-      "orbit_text": "Rơi từ 0,0407 về sát đáy ngày 0,03621, $PYTH -9,4% trong 24h mà vol chỉ 8,334 triệu, ae thấy xả thật hay rũ long?\n\nVốn hoá còn 285,129 triệu, FDV 362,07 triệu, OI phái sinh 21,575 triệu; tuần -13,88%, tháng -22,10%, lưu hành 7,875/10 tỷ.\n\nMình chưa bắt long khi funding OKX -0,0092% mới âm nhẹ, OI OKX 1,210 triệu; chờ giữ 0,03614 và lấy lại 0,0372 mới canh, thủng 0,0358 mình bỏ.\n\nCách đỉnh cũ 1,20 tới -96,97%, giá nằm đáy mà short chưa đông hẳn, cú hồi nếu có sẽ rất gắt đấy ae!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/pyth-funding-20261228-1517.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-28T08:21:03Z",
-      "status": "pending"
-    },
-    {
       "id": "not-funding-20261228-1543",
       "text": "Funding OKX âm -0,0534% mà $NOT vẫn -8,0% về 0,0002673, short trả phí để ép giá sát đáy ae.\n\nVol 24h 6,849 triệu bằng 26% vốn hoá 26,577 triệu, OI phái sinh 19,721 triệu; biên ngày 0,0002618-0,0002958, FDV 27,385 triệu, chưa rõ tin riêng.\n\nMình chưa short đuổi đáy khi funding âm, OI OKX 0,912 triệu; chờ lấy lại 0,000275 giữ được mới xét long hồi, thủng 0,0002618 mình bỏ.\n\nLưu hành 99,429/102,453 tỷ, cách đỉnh 0,02836 tới -99,06%, short đông vậy là squeeze hay xả thêm một nhịp nữa?",
       "orbit_text": "Funding OKX âm -0,0534% mà $NOT vẫn -8,0% về 0,0002673, short trả phí để ép giá sát đáy ae.\n\nVol 24h 6,849 triệu bằng 26% vốn hoá 26,577 triệu, OI phái sinh 19,721 triệu; biên ngày 0,0002618-0,0002958, FDV 27,385 triệu, chưa rõ tin riêng.\n\nMình chưa short đuổi đáy khi funding âm, OI OKX 0,912 triệu; chờ lấy lại 0,000275 giữ được mới xét long hồi, thủng 0,0002618 mình bỏ.\n\nLưu hành 99,429/102,453 tỷ, cách đỉnh 0,02836 tới -99,06%, short đông vậy là squeeze hay xả thêm một nhịp nữa?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/home-vol-20261228-1651.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-28T09:52:03Z",
+      "status": "pending"
+    },
+    {
+      "id": "ake-oi-20261228-1720",
+      "text": "OI phái sinh 18,925 triệu gấp 2,44 lần vốn hoá 7,741 triệu mà $AKE vẫn rớt -13,3% về 0,0003396, long đang kẹt cỡ nào ae?\n\nVol 24h 4,008 triệu bằng 51,8% vốn hoá, FDV 33,959 triệu gấp 4,4 lần; chưa rõ tin riêng, giá trượt từ 0,000398 xuống sát đáy 0,0003331.\n\nMình chưa bắt long vội, funding OKX +0,005%, OI OKX 1,357 triệu; chỉ xét long khi lấy lại 0,000355 kèm vol, thủng 0,000327 mình bỏ.\n\nLưu hành 22,796/100 tỷ, 30 ngày -69,6%, cách đỉnh lịch sử -99,77%; OI dày vậy ép short hay xả tiếp ae?",
+      "orbit_text": "OI phái sinh 18,925 triệu gấp 2,44 lần vốn hoá 7,741 triệu mà $AKE vẫn rớt -13,3% về 0,0003396, long đang kẹt cỡ nào ae?\n\nVol 24h 4,008 triệu bằng 51,8% vốn hoá, FDV 33,959 triệu gấp 4,4 lần; chưa rõ tin riêng, giá trượt từ 0,000398 xuống sát đáy 0,0003331.\n\nMình chưa bắt long vội, funding OKX +0,005%, OI OKX 1,357 triệu; chỉ xét long khi lấy lại 0,000355 kèm vol, thủng 0,000327 mình bỏ.\n\nLưu hành 22,796/100 tỷ, 30 ngày -69,6%, cách đỉnh lịch sử -99,77%; OI dày vậy ép short hay xả tiếp ae?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ake-oi-20261228-1720.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-28T10:22:39Z",
       "status": "pending"
     }
   ]
