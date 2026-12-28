@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "resolv-oi-20261228-1105",
-      "text": "7 ngày -33,4%, 30 ngày -49,4% mà $RESOLV vẫn rơi -6,1% về 0,007082, đáy này chưa thấy lực đỡ ae.\n\nVol 24h 2,762 triệu bằng 73,2% vốn hoá 3,772 triệu, OI phái sinh 5,663 triệu còn gấp rưỡi vốn hoá; biên ngày 0,006995-0,007726.\n\nMình chưa bắt long khi funding OKX +0,005%, OI OKX 655 nghìn treo; chờ lấy lại 0,00730 rồi mới canh hồi, thủng 0,00699 mình bỏ.\n\nLưu hành 532,8/1.000 triệu, FDV 7,079 triệu, từ đỉnh 0,4085 còn -98,3% — vốn hoá bé mà OI dày thế này ae đừng bắt dao rơi nhé!",
-      "orbit_text": "7 ngày -33,4%, 30 ngày -49,4% mà $RESOLV vẫn rơi -6,1% về 0,007082, đáy này chưa thấy lực đỡ ae.\n\nVol 24h 2,762 triệu bằng 73,2% vốn hoá 3,772 triệu, OI phái sinh 5,663 triệu còn gấp rưỡi vốn hoá; biên ngày 0,006995-0,007726.\n\nMình chưa bắt long khi funding OKX +0,005%, OI OKX 655 nghìn treo; chờ lấy lại 0,00730 rồi mới canh hồi, thủng 0,00699 mình bỏ.\n\nLưu hành 532,8/1.000 triệu, FDV 7,079 triệu, từ đỉnh 0,4085 còn -98,3% — vốn hoá bé mà OI dày thế này ae đừng bắt dao rơi nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/resolv-oi-20261228-1105.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-28T04:03:02Z",
-      "status": "pending"
-    },
-    {
       "id": "bigtime-oi-20261228-1133",
       "text": "Vol 24h 47,518 triệu gấp 3,39 lần vốn hoá mà $BIGTIME vẫn -23,3% về 0,00445, long hôm qua kẹt hết ae.\n\nOI phái sinh 104,198 triệu gấp 7,43 lần vốn hoá 14,022 triệu, FDV 22,251 triệu; biên ngày 0,00441-0,00592, giá dí sát đáy.\n\nMình chưa bắt long dù funding OKX -0,055% short trả tiền, OI OKX 916 nghìn; chờ lấy lại 0,00465-0,00470 mới xét, thủng 0,00439 mình bỏ.\n\nLưu hành 3,151/5 tỷ, cách đỉnh 0,977 tới -99,5% — OI gấp 7 lần vốn hoá thế này ae cược squeeze hay xả tiếp?",
       "orbit_text": "Vol 24h 47,518 triệu gấp 3,39 lần vốn hoá mà $BIGTIME vẫn -23,3% về 0,00445, long hôm qua kẹt hết ae.\n\nOI phái sinh 104,198 triệu gấp 7,43 lần vốn hoá 14,022 triệu, FDV 22,251 triệu; biên ngày 0,00441-0,00592, giá dí sát đáy.\n\nMình chưa bắt long dù funding OKX -0,055% short trả tiền, OI OKX 916 nghìn; chờ lấy lại 0,00465-0,00470 mới xét, thủng 0,00439 mình bỏ.\n\nLưu hành 3,151/5 tỷ, cách đỉnh 0,977 tới -99,5% — OI gấp 7 lần vốn hoá thế này ae cược squeeze hay xả tiếp?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/dos-funding-20261228-1248.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-28T05:48:37Z",
+      "status": "pending"
+    },
+    {
+      "id": "stx-funding-20261228-1319",
+      "text": "Funding OKX âm -0,0321% mà $STX vẫn sát đáy 0,1709, short đang đông nhưng giá chưa chịu bật ae.\n\nVol 24h 7,82 triệu đô tăng 52,88% vẫn chỉ bằng 2,4% vốn hoá 324,14 triệu, 7 ngày -11,23% và 30 ngày -34,90%, chưa rõ tin riêng.\n\nMình chưa short đuổi quanh 0,1711, chỉ nghiêng long ngắn nếu giữ 0,1706-0,1709 rồi lấy lại 0,1750 kèm vol; thủng 0,1700 mình bỏ.\n\nOI OKX chỉ 1,40 triệu, lưu hành 1,89/1,89 tỷ nên FDV bằng vốn hoá, cú này dễ squeeze nếu short chen nhau quá đông!",
+      "orbit_text": "Funding OKX âm -0,0321% mà $STX vẫn sát đáy 0,1709, short đang đông nhưng giá chưa chịu bật ae.\n\nVol 24h 7,82 triệu đô tăng 52,88% vẫn chỉ bằng 2,4% vốn hoá 324,14 triệu, 7 ngày -11,23% và 30 ngày -34,90%, chưa rõ tin riêng.\n\nMình chưa short đuổi quanh 0,1711, chỉ nghiêng long ngắn nếu giữ 0,1706-0,1709 rồi lấy lại 0,1750 kèm vol; thủng 0,1700 mình bỏ.\n\nOI OKX chỉ 1,40 triệu, lưu hành 1,89/1,89 tỷ nên FDV bằng vốn hoá, cú này dễ squeeze nếu short chen nhau quá đông!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/stx-funding-20261228-1319.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-28T06:20:12Z",
       "status": "pending"
     }
   ]
