@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vvv-ath-20261229-0805",
-      "text": "Chạm đỉnh mới 37,62 mà $VVV vẫn giữ quanh 36,99, +16,21% trong 24h, short bị quét hơi đau ae.\n\nVol 24h 96,13 triệu đô tăng 174,5%, bằng 5,18% vốn hoá 1,85 tỷ; 7 ngày +27,03%, funding OKX chỉ 0,005% nên long chưa quá nóng.\n\nMình nghiêng chờ retest 35,5-36 hơn đuổi đỉnh, OI OKX 13,21 triệu; giữ được 35,5 đà còn, thủng 34,8 mình bỏ ý định long ngắn hạn.\n\nLưu hành 50,1/81,4 triệu, FDV 3,01 tỷ, holders 162,89 nghìn, phá đỉnh này ae đừng short ngược khi chưa có nến đảo chiều rõ nhé!",
-      "orbit_text": "Chạm đỉnh mới 37,62 mà $VVV vẫn giữ quanh 36,99, +16,21% trong 24h, short bị quét hơi đau ae.\n\nVol 24h 96,13 triệu đô tăng 174,5%, bằng 5,18% vốn hoá 1,85 tỷ; 7 ngày +27,03%, funding OKX chỉ 0,005% nên long chưa quá nóng.\n\nMình nghiêng chờ retest 35,5-36 hơn đuổi đỉnh, OI OKX 13,21 triệu; giữ được 35,5 đà còn, thủng 34,8 mình bỏ ý định long ngắn hạn.\n\nLưu hành 50,1/81,4 triệu, FDV 3,01 tỷ, holders 162,89 nghìn, phá đỉnh này ae đừng short ngược khi chưa có nến đảo chiều rõ nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/vvv-ath-20261229-0805.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-29T01:02:24Z",
-      "status": "pending"
-    },
-    {
       "id": "pendle-1usd-20261229-0822",
       "text": "Mốc 1 đô vừa bị $PENDLE lấy lại, từ đáy 0,9045 kéo lên 1,03, +9,1% trong 24h ae.\n\nVol 24h 37,732 triệu bằng 21% vốn hoá 179,439 triệu, TVL 463,697 triệu gấp 2,58 lần vốn hoá; 7 ngày +14,32%, 30 ngày -10,88%, chưa rõ tin riêng.\n\nMình chờ retest 1,00-1,01 hơn đuổi đỉnh 1,0417, funding OKX 0,005%, OI OKX 2,186 triệu; giữ 1,00 đà còn, thủng 0,99 mình bỏ long.\n\nLưu hành 174,315/281,527 triệu, FDV 289,802 triệu, từ đỉnh 7,5 còn -86,29%, ae thấy phá mốc này mở trend hay chỉ quét short?",
       "orbit_text": "Mốc 1 đô vừa bị $PENDLE lấy lại, từ đáy 0,9045 kéo lên 1,03, +9,1% trong 24h ae.\n\nVol 24h 37,732 triệu bằng 21% vốn hoá 179,439 triệu, TVL 463,697 triệu gấp 2,58 lần vốn hoá; 7 ngày +14,32%, 30 ngày -10,88%, chưa rõ tin riêng.\n\nMình chờ retest 1,00-1,01 hơn đuổi đỉnh 1,0417, funding OKX 0,005%, OI OKX 2,186 triệu; giữ 1,00 đà còn, thủng 0,99 mình bỏ long.\n\nLưu hành 174,315/281,527 triệu, FDV 289,802 triệu, từ đỉnh 7,5 còn -86,29%, ae thấy phá mốc này mở trend hay chỉ quét short?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zrx-squeeze-20261229-0943.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-29T02:43:51Z",
+      "status": "pending"
+    },
+    {
+      "id": "kmno-tvl-20261229-1018",
+      "text": "TVL 911,445 triệu gấp 7,5 lần vốn hoá 120,925 triệu mà $KMNO mới +11,7% lên 0,01912, định giá đang lệch hẳn ae.\n\nVol 24h 9,209 triệu, OI phái sinh 33,72 triệu bằng 28% vốn hoá; biên ngày 0,0164-0,01922, giá dí sát đỉnh ngày.\n\nMình nghiêng chờ long khi funding OKX -0,114% short trả phí, OI OKX 437 nghìn; giữ được 0,0185 mới xét, thủng 0,018 mình bỏ kèo này.\n\nLưu hành 6,323/10 tỷ, FDV 191,237 triệu, 7 ngày +19,8% mà 30 ngày vẫn -15,7% — ae thấy còn dư địa hay sắp bị xả?",
+      "orbit_text": "TVL 911,445 triệu gấp 7,5 lần vốn hoá 120,925 triệu mà $KMNO mới +11,7% lên 0,01912, định giá đang lệch hẳn ae.\n\nVol 24h 9,209 triệu, OI phái sinh 33,72 triệu bằng 28% vốn hoá; biên ngày 0,0164-0,01922, giá dí sát đỉnh ngày.\n\nMình nghiêng chờ long khi funding OKX -0,114% short trả phí, OI OKX 437 nghìn; giữ được 0,0185 mới xét, thủng 0,018 mình bỏ kèo này.\n\nLưu hành 6,323/10 tỷ, FDV 191,237 triệu, 7 ngày +19,8% mà 30 ngày vẫn -15,7% — ae thấy còn dư địa hay sắp bị xả?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/kmno-tvl-20261229-1018.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-29T03:17:47Z",
       "status": "pending"
     }
   ]
