@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ach-warning-20261229-0918",
-      "text": "Cảnh báo giao dịch kèm dừng nạp từ hôm qua, $ACH -15,5% về 0,002407, vùng ngày 0,002309-0,00286, xả chưa xong hay short quá tay ae?\n\nVol 24h 5,794 triệu, FDV 36,938 triệu, OI phái sinh 3,446 triệu; tuần -14,33%, tháng -31,41%, rà soát dự kiến xong 18-22/1/2027.\n\nMình chưa bắt long khi funding OKX -0,0066% mới âm nhẹ, OI OKX 0,125 triệu; chờ giữ 0,002291, lấy lại 0,00255 mới canh, thủng đáy mình bỏ.\n\nCách đỉnh cũ 0,198666 tới -98,79% rồi, tin xấu ra hết chưa hay còn nhịp quét nữa ae?",
-      "orbit_text": "Cảnh báo giao dịch kèm dừng nạp từ hôm qua, $ACH -15,5% về 0,002407, vùng ngày 0,002309-0,00286, xả chưa xong hay short quá tay ae?\n\nVol 24h 5,794 triệu, FDV 36,938 triệu, OI phái sinh 3,446 triệu; tuần -14,33%, tháng -31,41%, rà soát dự kiến xong 18-22/1/2027.\n\nMình chưa bắt long khi funding OKX -0,0066% mới âm nhẹ, OI OKX 0,125 triệu; chờ giữ 0,002291, lấy lại 0,00255 mới canh, thủng đáy mình bỏ.\n\nCách đỉnh cũ 0,198666 tới -98,79% rồi, tin xấu ra hết chưa hay còn nhịp quét nữa ae?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ach-warning-20261229-0918.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-29T02:19:19Z",
-      "status": "pending"
-    },
-    {
       "id": "zrx-squeeze-20261229-0943",
       "text": "Funding OKX -0,27% mà $ZRX vẫn +21,8% lên 0,07455, short đang trả tiền mệt luôn ae.\n\nVol 24h 15,564 triệu bằng 24,6% vốn hoá 63,251 triệu, OI phái sinh 8,035 triệu; biên ngày 0,0596-0,08033, giá đã lùi khỏi đỉnh ngày.\n\nMình chưa đuổi long khi OI OKX chỉ 451 nghìn, funding âm sâu dễ quét hai đầu; chờ giữ 0,070-0,072, lấy lại 0,076 mới xét, thủng 0,068 mình bỏ.\n\nLưu hành 848,4/1.000 triệu, FDV 74,554 triệu — cú vọt này là short squeeze tiếp hay xả về vùng 0,062 ae?",
       "orbit_text": "Funding OKX -0,27% mà $ZRX vẫn +21,8% lên 0,07455, short đang trả tiền mệt luôn ae.\n\nVol 24h 15,564 triệu bằng 24,6% vốn hoá 63,251 triệu, OI phái sinh 8,035 triệu; biên ngày 0,0596-0,08033, giá đã lùi khỏi đỉnh ngày.\n\nMình chưa đuổi long khi OI OKX chỉ 451 nghìn, funding âm sâu dễ quét hai đầu; chờ giữ 0,070-0,072, lấy lại 0,076 mới xét, thủng 0,068 mình bỏ.\n\nLưu hành 848,4/1.000 triệu, FDV 74,554 triệu — cú vọt này là short squeeze tiếp hay xả về vùng 0,062 ae?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/jto-tvl-20261229-1114.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-29T04:14:02Z",
+      "status": "pending"
+    },
+    {
+      "id": "pump-funding-20261229-1142",
+      "text": "$PUMP lên 0,003514, +9,2% trong 24h và +33,5% trong 7 ngày mà funding OKX mới +0,0017% thôi ae.\n\nVol 24h 195,246 triệu bằng 16,0% vốn hoá 1,219 tỷ, OI phái sinh 159,509 triệu còn OI OKX 17,861 triệu, biên ngày 0,003016-0,003563.\n\nMình nghiêng chờ retest hơn đuổi sát đỉnh ngày: giữ 0,00340-0,00345 mới xét long ngắn, thủng 0,00330 mình bỏ vì 30 ngày đã +37,3%.\n\nLưu hành 346,906/814,766 tỷ, FDV 2,863 tỷ gấp 2,35 lần vốn hoá, vẫn cách đỉnh cũ -60,1% nên đà này chưa hề nhẹ đâu!",
+      "orbit_text": "$PUMP lên 0,003514, +9,2% trong 24h và +33,5% trong 7 ngày mà funding OKX mới +0,0017% thôi ae.\n\nVol 24h 195,246 triệu bằng 16,0% vốn hoá 1,219 tỷ, OI phái sinh 159,509 triệu còn OI OKX 17,861 triệu, biên ngày 0,003016-0,003563.\n\nMình nghiêng chờ retest hơn đuổi sát đỉnh ngày: giữ 0,00340-0,00345 mới xét long ngắn, thủng 0,00330 mình bỏ vì 30 ngày đã +37,3%.\n\nLưu hành 346,906/814,766 tỷ, FDV 2,863 tỷ gấp 2,35 lần vốn hoá, vẫn cách đỉnh cũ -60,1% nên đà này chưa hề nhẹ đâu!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/pump-funding-20261229-1142.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-29T04:42:13Z",
       "status": "pending"
     }
   ]
