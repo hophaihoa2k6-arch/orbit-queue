@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "jto-tvl-20261229-1114",
-      "text": "TVL 583,466 triệu gấp gần 6 lần vốn hoá 97,431 triệu mà $JTO +8,5% lên 0,1764 sát đỉnh ngày 0,1771 ae.\n\nVol 24h 15,222 triệu bằng 15,6% vốn hoá, OI phái sinh 28,149 triệu bằng 28,9%; 7 ngày +28,7%, 30 ngày vẫn -20,6%, biên 0,1588-0,1771.\n\nMình chờ retest hơn đuổi đỉnh: funding OKX +0,002%, OI OKX 1,254 triệu chưa nóng; giữ 0,170-0,172 mới xét long, thủng 0,166 mình bỏ.\n\nLưu hành 552,299/1.000 triệu, FDV 176,41 triệu, cách đỉnh 6,01 tới -97,1% — hồi thật hay chỉ quét short ae?",
-      "orbit_text": "TVL 583,466 triệu gấp gần 6 lần vốn hoá 97,431 triệu mà $JTO +8,5% lên 0,1764 sát đỉnh ngày 0,1771 ae.\n\nVol 24h 15,222 triệu bằng 15,6% vốn hoá, OI phái sinh 28,149 triệu bằng 28,9%; 7 ngày +28,7%, 30 ngày vẫn -20,6%, biên 0,1588-0,1771.\n\nMình chờ retest hơn đuổi đỉnh: funding OKX +0,002%, OI OKX 1,254 triệu chưa nóng; giữ 0,170-0,172 mới xét long, thủng 0,166 mình bỏ.\n\nLưu hành 552,299/1.000 triệu, FDV 176,41 triệu, cách đỉnh 6,01 tới -97,1% — hồi thật hay chỉ quét short ae?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/jto-tvl-20261229-1114.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-29T04:14:02Z",
-      "status": "pending"
-    },
-    {
       "id": "pump-funding-20261229-1142",
       "text": "$PUMP lên 0,003514, +9,2% trong 24h và +33,5% trong 7 ngày mà funding OKX mới +0,0017% thôi ae.\n\nVol 24h 195,246 triệu bằng 16,0% vốn hoá 1,219 tỷ, OI phái sinh 159,509 triệu còn OI OKX 17,861 triệu, biên ngày 0,003016-0,003563.\n\nMình nghiêng chờ retest hơn đuổi sát đỉnh ngày: giữ 0,00340-0,00345 mới xét long ngắn, thủng 0,00330 mình bỏ vì 30 ngày đã +37,3%.\n\nLưu hành 346,906/814,766 tỷ, FDV 2,863 tỷ gấp 2,35 lần vốn hoá, vẫn cách đỉnh cũ -60,1% nên đà này chưa hề nhẹ đâu!",
       "orbit_text": "$PUMP lên 0,003514, +9,2% trong 24h và +33,5% trong 7 ngày mà funding OKX mới +0,0017% thôi ae.\n\nVol 24h 195,246 triệu bằng 16,0% vốn hoá 1,219 tỷ, OI phái sinh 159,509 triệu còn OI OKX 17,861 triệu, biên ngày 0,003016-0,003563.\n\nMình nghiêng chờ retest hơn đuổi sát đỉnh ngày: giữ 0,00340-0,00345 mới xét long ngắn, thủng 0,00330 mình bỏ vì 30 ngày đã +37,3%.\n\nLưu hành 346,906/814,766 tỷ, FDV 2,863 tỷ gấp 2,35 lần vốn hoá, vẫn cách đỉnh cũ -60,1% nên đà này chưa hề nhẹ đâu!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/aevo-tvl-20261229-1302.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-29T06:02:48Z",
+      "status": "pending"
+    },
+    {
+      "id": "zec-etf-20261229-1335",
+      "text": "Quỹ ETF tăng nắm giữ gần 5% trong một tuần lên 594,8 nghìn $ZEC, mà số dư shielded chỉ nhích 31 coin lên 4,915 triệu ae.\n\nGiá 825,06 tăng 5,5% trong 24h, 7 ngày +34,56%; vol 534,986 triệu, vốn hoá 14,109 tỷ, OI phái sinh 1,977 tỷ, funding OKX +0,01%.\n\nMình chưa đuổi long ngay dưới vùng 826,6-835,6, chỉ xét long nếu đóng ngày trên 836 và giữ được; thủng 800 mình đứng ngoài chờ retest.\n\nTiền tổ chức vào thật mà người dùng riêng tư chưa nhập cuộc, nhịp này còn dư địa chạy tiếp ae!",
+      "orbit_text": "Quỹ ETF tăng nắm giữ gần 5% trong một tuần lên 594,8 nghìn $ZEC, mà số dư shielded chỉ nhích 31 coin lên 4,915 triệu ae.\n\nGiá 825,06 tăng 5,5% trong 24h, 7 ngày +34,56%; vol 534,986 triệu, vốn hoá 14,109 tỷ, OI phái sinh 1,977 tỷ, funding OKX +0,01%.\n\nMình chưa đuổi long ngay dưới vùng 826,6-835,6, chỉ xét long nếu đóng ngày trên 836 và giữ được; thủng 800 mình đứng ngoài chờ retest.\n\nTiền tổ chức vào thật mà người dùng riêng tư chưa nhập cuộc, nhịp này còn dư địa chạy tiếp ae!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zec-etf-20261229-1335.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-29T06:36:57Z",
       "status": "pending"
     }
   ]
