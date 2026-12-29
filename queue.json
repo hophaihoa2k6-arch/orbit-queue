@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "okb-funding-20261229-1212",
-      "text": "Giá tăng +6,0% lên 88,36 mà funding OKX vẫn âm -0,0126%, short $OKB đang trả tiền ngay giữa nhịp kéo ae?\n\nVol 24h 30,717 triệu đô trên vốn hoá 1,857 tỷ, biên ngày 82,78-90,31, còn OI OKX 18,404 triệu và tuần +11,77%.\n\nMình nghiêng chờ retest hơn đuổi sát 90,31: giữ 87,5-88,0 mới xét long ngắn, thủng 86,8 mình bỏ vì đà tăng đã kéo dài cả tuần.\n\nLưu hành đủ 21/21 triệu nên FDV bằng vốn hoá, ae thấy short còn bị squeeze tiếp hay nhịp này sắp hết lực?",
-      "orbit_text": "Giá tăng +6,0% lên 88,36 mà funding OKX vẫn âm -0,0126%, short $OKB đang trả tiền ngay giữa nhịp kéo ae?\n\nVol 24h 30,717 triệu đô trên vốn hoá 1,857 tỷ, biên ngày 82,78-90,31, còn OI OKX 18,404 triệu và tuần +11,77%.\n\nMình nghiêng chờ retest hơn đuổi sát 90,31: giữ 87,5-88,0 mới xét long ngắn, thủng 86,8 mình bỏ vì đà tăng đã kéo dài cả tuần.\n\nLưu hành đủ 21/21 triệu nên FDV bằng vốn hoá, ae thấy short còn bị squeeze tiếp hay nhịp này sắp hết lực?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/okb-funding-20261229-1212.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-29T05:12:42Z",
-      "status": "pending"
-    },
-    {
       "id": "meme-oi-20261229-1235",
       "text": "OI phái sinh 28,42 triệu lớn hơn vốn hoá 25,767 triệu, $MEME +8,0% lên 0,0003929, short đang gồng căng ae.\n\nVol 24h 31,674 triệu bằng 122,9% vốn hoá, FDV 27,111 triệu, biên ngày 0,0003597-0,0004176; tuần +17,6%, tháng +41,0%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh, chỉ xét long ngắn nếu hồi 0,00038-0,000385 giữ được, funding OKX -0,1418%/4h, OI OKX 0,937 triệu; thủng 0,00037 mình bỏ.\n\nLưu hành 65,58/69 tỷ, funding âm sâu thế này short cover là giá giật nhanh lắm ae!",
       "orbit_text": "OI phái sinh 28,42 triệu lớn hơn vốn hoá 25,767 triệu, $MEME +8,0% lên 0,0003929, short đang gồng căng ae.\n\nVol 24h 31,674 triệu bằng 122,9% vốn hoá, FDV 27,111 triệu, biên ngày 0,0003597-0,0004176; tuần +17,6%, tháng +41,0%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh, chỉ xét long ngắn nếu hồi 0,00038-0,000385 giữ được, funding OKX -0,1418%/4h, OI OKX 0,937 triệu; thủng 0,00037 mình bỏ.\n\nLưu hành 65,58/69 tỷ, funding âm sâu thế này short cover là giá giật nhanh lắm ae!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/robo-oi-20261229-1403.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-29T07:03:54Z",
+      "status": "pending"
+    },
+    {
+      "id": "mmt-thinliq-20261229-1433",
+      "text": "Vol 22,91 triệu bằng 75,93% vốn hoá mà $MMT +9,53% lên 0,1481, thanh khoản chỉ 0,66% vốn hoá ae.\n\nVol 24h tăng 83,19%, vốn hoá 30,22 triệu, FDV 148,1 triệu; biên ngày trên OKX 0,133-0,1488, giá dí sát đỉnh, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX mới +0,0006%, OI OKX 3,413 triệu; chờ hồi 0,143-0,145 giữ được mới xét, thủng 0,140 mình bỏ.\n\nLưu hành 204,09/1.000 triệu, holders chỉ 592 ví, thanh khoản mỏng vậy một lệnh xả cũng đủ quét sạch long đuổi đỉnh!",
+      "orbit_text": "Vol 22,91 triệu bằng 75,93% vốn hoá mà $MMT +9,53% lên 0,1481, thanh khoản chỉ 0,66% vốn hoá ae.\n\nVol 24h tăng 83,19%, vốn hoá 30,22 triệu, FDV 148,1 triệu; biên ngày trên OKX 0,133-0,1488, giá dí sát đỉnh, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX mới +0,0006%, OI OKX 3,413 triệu; chờ hồi 0,143-0,145 giữ được mới xét, thủng 0,140 mình bỏ.\n\nLưu hành 204,09/1.000 triệu, holders chỉ 592 ví, thanh khoản mỏng vậy một lệnh xả cũng đủ quét sạch long đuổi đỉnh!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/mmt-thinliq-20261229-1433.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-29T07:33:54Z",
       "status": "pending"
     }
   ]
