@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "band-dump-20261229-1538",
-      "text": "Từ 0,1381 rơi thẳng về 0,1193, $BAND -12,4% trong 24h mà chưa rõ tin riêng, bắt đáy lúc này hơi sớm ae.\n\nVol 24h 1,936 triệu bằng 8,6% vốn hoá 22,39 triệu, OI phái sinh 1,992 triệu; FDV 22,472 triệu, lưu hành 187,644/188,332 triệu.\n\nMình chưa long khi funding OKX -0,041%, OI OKX chỉ 138 nghìn, giá còn dí đáy ngày; chờ lấy lại 0,124-0,126 giữ được mới xét, thủng 0,118 mình bỏ.\n\nCách đỉnh 22,83 tới -99,48%, 30 ngày -19,87% rồi, ae đừng thấy rẻ mà lao vào khi chưa có nến giữ giá nhé!",
-      "orbit_text": "Từ 0,1381 rơi thẳng về 0,1193, $BAND -12,4% trong 24h mà chưa rõ tin riêng, bắt đáy lúc này hơi sớm ae.\n\nVol 24h 1,936 triệu bằng 8,6% vốn hoá 22,39 triệu, OI phái sinh 1,992 triệu; FDV 22,472 triệu, lưu hành 187,644/188,332 triệu.\n\nMình chưa long khi funding OKX -0,041%, OI OKX chỉ 138 nghìn, giá còn dí đáy ngày; chờ lấy lại 0,124-0,126 giữ được mới xét, thủng 0,118 mình bỏ.\n\nCách đỉnh 22,83 tới -99,48%, 30 ngày -19,87% rồi, ae đừng thấy rẻ mà lao vào khi chưa có nến giữ giá nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/band-dump-20261229-1538.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-29T08:37:26Z",
-      "status": "pending"
-    },
-    {
       "id": "zama-fdv-20261229-1554",
       "text": "FDV 344,69 triệu gấp 4,59 lần vốn hoá 75,11 triệu mà $ZAMA +7,71% lên 0,03008, short đang trả funding ae.\n\nVol 24h 11,72 triệu bằng 15,67% vốn hoá, thanh khoản chỉ 1,10%; lưu hành 2,49/11,45 tỷ, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh 0,03026 khi funding OKX -0,015%, OI OKX 1,387 triệu; chờ hồi 0,0293-0,0296 giữ được mới xét, thủng 0,029 mình bỏ.\n\n30 ngày -40,1%, cách đỉnh 0,107368 tới -71,89% — ae thấy short squeeze hay chỉ hồi kỹ thuật sau nhịp xả dài?",
       "orbit_text": "FDV 344,69 triệu gấp 4,59 lần vốn hoá 75,11 triệu mà $ZAMA +7,71% lên 0,03008, short đang trả funding ae.\n\nVol 24h 11,72 triệu bằng 15,67% vốn hoá, thanh khoản chỉ 1,10%; lưu hành 2,49/11,45 tỷ, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh 0,03026 khi funding OKX -0,015%, OI OKX 1,387 triệu; chờ hồi 0,0293-0,0296 giữ được mới xét, thủng 0,029 mình bỏ.\n\n30 ngày -40,1%, cách đỉnh 0,107368 tới -71,89% — ae thấy short squeeze hay chỉ hồi kỹ thuật sau nhịp xả dài?",
@@ -52,6 +43,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/coai-fdv-20261229-1728.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-29T10:23:14Z",
+      "status": "pending"
+    },
+    {
+      "id": "spk-vol-20261229-1755",
+      "text": "Vol nhảy 59,97% lên 9,49 triệu mà $SPK mới +9,9% tới 0,01562, tiền vào dày hơn giá chạy ae.\n\nVốn hoá 57,09 triệu, vol/vốn hoá 16,52%, thanh khoản 1,45%; FDV 157,1 triệu, vốn hoá mở khoá 82,84 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,01577 khi funding OKX -0,0016%, OI OKX 0,538 triệu; chờ hồi 0,0152-0,01535 giữ được mới xét, thủng 0,0150 mình bỏ.\n\nLưu hành 3,65/9,78 tỷ, holders 22,07 nghìn ví, tuần +11,12% tháng +31,67% — nhịp này còn lực phá đỉnh, đừng đuổi sát râu ae!",
+      "orbit_text": "Vol nhảy 59,97% lên 9,49 triệu mà $SPK mới +9,9% tới 0,01562, tiền vào dày hơn giá chạy ae.\n\nVốn hoá 57,09 triệu, vol/vốn hoá 16,52%, thanh khoản 1,45%; FDV 157,1 triệu, vốn hoá mở khoá 82,84 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,01577 khi funding OKX -0,0016%, OI OKX 0,538 triệu; chờ hồi 0,0152-0,01535 giữ được mới xét, thủng 0,0150 mình bỏ.\n\nLưu hành 3,65/9,78 tỷ, holders 22,07 nghìn ví, tuần +11,12% tháng +31,67% — nhịp này còn lực phá đỉnh, đừng đuổi sát râu ae!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/spk-vol-20261229-1755.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-29T10:52:18Z",
       "status": "pending"
     }
   ]
