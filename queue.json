@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "home-reversal-20261229-1505",
-      "text": "Quét 0,016787 rồi lùi về 0,01335 mà $HOME vẫn +42,31% trong 24h, vol gấp gần 6 lần vốn hoá ae.\n\nVol 24h 342,14 triệu tăng 326,7%, vốn hoá 58,81 triệu, vol/vốn hoá 583,03%; FDV 133,51 triệu, thanh khoản chỉ 0,18%.\n\nMình chưa đuổi long sau nhịp quét đỉnh khi funding OKX +0,019%, OI OKX 10,34 triệu; chờ hồi 0,0128-0,0130 giữ được mới xét, thủng 0,0125 mình đứng ngoài.\n\nVừa mở khoá 195,28 triệu coin hôm qua mà giá còn kéo, ae thấy còn lực phá 0,0168 hay đây là nhịp xả lên đầu long đuổi?",
-      "orbit_text": "Quét 0,016787 rồi lùi về 0,01335 mà $HOME vẫn +42,31% trong 24h, vol gấp gần 6 lần vốn hoá ae.\n\nVol 24h 342,14 triệu tăng 326,7%, vốn hoá 58,81 triệu, vol/vốn hoá 583,03%; FDV 133,51 triệu, thanh khoản chỉ 0,18%.\n\nMình chưa đuổi long sau nhịp quét đỉnh khi funding OKX +0,019%, OI OKX 10,34 triệu; chờ hồi 0,0128-0,0130 giữ được mới xét, thủng 0,0125 mình đứng ngoài.\n\nVừa mở khoá 195,28 triệu coin hôm qua mà giá còn kéo, ae thấy còn lực phá 0,0168 hay đây là nhịp xả lên đầu long đuổi?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/home-reversal-20261229-1505.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-29T08:05:37Z",
-      "status": "pending"
-    },
-    {
       "id": "band-dump-20261229-1538",
       "text": "Từ 0,1381 rơi thẳng về 0,1193, $BAND -12,4% trong 24h mà chưa rõ tin riêng, bắt đáy lúc này hơi sớm ae.\n\nVol 24h 1,936 triệu bằng 8,6% vốn hoá 22,39 triệu, OI phái sinh 1,992 triệu; FDV 22,472 triệu, lưu hành 187,644/188,332 triệu.\n\nMình chưa long khi funding OKX -0,041%, OI OKX chỉ 138 nghìn, giá còn dí đáy ngày; chờ lấy lại 0,124-0,126 giữ được mới xét, thủng 0,118 mình bỏ.\n\nCách đỉnh 22,83 tới -99,48%, 30 ngày -19,87% rồi, ae đừng thấy rẻ mà lao vào khi chưa có nến giữ giá nhé!",
       "orbit_text": "Từ 0,1381 rơi thẳng về 0,1193, $BAND -12,4% trong 24h mà chưa rõ tin riêng, bắt đáy lúc này hơi sớm ae.\n\nVol 24h 1,936 triệu bằng 8,6% vốn hoá 22,39 triệu, OI phái sinh 1,992 triệu; FDV 22,472 triệu, lưu hành 187,644/188,332 triệu.\n\nMình chưa long khi funding OKX -0,041%, OI OKX chỉ 138 nghìn, giá còn dí đáy ngày; chờ lấy lại 0,124-0,126 giữ được mới xét, thủng 0,118 mình bỏ.\n\nCách đỉnh 22,83 tới -99,48%, 30 ngày -19,87% rồi, ae đừng thấy rẻ mà lao vào khi chưa có nến giữ giá nhé!",
@@ -52,6 +43,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/cc-thinvol-20261229-1658.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-29T09:58:48Z",
+      "status": "pending"
+    },
+    {
+      "id": "coai-fdv-20261229-1728",
+      "text": "Lưu hành mới 188/1.000 triệu mà FDV $COAI đã 142,59 triệu, giá -9,8% về 0,1424, áp lực pha loãng này ae thấy sao?\n\nVol 24h 1,757 triệu, vốn hoá 26,807 triệu, OI phái sinh 6,063 triệu; biên ngày 0,1422-0,1592, tuần -16,37%, tháng -6,99%.\n\nMình chưa bắt long khi funding OKX chỉ 0,005%, OI OKX 353 nghìn, chưa thấy short quá tay; chờ giữ 0,140, lấy lại 0,150 mới xét, thủng 0,138 mình bỏ.\n\nFDV gấp 5,3 lần vốn hoá, cách đỉnh cũ 43,81 tới -99,68% — hồi lên là cơ hội thoát hay vùng này đã đủ rẻ ae?",
+      "orbit_text": "Lưu hành mới 188/1.000 triệu mà FDV $COAI đã 142,59 triệu, giá -9,8% về 0,1424, áp lực pha loãng này ae thấy sao?\n\nVol 24h 1,757 triệu, vốn hoá 26,807 triệu, OI phái sinh 6,063 triệu; biên ngày 0,1422-0,1592, tuần -16,37%, tháng -6,99%.\n\nMình chưa bắt long khi funding OKX chỉ 0,005%, OI OKX 353 nghìn, chưa thấy short quá tay; chờ giữ 0,140, lấy lại 0,150 mới xét, thủng 0,138 mình bỏ.\n\nFDV gấp 5,3 lần vốn hoá, cách đỉnh cũ 43,81 tới -99,68% — hồi lên là cơ hội thoát hay vùng này đã đủ rẻ ae?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/coai-fdv-20261229-1728.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-29T10:23:14Z",
       "status": "pending"
     }
   ]
