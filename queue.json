@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "robo-oi-20261229-1403",
-      "text": "OI phái sinh 8,375 triệu hơn cả vốn hoá 6,114 triệu, $ROBO +11,0% lên 0,00274 mà funding OKX mới +0,005% ae.\n\nVol 24h 4,666 triệu bằng 76,3% vốn hoá, FDV 27,404 triệu gấp 4,5 lần; lưu hành 2,231/10 tỷ, 7 ngày +18,65%, 30 ngày -18,12%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh 0,002836 khi OI OKX 0,514 triệu, chờ hồi 0,00260-0,00265 giữ được mới xét; thủng 0,00250 mình bỏ.\n\nVốn hoá bé mà đòn bẩy chất cao hơn, ae canh phá 0,00284 hay chờ quét hai đầu trước?",
-      "orbit_text": "OI phái sinh 8,375 triệu hơn cả vốn hoá 6,114 triệu, $ROBO +11,0% lên 0,00274 mà funding OKX mới +0,005% ae.\n\nVol 24h 4,666 triệu bằng 76,3% vốn hoá, FDV 27,404 triệu gấp 4,5 lần; lưu hành 2,231/10 tỷ, 7 ngày +18,65%, 30 ngày -18,12%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh 0,002836 khi OI OKX 0,514 triệu, chờ hồi 0,00260-0,00265 giữ được mới xét; thủng 0,00250 mình bỏ.\n\nVốn hoá bé mà đòn bẩy chất cao hơn, ae canh phá 0,00284 hay chờ quét hai đầu trước?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/robo-oi-20261229-1403.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-29T07:03:54Z",
-      "status": "pending"
-    },
-    {
       "id": "mmt-thinliq-20261229-1433",
       "text": "Vol 22,91 triệu bằng 75,93% vốn hoá mà $MMT +9,53% lên 0,1481, thanh khoản chỉ 0,66% vốn hoá ae.\n\nVol 24h tăng 83,19%, vốn hoá 30,22 triệu, FDV 148,1 triệu; biên ngày trên OKX 0,133-0,1488, giá dí sát đỉnh, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX mới +0,0006%, OI OKX 3,413 triệu; chờ hồi 0,143-0,145 giữ được mới xét, thủng 0,140 mình bỏ.\n\nLưu hành 204,09/1.000 triệu, holders chỉ 592 ví, thanh khoản mỏng vậy một lệnh xả cũng đủ quét sạch long đuổi đỉnh!",
       "orbit_text": "Vol 22,91 triệu bằng 75,93% vốn hoá mà $MMT +9,53% lên 0,1481, thanh khoản chỉ 0,66% vốn hoá ae.\n\nVol 24h tăng 83,19%, vốn hoá 30,22 triệu, FDV 148,1 triệu; biên ngày trên OKX 0,133-0,1488, giá dí sát đỉnh, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX mới +0,0006%, OI OKX 3,413 triệu; chờ hồi 0,143-0,145 giữ được mới xét, thủng 0,140 mình bỏ.\n\nLưu hành 204,09/1.000 triệu, holders chỉ 592 ví, thanh khoản mỏng vậy một lệnh xả cũng đủ quét sạch long đuổi đỉnh!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zama-fdv-20261229-1554.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-29T08:54:27Z",
+      "status": "pending"
+    },
+    {
+      "id": "huma-vol-20261229-1617",
+      "text": "Quét đỉnh 0,00608 rồi lùi về 0,005315, $HUMA còn +7,44% trong 24h mà vol đã nhảy 633,9% ae.\n\nVol 24h 19,94 triệu bằng 92,1% vốn hoá 21,64 triệu, thanh khoản chỉ 2,30%; FDV 53,15 triệu, chưa rõ tin riêng kéo nhịp này.\n\nMình chưa đuổi long khi funding OKX +0,005%, OI OKX 0,729 triệu còn mỏng; chờ hồi 0,00520-0,00528 giữ được mới xét, thủng 0,00510 mình bỏ.\n\nLưu hành 4,07/9,92 tỷ, holders 26,32 nghìn ví, vol gần bằng vốn hoá thế này đuổi sát đỉnh dễ ăn râu lắm ae!",
+      "orbit_text": "Quét đỉnh 0,00608 rồi lùi về 0,005315, $HUMA còn +7,44% trong 24h mà vol đã nhảy 633,9% ae.\n\nVol 24h 19,94 triệu bằng 92,1% vốn hoá 21,64 triệu, thanh khoản chỉ 2,30%; FDV 53,15 triệu, chưa rõ tin riêng kéo nhịp này.\n\nMình chưa đuổi long khi funding OKX +0,005%, OI OKX 0,729 triệu còn mỏng; chờ hồi 0,00520-0,00528 giữ được mới xét, thủng 0,00510 mình bỏ.\n\nLưu hành 4,07/9,92 tỷ, holders 26,32 nghìn ví, vol gần bằng vốn hoá thế này đuổi sát đỉnh dễ ăn râu lắm ae!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/huma-vol-20261229-1617.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-29T09:17:49.003967Z",
       "status": "pending"
     }
   ]
