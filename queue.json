@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zen-oi-20261230-1556",
-      "text": "Lưu hành 18,559/21 triệu gần full, $ZEN vẫn bật 11,0% lên 3,61 và dí sát đỉnh ngày ae.\n\nVol 24h 6,271 triệu bằng 9,37% vốn hoá 66,93 triệu, FDV 75,733 triệu; OI phái sinh 21,291 triệu, 7 ngày +11,88% nhưng 30 ngày vẫn -2,54%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX +0,005%, OI OKX 0,825 triệu; chờ hồi 3,50-3,54 giữ được mới xét, thủng 3,45 mình bỏ.\n\nBiên ngày 3,21-3,61, cách đỉnh cũ 165,92 còn -97,83%, ae thấy tiền thật gom hay chỉ quét short ngắn hạn?",
-      "orbit_text": "Lưu hành 18,559/21 triệu gần full, $ZEN vẫn bật 11,0% lên 3,61 và dí sát đỉnh ngày ae.\n\nVol 24h 6,271 triệu bằng 9,37% vốn hoá 66,93 triệu, FDV 75,733 triệu; OI phái sinh 21,291 triệu, 7 ngày +11,88% nhưng 30 ngày vẫn -2,54%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX +0,005%, OI OKX 0,825 triệu; chờ hồi 3,50-3,54 giữ được mới xét, thủng 3,45 mình bỏ.\n\nBiên ngày 3,21-3,61, cách đỉnh cũ 165,92 còn -97,83%, ae thấy tiền thật gom hay chỉ quét short ngắn hạn?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zen-oi-20261230-1556.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-30T08:57:18Z",
-      "status": "pending"
-    },
-    {
       "id": "beat-oi-20261230-1611",
       "text": "OI phái sinh 13,575 triệu bằng 73,3% vốn hoá 18,523 triệu, $BEAT vẫn kéo +12,6% lên 0,04933 ae.\n\nVol 24h chỉ 2,259 triệu bằng 12,2% vốn hoá, FDV 49,327 triệu; biên ngày 0,04263-0,05041, 7 ngày +16,66% nhưng 30 ngày vẫn -16,90%, chưa rõ tin riêng.\n\nMình chưa đuổi long gần đỉnh khi funding OKX +0,005%, OI OKX 1,855 triệu; chờ hồi 0,0475-0,0482 giữ được mới xét, thủng 0,0468 mình bỏ.\n\nLưu hành 375,517/1.000 triệu, OI dày mà vol mỏng vậy ae cẩn thận cú quét hai đầu nhé!",
       "orbit_text": "OI phái sinh 13,575 triệu bằng 73,3% vốn hoá 18,523 triệu, $BEAT vẫn kéo +12,6% lên 0,04933 ae.\n\nVol 24h chỉ 2,259 triệu bằng 12,2% vốn hoá, FDV 49,327 triệu; biên ngày 0,04263-0,05041, 7 ngày +16,66% nhưng 30 ngày vẫn -16,90%, chưa rõ tin riêng.\n\nMình chưa đuổi long gần đỉnh khi funding OKX +0,005%, OI OKX 1,855 triệu; chờ hồi 0,0475-0,0482 giữ được mới xét, thủng 0,0468 mình bỏ.\n\nLưu hành 375,517/1.000 triệu, OI dày mà vol mỏng vậy ae cẩn thận cú quét hai đầu nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/arkm-funding-20261230-1737.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-30T10:38:28Z",
+      "status": "pending"
+    },
+    {
+      "id": "bio-oi-20261230-1802",
+      "text": "Vol 24h 8,162 triệu bằng 27,6% vốn hoá 29,527 triệu, $BIO kéo +12,0% lên 0,01377 sát đỉnh ngày 0,01381 ae.\n\nOI phái sinh 12,329 triệu bằng 41,8% vốn hoá, FDV 45,702 triệu, TVL chỉ 1,651 triệu; 7 ngày +7,17% nhưng 30 ngày vẫn -4,77%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX +0,005%, OI OKX 0,804 triệu; chờ hồi 0,0133-0,0135 giữ mới xét, thủng 0,0130 mình bỏ.\n\nLưu hành 2,145/3,32 tỷ, cách đỉnh cũ 0,889 còn -98,46%, ae thấy tiền thật gom hay sắp quét hai đầu?",
+      "orbit_text": "Vol 24h 8,162 triệu bằng 27,6% vốn hoá 29,527 triệu, $BIO kéo +12,0% lên 0,01377 sát đỉnh ngày 0,01381 ae.\n\nOI phái sinh 12,329 triệu bằng 41,8% vốn hoá, FDV 45,702 triệu, TVL chỉ 1,651 triệu; 7 ngày +7,17% nhưng 30 ngày vẫn -4,77%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX +0,005%, OI OKX 0,804 triệu; chờ hồi 0,0133-0,0135 giữ mới xét, thủng 0,0130 mình bỏ.\n\nLưu hành 2,145/3,32 tỷ, cách đỉnh cũ 0,889 còn -98,46%, ae thấy tiền thật gom hay sắp quét hai đầu?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/bio-oi-20261230-1802.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-30T11:02:53Z",
       "status": "pending"
     }
   ]
