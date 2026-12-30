@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "dash-vol-20261230-1506",
-      "text": "Vol 24h tăng 48,45% lên 49,92 triệu, $DASH kéo +11,95% lên 32,32 và dí sát đỉnh ngày 32,38 ae.\n\nVốn hoá 416,18 triệu, vol bằng 12% vốn hoá, FDV 606,82 triệu; 7 ngày +11,11% nhưng 30 ngày vẫn -9,85%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX +0,005%, OI OKX 2,535 triệu; chờ hồi 31,2-31,5 giữ được mới xét, thủng 30,8 mình bỏ.\n\nLưu hành 12,87/18,9 triệu, cách đỉnh cũ 1.493,59 còn -97,85%, ae thấy tiền thật vào hay chỉ quét short ngắn hạn?",
-      "orbit_text": "Vol 24h tăng 48,45% lên 49,92 triệu, $DASH kéo +11,95% lên 32,32 và dí sát đỉnh ngày 32,38 ae.\n\nVốn hoá 416,18 triệu, vol bằng 12% vốn hoá, FDV 606,82 triệu; 7 ngày +11,11% nhưng 30 ngày vẫn -9,85%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX +0,005%, OI OKX 2,535 triệu; chờ hồi 31,2-31,5 giữ được mới xét, thủng 30,8 mình bỏ.\n\nLưu hành 12,87/18,9 triệu, cách đỉnh cũ 1.493,59 còn -97,85%, ae thấy tiền thật vào hay chỉ quét short ngắn hạn?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/dash-vol-20261230-1506.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-30T08:02:03Z",
-      "status": "pending"
-    },
-    {
       "id": "night-thinliq-20261230-1524",
       "text": "Vốn hoá 739,03 triệu, $NIGHT +11,7% lên 0,04450 nhưng vol 16,2 triệu chỉ bằng 2,19% vốn hoá ae.\n\nVol tăng 43,23%, FDV 1,06 tỷ, lưu hành 16,6/24 tỷ; 7 ngày +18,57% nhưng 30 ngày vẫn -16,37%, thanh khoản chỉ 0,29% vốn hoá, chưa rõ tin riêng.\n\nMình chưa đuổi long gần đỉnh 0,04486 khi funding OKX +0,003%, OI OKX 3,188 triệu; chờ hồi 0,0432-0,0436 giữ được mới xét, thủng 0,0428 mình bỏ.\n\nCách đỉnh cũ 0,118529 còn -62,43%, holders 16,95 nghìn, ae đừng FOMO đuổi giá khi thanh khoản mỏng nhé!",
       "orbit_text": "Vốn hoá 739,03 triệu, $NIGHT +11,7% lên 0,04450 nhưng vol 16,2 triệu chỉ bằng 2,19% vốn hoá ae.\n\nVol tăng 43,23%, FDV 1,06 tỷ, lưu hành 16,6/24 tỷ; 7 ngày +18,57% nhưng 30 ngày vẫn -16,37%, thanh khoản chỉ 0,29% vốn hoá, chưa rõ tin riêng.\n\nMình chưa đuổi long gần đỉnh 0,04486 khi funding OKX +0,003%, OI OKX 3,188 triệu; chờ hồi 0,0432-0,0436 giữ được mới xét, thủng 0,0428 mình bỏ.\n\nCách đỉnh cũ 0,118529 còn -62,43%, holders 16,95 nghìn, ae đừng FOMO đuổi giá khi thanh khoản mỏng nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/strk-vol-20261230-1644.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-30T09:41:22Z",
+      "status": "pending"
+    },
+    {
+      "id": "apr-tvl-20261230-1707",
+      "text": "TVL chỉ 96,4 nghìn mà vốn hoá $APR 9,42 triệu, tỷ lệ tới 97,96 lần, giá vẫn +10,42% lên 0,02344 ae.\n\nVol 24h 5,33 triệu tăng 312,1%, bằng 56,45% vốn hoá, FDV 23,44 triệu; thanh khoản chỉ 2,04% vốn hoá, 7 ngày +8,97% nhưng 30 ngày vẫn -20,54%.\n\nMình chưa đuổi long khi funding OKX +0,005%, OI OKX 1,205 triệu; chờ hồi 0,0228-0,0230 giữ được mới xét, thủng 0,0222 mình bỏ.\n\nLưu hành 402,08/1.000 triệu, holders 16,66 nghìn, cách đỉnh cũ 0,73956 còn -96,82% nên ae đừng FOMO đuổi giá nhé!",
+      "orbit_text": "TVL chỉ 96,4 nghìn mà vốn hoá $APR 9,42 triệu, tỷ lệ tới 97,96 lần, giá vẫn +10,42% lên 0,02344 ae.\n\nVol 24h 5,33 triệu tăng 312,1%, bằng 56,45% vốn hoá, FDV 23,44 triệu; thanh khoản chỉ 2,04% vốn hoá, 7 ngày +8,97% nhưng 30 ngày vẫn -20,54%.\n\nMình chưa đuổi long khi funding OKX +0,005%, OI OKX 1,205 triệu; chờ hồi 0,0228-0,0230 giữ được mới xét, thủng 0,0222 mình bỏ.\n\nLưu hành 402,08/1.000 triệu, holders 16,66 nghìn, cách đỉnh cũ 0,73956 còn -96,82% nên ae đừng FOMO đuổi giá nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/apr-tvl-20261230-1707.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-30T10:07:08Z",
       "status": "pending"
     }
   ]
