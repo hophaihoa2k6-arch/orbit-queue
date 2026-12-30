@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "aave-tvl-20261230-1038",
-      "text": "TVL 14,011 tỷ gấp hơn 10 lần vốn hoá 1,385 tỷ mà $AAVE vẫn rơi 8,9% về 89,68, dí sát đáy biên 89,71-99,16 ae.\n\nVol 24h 127,57 triệu bằng 9,2% vốn hoá, OI phái sinh 303,894 triệu; funding OKX âm -0,023%, OI OKX 11,49 triệu, thêm đề xuất hạ ngưỡng thanh lý xuống 93,5% cho 139,6 triệu khoản vay.\n\nMình chưa bắt đáy vội, chỉ xét long nếu 89,6-90 giữ được và giá lấy lại 92; thủng 88,5 mình bỏ, chờ quét sâu.\n\nLưu hành 15,447/16 triệu gần full, ae thấy đây là rũ long để hồi hay đầu sóng giảm?",
-      "orbit_text": "TVL 14,011 tỷ gấp hơn 10 lần vốn hoá 1,385 tỷ mà $AAVE vẫn rơi 8,9% về 89,68, dí sát đáy biên 89,71-99,16 ae.\n\nVol 24h 127,57 triệu bằng 9,2% vốn hoá, OI phái sinh 303,894 triệu; funding OKX âm -0,023%, OI OKX 11,49 triệu, thêm đề xuất hạ ngưỡng thanh lý xuống 93,5% cho 139,6 triệu khoản vay.\n\nMình chưa bắt đáy vội, chỉ xét long nếu 89,6-90 giữ được và giá lấy lại 92; thủng 88,5 mình bỏ, chờ quét sâu.\n\nLưu hành 15,447/16 triệu gần full, ae thấy đây là rũ long để hồi hay đầu sóng giảm?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/aave-tvl-20261230-1038.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-30T03:38:36Z",
-      "status": "pending"
-    },
-    {
       "id": "based-vol-20261230-1110",
       "text": "Vol 24h 18,367 triệu vượt vốn hoá 14,793 triệu mà $BASED +13,4% lên 0,06294, đỉnh ngày quét 0,06817 rồi lùi lại ae.\n\nFDV 62,95 triệu gấp 4,3 lần vốn hoá, lưu hành 235/1.000 triệu; 30 ngày +59,3%, chưa rõ tin riêng, funding OKX +0,005%.\n\nMình chưa đuổi long sau cú quét đỉnh khi OI OKX 4,20 triệu: chờ hồi 0,0605-0,0615 giữ được mới xét, thủng 0,0595 mình bỏ.\n\nVol lớn hơn vốn hoá mà giá không giữ nổi vùng cao, ae thấy gom tiếp hay chỉ còn nhịp xả lên đầu long đuổi?",
       "orbit_text": "Vol 24h 18,367 triệu vượt vốn hoá 14,793 triệu mà $BASED +13,4% lên 0,06294, đỉnh ngày quét 0,06817 rồi lùi lại ae.\n\nFDV 62,95 triệu gấp 4,3 lần vốn hoá, lưu hành 235/1.000 triệu; 30 ngày +59,3%, chưa rõ tin riêng, funding OKX +0,005%.\n\nMình chưa đuổi long sau cú quét đỉnh khi OI OKX 4,20 triệu: chờ hồi 0,0605-0,0615 giữ được mới xét, thủng 0,0595 mình bỏ.\n\nVol lớn hơn vốn hoá mà giá không giữ nổi vùng cao, ae thấy gom tiếp hay chỉ còn nhịp xả lên đầu long đuổi?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/wif-vol-20261230-1223.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-30T05:24:51Z",
+      "status": "pending"
+    },
+    {
+      "id": "opn-thinliq-20261230-1244",
+      "text": "Thanh khoản chỉ 0,02% vốn hoá mà $OPN +9,77% lên 0,02396, vol 2,64 triệu bằng 59,37% vốn hoá 4,52 triệu ae.\n\nFDV 23,96 triệu gấp 5,3 lần vốn hoá, lưu hành 188,75/1.000 triệu, holders 44,08 nghìn; 7 ngày +6,09%, 30 ngày -24,99%, cách đỉnh 0,4646 tới -94,81%.\n\nMình chưa đuổi long sát đỉnh ngày 0,02430, funding OKX +0,005%, OI OKX 0,347 triệu; chờ hồi 0,0232-0,0235 giữ được mới xét, thủng 0,0228 mình bỏ.\n\nVốn hoá bé, thanh khoản mỏng vậy, cú kéo này là tiền thật hay chỉ quét short ae?",
+      "orbit_text": "Thanh khoản chỉ 0,02% vốn hoá mà $OPN +9,77% lên 0,02396, vol 2,64 triệu bằng 59,37% vốn hoá 4,52 triệu ae.\n\nFDV 23,96 triệu gấp 5,3 lần vốn hoá, lưu hành 188,75/1.000 triệu, holders 44,08 nghìn; 7 ngày +6,09%, 30 ngày -24,99%, cách đỉnh 0,4646 tới -94,81%.\n\nMình chưa đuổi long sát đỉnh ngày 0,02430, funding OKX +0,005%, OI OKX 0,347 triệu; chờ hồi 0,0232-0,0235 giữ được mới xét, thủng 0,0228 mình bỏ.\n\nVốn hoá bé, thanh khoản mỏng vậy, cú kéo này là tiền thật hay chỉ quét short ae?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/opn-thinliq-20261230-1244.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-30T05:45:08Z",
       "status": "pending"
     }
   ]
