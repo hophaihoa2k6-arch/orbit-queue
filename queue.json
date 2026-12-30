@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "lit-dump-20261230-0857",
-      "text": "Từ vùng 2,50 rơi thẳng về 2,21, $LIT -12,3% trong 24h mà OI phái sinh vẫn còn 148,47 triệu ae.\n\nVol 24h 63,594 triệu, vốn hoá 552,174 triệu, FDV 2,168 tỷ; biên ngày 2,16-2,56, TVL 723,429 triệu còn cao hơn vốn hoá.\n\nMình chưa xét long khi funding OKX -0,002%, OI OKX 12,004 triệu; chờ lấy lại 2,28-2,30 và giữ được mới tính, thủng 2,16 mình bỏ.\n\nLưu hành 250,1/981,909 triệu, FDV gấp 3,9 lần vốn hoá, nhịp xả này chưa có đáy rõ thì ae mình cứ chậm một nhịp cho chắc!",
-      "orbit_text": "Từ vùng 2,50 rơi thẳng về 2,21, $LIT -12,3% trong 24h mà OI phái sinh vẫn còn 148,47 triệu ae.\n\nVol 24h 63,594 triệu, vốn hoá 552,174 triệu, FDV 2,168 tỷ; biên ngày 2,16-2,56, TVL 723,429 triệu còn cao hơn vốn hoá.\n\nMình chưa xét long khi funding OKX -0,002%, OI OKX 12,004 triệu; chờ lấy lại 2,28-2,30 và giữ được mới tính, thủng 2,16 mình bỏ.\n\nLưu hành 250,1/981,909 triệu, FDV gấp 3,9 lần vốn hoá, nhịp xả này chưa có đáy rõ thì ae mình cứ chậm một nhịp cho chắc!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/lit-dump-20261230-0857.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-30T01:57:46Z",
-      "status": "pending"
-    },
-    {
       "id": "cetus-vol-20261230-0929",
       "text": "Vol 24h 36,27 triệu tăng 1.226% bằng 239,32% vốn hoá, $CETUS +17,86% lên 0,01550 mà đỉnh ngày quét 0,02051 ae.\n\nVốn hoá 15,16 triệu, FDV 15,5 triệu, lưu hành 978,26/1 tỷ; liq/vốn hoá 5,79%, OI phái sinh 13,559 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sau cú lùi hơn 24% từ đỉnh, chỉ xét nếu giữ 0,0150-0,0155 rồi lấy lại 0,0170; thủng 0,0148 mình đứng ngoài chờ retest.\n\nTiền vào hơn hai lần vốn hoá mà giá chưa giữ nổi vùng cao, ae thấy gom thật hay quét thanh khoản hai đầu?",
       "orbit_text": "Vol 24h 36,27 triệu tăng 1.226% bằng 239,32% vốn hoá, $CETUS +17,86% lên 0,01550 mà đỉnh ngày quét 0,02051 ae.\n\nVốn hoá 15,16 triệu, FDV 15,5 triệu, lưu hành 978,26/1 tỷ; liq/vốn hoá 5,79%, OI phái sinh 13,559 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sau cú lùi hơn 24% từ đỉnh, chỉ xét nếu giữ 0,0150-0,0155 rồi lấy lại 0,0170; thủng 0,0148 mình đứng ngoài chờ retest.\n\nTiền vào hơn hai lần vốn hoá mà giá chưa giữ nổi vùng cao, ae thấy gom thật hay quét thanh khoản hai đầu?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/aave-tvl-20261230-1038.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-30T03:38:36Z",
+      "status": "pending"
+    },
+    {
+      "id": "based-vol-20261230-1110",
+      "text": "Vol 24h 18,367 triệu vượt vốn hoá 14,793 triệu mà $BASED +13,4% lên 0,06294, đỉnh ngày quét 0,06817 rồi lùi lại ae.\n\nFDV 62,95 triệu gấp 4,3 lần vốn hoá, lưu hành 235/1.000 triệu; 30 ngày +59,3%, chưa rõ tin riêng, funding OKX +0,005%.\n\nMình chưa đuổi long sau cú quét đỉnh khi OI OKX 4,20 triệu: chờ hồi 0,0605-0,0615 giữ được mới xét, thủng 0,0595 mình bỏ.\n\nVol lớn hơn vốn hoá mà giá không giữ nổi vùng cao, ae thấy gom tiếp hay chỉ còn nhịp xả lên đầu long đuổi?",
+      "orbit_text": "Vol 24h 18,367 triệu vượt vốn hoá 14,793 triệu mà $BASED +13,4% lên 0,06294, đỉnh ngày quét 0,06817 rồi lùi lại ae.\n\nFDV 62,95 triệu gấp 4,3 lần vốn hoá, lưu hành 235/1.000 triệu; 30 ngày +59,3%, chưa rõ tin riêng, funding OKX +0,005%.\n\nMình chưa đuổi long sau cú quét đỉnh khi OI OKX 4,20 triệu: chờ hồi 0,0605-0,0615 giữ được mới xét, thủng 0,0595 mình bỏ.\n\nVol lớn hơn vốn hoá mà giá không giữ nổi vùng cao, ae thấy gom tiếp hay chỉ còn nhịp xả lên đầu long đuổi?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/based-vol-20261230-1110.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-30T04:10:59Z",
       "status": "pending"
     }
   ]
