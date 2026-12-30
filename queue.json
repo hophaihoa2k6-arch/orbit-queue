@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "river-oi-20261230-1157",
-      "text": "OI phái sinh 65,183 triệu gần bằng vốn hoá 66,049 triệu mà $RIVER +12,8% lên 1,60, đòn bẩy chất dày ae.\n\nVol 24h 12,721 triệu bằng 19,26% vốn hoá, FDV 160 triệu, TVL 12,396 triệu; 7 ngày +50,28%, 30 ngày +207,44%, chưa rõ tin riêng.\n\nMình chưa đuổi long gần đỉnh khi funding OKX +0,005%, OI OKX 8,05 triệu; chỉ xét nếu hồi 1,54-1,56 giữ được rồi lấy lại 1,64, thủng 1,52 mình bỏ.\n\nLưu hành 41,281/100 triệu, biên ngày 1,35-1,68, OI dày thế này ae thấy còn quét đỉnh hay sắp rũ mạnh hai đầu?",
-      "orbit_text": "OI phái sinh 65,183 triệu gần bằng vốn hoá 66,049 triệu mà $RIVER +12,8% lên 1,60, đòn bẩy chất dày ae.\n\nVol 24h 12,721 triệu bằng 19,26% vốn hoá, FDV 160 triệu, TVL 12,396 triệu; 7 ngày +50,28%, 30 ngày +207,44%, chưa rõ tin riêng.\n\nMình chưa đuổi long gần đỉnh khi funding OKX +0,005%, OI OKX 8,05 triệu; chỉ xét nếu hồi 1,54-1,56 giữ được rồi lấy lại 1,64, thủng 1,52 mình bỏ.\n\nLưu hành 41,281/100 triệu, biên ngày 1,35-1,68, OI dày thế này ae thấy còn quét đỉnh hay sắp rũ mạnh hai đầu?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/river-oi-20261230-1157.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-30T04:58:32Z",
-      "status": "pending"
-    },
-    {
       "id": "wif-vol-20261230-1223",
       "text": "Cách đỉnh cũ 4,83 tới -97,47% mà $WIF vẫn kéo +11,82% lên 0,1225, vol nhảy 55,33% trong ngày ae.\n\nVol 24h 40,57 triệu bằng 33,58% vốn hoá 122,42 triệu, FDV 120,68 triệu; holders 264,98 nghìn, lưu hành 998,83 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,123 khi funding OKX +0,005%, OI OKX 3,10 triệu; chờ hồi 0,118-0,120 giữ được mới xét, thủng 0,115 mình bỏ.\n\nVol tăng hơn nửa mà OI còn mỏng, nhịp này dễ quét hai đầu lắm, ae cẩn thận kẻo bị úp ngược!",
       "orbit_text": "Cách đỉnh cũ 4,83 tới -97,47% mà $WIF vẫn kéo +11,82% lên 0,1225, vol nhảy 55,33% trong ngày ae.\n\nVol 24h 40,57 triệu bằng 33,58% vốn hoá 122,42 triệu, FDV 120,68 triệu; holders 264,98 nghìn, lưu hành 998,83 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,123 khi funding OKX +0,005%, OI OKX 3,10 triệu; chờ hồi 0,118-0,120 giữ được mới xét, thủng 0,115 mình bỏ.\n\nVol tăng hơn nửa mà OI còn mỏng, nhịp này dễ quét hai đầu lắm, ae cẩn thận kẻo bị úp ngược!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/trust-dump-20261230-1338.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-30T06:38:36Z",
+      "status": "pending"
+    },
+    {
+      "id": "metis-vol-20261230-1412",
+      "text": "Cách đỉnh cũ 323,54 tới -99,4% mà $METIS vẫn bật +14,5% lên 1,92, dí sát đỉnh ngày 1,93 ae.\n\nVol 24h 9,632 triệu bằng 60,8% vốn hoá 15,853 triệu, FDV 19,188 triệu; OI phái sinh 3,679 triệu, 7 ngày +14,37% nhưng 30 ngày vẫn -10,14%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX +0,005%, OI OKX chỉ 0,251 triệu; chờ hồi 1,84-1,86 giữ được mới xét, thủng 1,81 mình bỏ.\n\nLưu hành 8,262/10 triệu gần full, vốn hoá bé thế này ae thấy còn quét qua 1,93 hay lại xả về vùng 1,70?",
+      "orbit_text": "Cách đỉnh cũ 323,54 tới -99,4% mà $METIS vẫn bật +14,5% lên 1,92, dí sát đỉnh ngày 1,93 ae.\n\nVol 24h 9,632 triệu bằng 60,8% vốn hoá 15,853 triệu, FDV 19,188 triệu; OI phái sinh 3,679 triệu, 7 ngày +14,37% nhưng 30 ngày vẫn -10,14%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh khi funding OKX +0,005%, OI OKX chỉ 0,251 triệu; chờ hồi 1,84-1,86 giữ được mới xét, thủng 1,81 mình bỏ.\n\nLưu hành 8,262/10 triệu gần full, vốn hoá bé thế này ae thấy còn quét qua 1,93 hay lại xả về vùng 1,70?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/metis-vol-20261230-1412.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-30T07:07:41Z",
       "status": "pending"
     }
   ]
