@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "wif-vol-20261230-1223",
-      "text": "Cách đỉnh cũ 4,83 tới -97,47% mà $WIF vẫn kéo +11,82% lên 0,1225, vol nhảy 55,33% trong ngày ae.\n\nVol 24h 40,57 triệu bằng 33,58% vốn hoá 122,42 triệu, FDV 120,68 triệu; holders 264,98 nghìn, lưu hành 998,83 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,123 khi funding OKX +0,005%, OI OKX 3,10 triệu; chờ hồi 0,118-0,120 giữ được mới xét, thủng 0,115 mình bỏ.\n\nVol tăng hơn nửa mà OI còn mỏng, nhịp này dễ quét hai đầu lắm, ae cẩn thận kẻo bị úp ngược!",
-      "orbit_text": "Cách đỉnh cũ 4,83 tới -97,47% mà $WIF vẫn kéo +11,82% lên 0,1225, vol nhảy 55,33% trong ngày ae.\n\nVol 24h 40,57 triệu bằng 33,58% vốn hoá 122,42 triệu, FDV 120,68 triệu; holders 264,98 nghìn, lưu hành 998,83 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,123 khi funding OKX +0,005%, OI OKX 3,10 triệu; chờ hồi 0,118-0,120 giữ được mới xét, thủng 0,115 mình bỏ.\n\nVol tăng hơn nửa mà OI còn mỏng, nhịp này dễ quét hai đầu lắm, ae cẩn thận kẻo bị úp ngược!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/wif-vol-20261230-1223.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-30T05:24:51Z",
-      "status": "pending"
-    },
-    {
       "id": "opn-thinliq-20261230-1244",
       "text": "Thanh khoản chỉ 0,02% vốn hoá mà $OPN +9,77% lên 0,02396, vol 2,64 triệu bằng 59,37% vốn hoá 4,52 triệu ae.\n\nFDV 23,96 triệu gấp 5,3 lần vốn hoá, lưu hành 188,75/1.000 triệu, holders 44,08 nghìn; 7 ngày +6,09%, 30 ngày -24,99%, cách đỉnh 0,4646 tới -94,81%.\n\nMình chưa đuổi long sát đỉnh ngày 0,02430, funding OKX +0,005%, OI OKX 0,347 triệu; chờ hồi 0,0232-0,0235 giữ được mới xét, thủng 0,0228 mình bỏ.\n\nVốn hoá bé, thanh khoản mỏng vậy, cú kéo này là tiền thật hay chỉ quét short ae?",
       "orbit_text": "Thanh khoản chỉ 0,02% vốn hoá mà $OPN +9,77% lên 0,02396, vol 2,64 triệu bằng 59,37% vốn hoá 4,52 triệu ae.\n\nFDV 23,96 triệu gấp 5,3 lần vốn hoá, lưu hành 188,75/1.000 triệu, holders 44,08 nghìn; 7 ngày +6,09%, 30 ngày -24,99%, cách đỉnh 0,4646 tới -94,81%.\n\nMình chưa đuổi long sát đỉnh ngày 0,02430, funding OKX +0,005%, OI OKX 0,347 triệu; chờ hồi 0,0232-0,0235 giữ được mới xét, thủng 0,0228 mình bỏ.\n\nVốn hoá bé, thanh khoản mỏng vậy, cú kéo này là tiền thật hay chỉ quét short ae?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/metis-vol-20261230-1412.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-30T07:07:41Z",
+      "status": "pending"
+    },
+    {
+      "id": "acu-funding-20261230-1432",
+      "text": "Funding OKX +0,115% mà OI OKX chỉ 0,156 triệu, $ACU vẫn +11,1% lên 0,08433, long đang trả phí khá đắt ae.\n\nVol 24h 4,811 triệu bằng 11,55% vốn hoá 41,662 triệu, FDV 87,89 triệu; OI phái sinh 5,621 triệu, biên ngày 0,07402-0,08671, 7 ngày mới +2,07%.\n\nMình chưa đuổi long gần đỉnh khi funding dương cao; chờ hồi 0,0815-0,0825 giữ được mới xét, thủng 0,0805 mình bỏ.\n\nLưu hành 493,479/1.041 triệu, cách đỉnh cũ 0,3159 còn -73,28%, ae đừng thấy vốn hoá bé mà FOMO đuổi giá nhé!",
+      "orbit_text": "Funding OKX +0,115% mà OI OKX chỉ 0,156 triệu, $ACU vẫn +11,1% lên 0,08433, long đang trả phí khá đắt ae.\n\nVol 24h 4,811 triệu bằng 11,55% vốn hoá 41,662 triệu, FDV 87,89 triệu; OI phái sinh 5,621 triệu, biên ngày 0,07402-0,08671, 7 ngày mới +2,07%.\n\nMình chưa đuổi long gần đỉnh khi funding dương cao; chờ hồi 0,0815-0,0825 giữ được mới xét, thủng 0,0805 mình bỏ.\n\nLưu hành 493,479/1.041 triệu, cách đỉnh cũ 0,3159 còn -73,28%, ae đừng thấy vốn hoá bé mà FOMO đuổi giá nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/acu-funding-20261230-1432.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-30T07:34:01Z",
       "status": "pending"
     }
   ]
