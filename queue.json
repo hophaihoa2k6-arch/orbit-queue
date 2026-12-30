@@ -35,6 +35,15 @@
       "square_url": "orbit-only",
       "queued_at": "2026-12-30T02:30:54Z",
       "status": "pending"
+    },
+    {
+      "id": "eden-funding-20261230-0948",
+      "text": "Funding OKX âm tới -0,159% mà $EDEN vẫn +18,81% lên 0,05430, short đang trả phí rất gắt để giữ vị thế ae.\n\nVol 24h 52,26 triệu tăng 225%, bằng 239,29% vốn hoá 21,83 triệu, thanh khoản chỉ 1,84%; FDV 54,3 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,05707 khi OI OKX 1,625 triệu: chờ hồi 0,0520-0,0530 giữ được mới xét, thủng 0,0505 mình bỏ.\n\nLưu hành 402/1.000 triệu, holders 12,73 nghìn, funding âm sâu thế này ae thấy còn quét short tiếp hay sắp xả ngược?",
+      "orbit_text": "Funding OKX âm tới -0,159% mà $EDEN vẫn +18,81% lên 0,05430, short đang trả phí rất gắt để giữ vị thế ae.\n\nVol 24h 52,26 triệu tăng 225%, bằng 239,29% vốn hoá 21,83 triệu, thanh khoản chỉ 1,84%; FDV 54,3 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,05707 khi OI OKX 1,625 triệu: chờ hồi 0,0520-0,0530 giữ được mới xét, thủng 0,0505 mình bỏ.\n\nLưu hành 402/1.000 triệu, holders 12,73 nghìn, funding âm sâu thế này ae thấy còn quét short tiếp hay sắp xả ngược?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/eden-funding-20261230-0948.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-30T02:49:11Z",
+      "status": "pending"
     }
   ]
 }
