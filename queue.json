@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "grass-oi-20261230-1014",
-      "text": "OI phái sinh 40,256 triệu mà $GRASS mới +11,2% lên 0,3351, giá còn cách đỉnh ngày 0,3543 một đoạn ae.\n\nVol 24h 21,709 triệu bằng 8,7% vốn hoá 249,895 triệu, FDV 335,033 triệu; 7 ngày +10,07%, 30 ngày -4,77%, chưa rõ tin riêng, funding OKX +0,0103%.\n\nMình nghiêng chờ long có điều kiện khi hồi 0,320-0,325 giữ được, OI OKX 3,229 triệu chưa quá nóng; thủng 0,310 mình bỏ ý này.\n\nLưu hành 745,881/1.000 triệu mà vẫn dưới đỉnh cũ tới 91,39%, ae đừng FOMO đuổi giá giữa chừng nhé!",
-      "orbit_text": "OI phái sinh 40,256 triệu mà $GRASS mới +11,2% lên 0,3351, giá còn cách đỉnh ngày 0,3543 một đoạn ae.\n\nVol 24h 21,709 triệu bằng 8,7% vốn hoá 249,895 triệu, FDV 335,033 triệu; 7 ngày +10,07%, 30 ngày -4,77%, chưa rõ tin riêng, funding OKX +0,0103%.\n\nMình nghiêng chờ long có điều kiện khi hồi 0,320-0,325 giữ được, OI OKX 3,229 triệu chưa quá nóng; thủng 0,310 mình bỏ ý này.\n\nLưu hành 745,881/1.000 triệu mà vẫn dưới đỉnh cũ tới 91,39%, ae đừng FOMO đuổi giá giữa chừng nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/grass-oi-20261230-1014.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-30T03:13:06.065454Z",
-      "status": "pending"
-    },
-    {
       "id": "aave-tvl-20261230-1038",
       "text": "TVL 14,011 tỷ gấp hơn 10 lần vốn hoá 1,385 tỷ mà $AAVE vẫn rơi 8,9% về 89,68, dí sát đáy biên 89,71-99,16 ae.\n\nVol 24h 127,57 triệu bằng 9,2% vốn hoá, OI phái sinh 303,894 triệu; funding OKX âm -0,023%, OI OKX 11,49 triệu, thêm đề xuất hạ ngưỡng thanh lý xuống 93,5% cho 139,6 triệu khoản vay.\n\nMình chưa bắt đáy vội, chỉ xét long nếu 89,6-90 giữ được và giá lấy lại 92; thủng 88,5 mình bỏ, chờ quét sâu.\n\nLưu hành 15,447/16 triệu gần full, ae thấy đây là rũ long để hồi hay đầu sóng giảm?",
       "orbit_text": "TVL 14,011 tỷ gấp hơn 10 lần vốn hoá 1,385 tỷ mà $AAVE vẫn rơi 8,9% về 89,68, dí sát đáy biên 89,71-99,16 ae.\n\nVol 24h 127,57 triệu bằng 9,2% vốn hoá, OI phái sinh 303,894 triệu; funding OKX âm -0,023%, OI OKX 11,49 triệu, thêm đề xuất hạ ngưỡng thanh lý xuống 93,5% cho 139,6 triệu khoản vay.\n\nMình chưa bắt đáy vội, chỉ xét long nếu 89,6-90 giữ được và giá lấy lại 92; thủng 88,5 mình bỏ, chờ quét sâu.\n\nLưu hành 15,447/16 triệu gần full, ae thấy đây là rũ long để hồi hay đầu sóng giảm?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/river-oi-20261230-1157.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-30T04:58:32Z",
+      "status": "pending"
+    },
+    {
+      "id": "wif-vol-20261230-1223",
+      "text": "Cách đỉnh cũ 4,83 tới -97,47% mà $WIF vẫn kéo +11,82% lên 0,1225, vol nhảy 55,33% trong ngày ae.\n\nVol 24h 40,57 triệu bằng 33,58% vốn hoá 122,42 triệu, FDV 120,68 triệu; holders 264,98 nghìn, lưu hành 998,83 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,123 khi funding OKX +0,005%, OI OKX 3,10 triệu; chờ hồi 0,118-0,120 giữ được mới xét, thủng 0,115 mình bỏ.\n\nVol tăng hơn nửa mà OI còn mỏng, nhịp này dễ quét hai đầu lắm, ae cẩn thận kẻo bị úp ngược!",
+      "orbit_text": "Cách đỉnh cũ 4,83 tới -97,47% mà $WIF vẫn kéo +11,82% lên 0,1225, vol nhảy 55,33% trong ngày ae.\n\nVol 24h 40,57 triệu bằng 33,58% vốn hoá 122,42 triệu, FDV 120,68 triệu; holders 264,98 nghìn, lưu hành 998,83 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,123 khi funding OKX +0,005%, OI OKX 3,10 triệu; chờ hồi 0,118-0,120 giữ được mới xét, thủng 0,115 mình bỏ.\n\nVol tăng hơn nửa mà OI còn mỏng, nhịp này dễ quét hai đầu lắm, ae cẩn thận kẻo bị úp ngược!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/wif-vol-20261230-1223.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-30T05:24:51Z",
       "status": "pending"
     }
   ]
