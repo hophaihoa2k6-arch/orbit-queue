@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "banana-vol-20261230-0830",
-      "text": "Đỉnh ngày trên OKX quét 4,063 rồi giá lùi về 3,35, $BANANA vẫn +29,59% mà vol gấp gần 5 lần vốn hoá ae.\n\nVol 24h 71,23 triệu tăng 327,1%, vốn hoá 14,56 triệu, vol/vốn hoá 489,66%; FDV 33,54 triệu, thanh khoản/vốn hoá 15,83%, chưa rõ tin riêng.\n\nMình không đuổi long vùng này, chỉ xét lại nếu retest 3,05-3,15 giữ được; thủng 2,95 mình bỏ vì râu 4,063 cho thấy lực xả trên cao rất mạnh.\n\nLưu hành 4,34/8,4 triệu, holders 11,66 nghìn, ae thấy tiền gom tiếp hay chỉ còn nhịp xả sau cú kéo?",
-      "orbit_text": "Đỉnh ngày trên OKX quét 4,063 rồi giá lùi về 3,35, $BANANA vẫn +29,59% mà vol gấp gần 5 lần vốn hoá ae.\n\nVol 24h 71,23 triệu tăng 327,1%, vốn hoá 14,56 triệu, vol/vốn hoá 489,66%; FDV 33,54 triệu, thanh khoản/vốn hoá 15,83%, chưa rõ tin riêng.\n\nMình không đuổi long vùng này, chỉ xét lại nếu retest 3,05-3,15 giữ được; thủng 2,95 mình bỏ vì râu 4,063 cho thấy lực xả trên cao rất mạnh.\n\nLưu hành 4,34/8,4 triệu, holders 11,66 nghìn, ae thấy tiền gom tiếp hay chỉ còn nhịp xả sau cú kéo?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/banana-vol-20261230-0830.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-30T01:29:12Z",
-      "status": "pending"
-    },
-    {
       "id": "lit-dump-20261230-0857",
       "text": "Từ vùng 2,50 rơi thẳng về 2,21, $LIT -12,3% trong 24h mà OI phái sinh vẫn còn 148,47 triệu ae.\n\nVol 24h 63,594 triệu, vốn hoá 552,174 triệu, FDV 2,168 tỷ; biên ngày 2,16-2,56, TVL 723,429 triệu còn cao hơn vốn hoá.\n\nMình chưa xét long khi funding OKX -0,002%, OI OKX 12,004 triệu; chờ lấy lại 2,28-2,30 và giữ được mới tính, thủng 2,16 mình bỏ.\n\nLưu hành 250,1/981,909 triệu, FDV gấp 3,9 lần vốn hoá, nhịp xả này chưa có đáy rõ thì ae mình cứ chậm một nhịp cho chắc!",
       "orbit_text": "Từ vùng 2,50 rơi thẳng về 2,21, $LIT -12,3% trong 24h mà OI phái sinh vẫn còn 148,47 triệu ae.\n\nVol 24h 63,594 triệu, vốn hoá 552,174 triệu, FDV 2,168 tỷ; biên ngày 2,16-2,56, TVL 723,429 triệu còn cao hơn vốn hoá.\n\nMình chưa xét long khi funding OKX -0,002%, OI OKX 12,004 triệu; chờ lấy lại 2,28-2,30 và giữ được mới tính, thủng 2,16 mình bỏ.\n\nLưu hành 250,1/981,909 triệu, FDV gấp 3,9 lần vốn hoá, nhịp xả này chưa có đáy rõ thì ae mình cứ chậm một nhịp cho chắc!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/grass-oi-20261230-1014.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-30T03:13:06.065454Z",
+      "status": "pending"
+    },
+    {
+      "id": "aave-tvl-20261230-1038",
+      "text": "TVL 14,011 tỷ gấp hơn 10 lần vốn hoá 1,385 tỷ mà $AAVE vẫn rơi 8,9% về 89,68, dí sát đáy biên 89,71-99,16 ae.\n\nVol 24h 127,57 triệu bằng 9,2% vốn hoá, OI phái sinh 303,894 triệu; funding OKX âm -0,023%, OI OKX 11,49 triệu, thêm đề xuất hạ ngưỡng thanh lý xuống 93,5% cho 139,6 triệu khoản vay.\n\nMình chưa bắt đáy vội, chỉ xét long nếu 89,6-90 giữ được và giá lấy lại 92; thủng 88,5 mình bỏ, chờ quét sâu.\n\nLưu hành 15,447/16 triệu gần full, ae thấy đây là rũ long để hồi hay đầu sóng giảm?",
+      "orbit_text": "TVL 14,011 tỷ gấp hơn 10 lần vốn hoá 1,385 tỷ mà $AAVE vẫn rơi 8,9% về 89,68, dí sát đáy biên 89,71-99,16 ae.\n\nVol 24h 127,57 triệu bằng 9,2% vốn hoá, OI phái sinh 303,894 triệu; funding OKX âm -0,023%, OI OKX 11,49 triệu, thêm đề xuất hạ ngưỡng thanh lý xuống 93,5% cho 139,6 triệu khoản vay.\n\nMình chưa bắt đáy vội, chỉ xét long nếu 89,6-90 giữ được và giá lấy lại 92; thủng 88,5 mình bỏ, chờ quét sâu.\n\nLưu hành 15,447/16 triệu gần full, ae thấy đây là rũ long để hồi hay đầu sóng giảm?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/aave-tvl-20261230-1038.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-30T03:38:36Z",
       "status": "pending"
     }
   ]
