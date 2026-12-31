@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "home-dump-20261231-1050",
-      "text": "Đỉnh 0,017888 rồi rơi về 0,01293, $HOME -21,83% mà funding OKX vẫn +0,020% ae.\n\nVol 24h 136,23 triệu giảm 40,22%, vẫn bằng 240,27% vốn hoá 56,97 triệu, FDV 129,32 triệu; 7 ngày +63,74%, 30 ngày +197,68%.\n\nMình chưa bắt đáy sát đáy 0,012896 khi OI OKX 9,08 triệu, thanh khoản chỉ 0,19% vốn hoá; chờ lấy lại 0,0135-0,0138 giữ được mới xét, thủng 0,0128 mình đứng ngoài.\n\nLưu hành 4,4/10 tỷ, holders 95,06 nghìn, cách đỉnh cũ 0,074757 còn -82,71%, ae cẩn thận cú quét sau chuỗi kéo dài nhé!",
-      "orbit_text": "Đỉnh 0,017888 rồi rơi về 0,01293, $HOME -21,83% mà funding OKX vẫn +0,020% ae.\n\nVol 24h 136,23 triệu giảm 40,22%, vẫn bằng 240,27% vốn hoá 56,97 triệu, FDV 129,32 triệu; 7 ngày +63,74%, 30 ngày +197,68%.\n\nMình chưa bắt đáy sát đáy 0,012896 khi OI OKX 9,08 triệu, thanh khoản chỉ 0,19% vốn hoá; chờ lấy lại 0,0135-0,0138 giữ được mới xét, thủng 0,0128 mình đứng ngoài.\n\nLưu hành 4,4/10 tỷ, holders 95,06 nghìn, cách đỉnh cũ 0,074757 còn -82,71%, ae cẩn thận cú quét sau chuỗi kéo dài nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/home-dump-20261231-1050.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-31T03:48:37Z",
-      "status": "pending"
-    },
-    {
       "id": "near-intents-20261231-1117",
       "text": "Tháng 12 swap qua Intents đã 4,89 tỷ, vượt tháng 11 là 4,34 tỷ, $NEAR kéo +18,42% lên 2,64 ae.\n\nVol 24h 735,81 triệu tăng 76,67%, bằng 21,1% vốn hoá 3,47 tỷ; short bị thanh lý 2,43 triệu, long chỉ 0,286 triệu, 30 ngày vẫn -20,39%.\n\nMình chưa đuổi long sát đỉnh 2,68 khi funding OKX +0,01%, OI OKX 32,34 triệu; chờ hồi 2,55-2,58 giữ được mới xét, thủng 2,50 mình bỏ.\n\nBuyback tháng này khoảng 2,31 triệu mà mạng phát hành thêm 2,6 triệu NEAR, ae thấy lực mua này đủ đỡ giá không?",
       "orbit_text": "Tháng 12 swap qua Intents đã 4,89 tỷ, vượt tháng 11 là 4,34 tỷ, $NEAR kéo +18,42% lên 2,64 ae.\n\nVol 24h 735,81 triệu tăng 76,67%, bằng 21,1% vốn hoá 3,47 tỷ; short bị thanh lý 2,43 triệu, long chỉ 0,286 triệu, 30 ngày vẫn -20,39%.\n\nMình chưa đuổi long sát đỉnh 2,68 khi funding OKX +0,01%, OI OKX 32,34 triệu; chờ hồi 2,55-2,58 giữ được mới xét, thủng 2,50 mình bỏ.\n\nBuyback tháng này khoảng 2,31 triệu mà mạng phát hành thêm 2,6 triệu NEAR, ae thấy lực mua này đủ đỡ giá không?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/btw-funding-20261231-1240.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-31T05:38:33Z",
+      "status": "pending"
+    },
+    {
+      "id": "turbo-thinliq-20261231-1305",
+      "text": "Vol tăng 192,5% mà thanh khoản chỉ 0,17% vốn hoá, $TURBO vẫn kéo +12,87% lên 0,0005085 ae.\n\nVol 24h 12,34 triệu bằng 35,59% vốn hoá 35,08 triệu, FDV 34,89 triệu; 7 ngày +11,25% nhưng 30 ngày vẫn -13,84%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,0005183 khi funding OKX -0,008%, OI OKX 0,57 triệu; chờ hồi 0,00049-0,000495 giữ được mới xét, thủng 0,000485 mình bỏ.\n\nLưu hành 68,99/69 tỷ, holders 79,26 nghìn, cách đỉnh cũ 0,014317 còn -96,48% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
+      "orbit_text": "Vol tăng 192,5% mà thanh khoản chỉ 0,17% vốn hoá, $TURBO vẫn kéo +12,87% lên 0,0005085 ae.\n\nVol 24h 12,34 triệu bằng 35,59% vốn hoá 35,08 triệu, FDV 34,89 triệu; 7 ngày +11,25% nhưng 30 ngày vẫn -13,84%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,0005183 khi funding OKX -0,008%, OI OKX 0,57 triệu; chờ hồi 0,00049-0,000495 giữ được mới xét, thủng 0,000485 mình bỏ.\n\nLưu hành 68,99/69 tỷ, holders 79,26 nghìn, cách đỉnh cũ 0,014317 còn -96,48% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/turbo-thinliq-20261231-1305.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-31T06:04:06Z",
       "status": "pending"
     }
   ]
