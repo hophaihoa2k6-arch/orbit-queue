@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "btw-funding-20261231-1240",
-      "text": "Funding OKX âm -0,843% mà $BTW vẫn -12,07% về 0,3745, short trả phí đắt mà giá chưa bật ae.\n\nVol 24h 43,66 triệu giảm 5,5%, bằng 3,72% vốn hoá 1,16 tỷ, FDV 3,74 tỷ; 7 ngày -64,66%, 30 ngày -81,84%, thanh khoản chỉ 0,17% vốn hoá.\n\nMình chưa bắt đáy khi OI OKX 4,12 triệu; chờ lấy lại 0,385-0,39 giữ được mới xét, thủng 0,365 mình đứng ngoài.\n\nLưu hành 3,11/10 tỷ, holders 44,76 nghìn, funding âm sâu vậy ae thấy sắp squeeze hay còn xả tiếp?",
-      "orbit_text": "Funding OKX âm -0,843% mà $BTW vẫn -12,07% về 0,3745, short trả phí đắt mà giá chưa bật ae.\n\nVol 24h 43,66 triệu giảm 5,5%, bằng 3,72% vốn hoá 1,16 tỷ, FDV 3,74 tỷ; 7 ngày -64,66%, 30 ngày -81,84%, thanh khoản chỉ 0,17% vốn hoá.\n\nMình chưa bắt đáy khi OI OKX 4,12 triệu; chờ lấy lại 0,385-0,39 giữ được mới xét, thủng 0,365 mình đứng ngoài.\n\nLưu hành 3,11/10 tỷ, holders 44,76 nghìn, funding âm sâu vậy ae thấy sắp squeeze hay còn xả tiếp?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/btw-funding-20261231-1240.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-31T05:38:33Z",
-      "status": "pending"
-    },
-    {
       "id": "turbo-thinliq-20261231-1305",
       "text": "Vol tăng 192,5% mà thanh khoản chỉ 0,17% vốn hoá, $TURBO vẫn kéo +12,87% lên 0,0005085 ae.\n\nVol 24h 12,34 triệu bằng 35,59% vốn hoá 35,08 triệu, FDV 34,89 triệu; 7 ngày +11,25% nhưng 30 ngày vẫn -13,84%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,0005183 khi funding OKX -0,008%, OI OKX 0,57 triệu; chờ hồi 0,00049-0,000495 giữ được mới xét, thủng 0,000485 mình bỏ.\n\nLưu hành 68,99/69 tỷ, holders 79,26 nghìn, cách đỉnh cũ 0,014317 còn -96,48% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
       "orbit_text": "Vol tăng 192,5% mà thanh khoản chỉ 0,17% vốn hoá, $TURBO vẫn kéo +12,87% lên 0,0005085 ae.\n\nVol 24h 12,34 triệu bằng 35,59% vốn hoá 35,08 triệu, FDV 34,89 triệu; 7 ngày +11,25% nhưng 30 ngày vẫn -13,84%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,0005183 khi funding OKX -0,008%, OI OKX 0,57 triệu; chờ hồi 0,00049-0,000495 giữ được mới xét, thủng 0,000485 mình bỏ.\n\nLưu hành 68,99/69 tỷ, holders 79,26 nghìn, cách đỉnh cũ 0,014317 còn -96,48% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zkp-funding-20261231-1426.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-31T07:22:29Z",
+      "status": "pending"
+    },
+    {
+      "id": "met-vol-20261231-1445",
+      "text": "Vol 24h tăng 178,9% lên 20,1 triệu, $MET kéo +12,16% lên 0,1812 mà OI OKX 0,70 triệu ae.\n\nVol bằng 18,95% vốn hoá 104,8 triệu, FDV 182,11 triệu, thanh khoản 6,31% vốn hoá; 7 ngày +15,55%, 30 ngày +4,42%, chưa rõ tin riêng.\n\nMình chưa đuổi long khi giá đã lùi từ đỉnh ngày 0,1952 và funding OKX +0,005%; chờ hồi 0,176-0,178 giữ được mới xét, thủng 0,172 mình bỏ.\n\nLưu hành 578,35/997,72 triệu, holders 43,53 nghìn, cách đỉnh cũ 0,686913 còn -73,47% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
+      "orbit_text": "Vol 24h tăng 178,9% lên 20,1 triệu, $MET kéo +12,16% lên 0,1812 mà OI OKX 0,70 triệu ae.\n\nVol bằng 18,95% vốn hoá 104,8 triệu, FDV 182,11 triệu, thanh khoản 6,31% vốn hoá; 7 ngày +15,55%, 30 ngày +4,42%, chưa rõ tin riêng.\n\nMình chưa đuổi long khi giá đã lùi từ đỉnh ngày 0,1952 và funding OKX +0,005%; chờ hồi 0,176-0,178 giữ được mới xét, thủng 0,172 mình bỏ.\n\nLưu hành 578,35/997,72 triệu, holders 43,53 nghìn, cách đỉnh cũ 0,686913 còn -73,47% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/met-vol-20261231-1445.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-31T07:45:04Z",
       "status": "pending"
     }
   ]
