@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "turbo-thinliq-20261231-1305",
-      "text": "Vol tăng 192,5% mà thanh khoản chỉ 0,17% vốn hoá, $TURBO vẫn kéo +12,87% lên 0,0005085 ae.\n\nVol 24h 12,34 triệu bằng 35,59% vốn hoá 35,08 triệu, FDV 34,89 triệu; 7 ngày +11,25% nhưng 30 ngày vẫn -13,84%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,0005183 khi funding OKX -0,008%, OI OKX 0,57 triệu; chờ hồi 0,00049-0,000495 giữ được mới xét, thủng 0,000485 mình bỏ.\n\nLưu hành 68,99/69 tỷ, holders 79,26 nghìn, cách đỉnh cũ 0,014317 còn -96,48% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
-      "orbit_text": "Vol tăng 192,5% mà thanh khoản chỉ 0,17% vốn hoá, $TURBO vẫn kéo +12,87% lên 0,0005085 ae.\n\nVol 24h 12,34 triệu bằng 35,59% vốn hoá 35,08 triệu, FDV 34,89 triệu; 7 ngày +11,25% nhưng 30 ngày vẫn -13,84%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,0005183 khi funding OKX -0,008%, OI OKX 0,57 triệu; chờ hồi 0,00049-0,000495 giữ được mới xét, thủng 0,000485 mình bỏ.\n\nLưu hành 68,99/69 tỷ, holders 79,26 nghìn, cách đỉnh cũ 0,014317 còn -96,48% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/turbo-thinliq-20261231-1305.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-31T06:04:06Z",
-      "status": "pending"
-    },
-    {
       "id": "mina-squeeze-20261231-1327",
       "text": "Đang quanh 0,0354 rồi dựng thẳng lên 0,04157, $MINA +17,62% mà chưa rõ tin riêng ae.\n\nVol 24h 8,89 triệu tăng 175,3%, bằng 10,97% vốn hoá 54,53 triệu; 7 ngày +12,52% nhưng 30 ngày vẫn -0,90%.\n\nMình chưa đuổi long sát đỉnh ngày 0,04206 khi funding OKX +0,005%, OI OKX chỉ 0,80 triệu; chờ hồi 0,0395-0,0400 giữ được mới xét, thủng 0,0385 mình bỏ.\n\nLưu hành 1,31/1,31 tỷ, cách đỉnh cũ 9,09 còn -99,55%, ae thấy đây là tiền thật gom hay chỉ cú ép short ngắn hạn?",
       "orbit_text": "Đang quanh 0,0354 rồi dựng thẳng lên 0,04157, $MINA +17,62% mà chưa rõ tin riêng ae.\n\nVol 24h 8,89 triệu tăng 175,3%, bằng 10,97% vốn hoá 54,53 triệu; 7 ngày +12,52% nhưng 30 ngày vẫn -0,90%.\n\nMình chưa đuổi long sát đỉnh ngày 0,04206 khi funding OKX +0,005%, OI OKX chỉ 0,80 triệu; chờ hồi 0,0395-0,0400 giữ được mới xét, thủng 0,0385 mình bỏ.\n\nLưu hành 1,31/1,31 tỷ, cách đỉnh cũ 9,09 còn -99,55%, ae thấy đây là tiền thật gom hay chỉ cú ép short ngắn hạn?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/met-vol-20261231-1445.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-31T07:45:04Z",
+      "status": "pending"
+    },
+    {
+      "id": "fluid-vol-20261231-1512",
+      "text": "Vol 24h tăng 673,2% lên 9,05 triệu, $FLUID dựng +33,04% lên 1,46 mà chưa rõ tin riêng ae.\n\nVol bằng 7,32% vốn hoá 122,52 triệu, FDV 148,31 triệu, thanh khoản 3,11% vốn hoá; 7 ngày +19,97% nhưng 30 ngày vẫn -13,86%.\n\nMình chưa đuổi long sau cú dựng thẳng từ quanh 1,18; chờ hồi 1,36-1,38 giữ được mới xét, thủng 1,32 mình bỏ.\n\nLưu hành 83,69/100 triệu, holders 20,32 nghìn, cách đỉnh cũ 24,4 còn -94,28%, ae thấy tiền thật vào hay chỉ cú rũ sau khi kéo?",
+      "orbit_text": "Vol 24h tăng 673,2% lên 9,05 triệu, $FLUID dựng +33,04% lên 1,46 mà chưa rõ tin riêng ae.\n\nVol bằng 7,32% vốn hoá 122,52 triệu, FDV 148,31 triệu, thanh khoản 3,11% vốn hoá; 7 ngày +19,97% nhưng 30 ngày vẫn -13,86%.\n\nMình chưa đuổi long sau cú dựng thẳng từ quanh 1,18; chờ hồi 1,36-1,38 giữ được mới xét, thủng 1,32 mình bỏ.\n\nLưu hành 83,69/100 triệu, holders 20,32 nghìn, cách đỉnh cũ 24,4 còn -94,28%, ae thấy tiền thật vào hay chỉ cú rũ sau khi kéo?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/fluid-vol-20261231-1512.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-31T08:13:55Z",
       "status": "pending"
     }
   ]
