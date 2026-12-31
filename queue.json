@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "popcat-squeeze-20261231-1144",
-      "text": "Đang quanh 0,026 rồi dựng thẳng lên 0,03133, $POPCAT +34,8% mà funding OKX âm -0,105% ae.\n\nVol 24h 15,83 triệu tăng 224,9%, vốn hoá 30,7 triệu, FDV cũng 30,7 triệu; 7 ngày +35,34%, 30 ngày +11,54%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,03237 khi OI OKX chỉ 0,56 triệu; chờ hồi 0,0295-0,0300 giữ được mới xét, thủng 0,0285 mình bỏ.\n\nLưu hành 979,92/979,92 triệu, holders 137,19 nghìn, cách đỉnh cũ 2,05 còn -98,45%, ae thấy short còn bị ép tiếp hay sắp rũ long đuổi giá?",
-      "orbit_text": "Đang quanh 0,026 rồi dựng thẳng lên 0,03133, $POPCAT +34,8% mà funding OKX âm -0,105% ae.\n\nVol 24h 15,83 triệu tăng 224,9%, vốn hoá 30,7 triệu, FDV cũng 30,7 triệu; 7 ngày +35,34%, 30 ngày +11,54%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,03237 khi OI OKX chỉ 0,56 triệu; chờ hồi 0,0295-0,0300 giữ được mới xét, thủng 0,0285 mình bỏ.\n\nLưu hành 979,92/979,92 triệu, holders 137,19 nghìn, cách đỉnh cũ 2,05 còn -98,45%, ae thấy short còn bị ép tiếp hay sắp rũ long đuổi giá?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/popcat-squeeze-20261231-1144.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-31T04:45:26Z",
-      "status": "pending"
-    },
-    {
       "id": "strk-l1-20261231-1214",
       "text": "Vol 24h tăng 101,2% lên 425,07 triệu, $STRK kéo +29,91% lên 0,08307 sau kế hoạch chuỗi riêng ae.\n\nVol bằng 63,96% vốn hoá 670,87 triệu, FDV 841,85 triệu; chuỗi mới nhắm mainnet quý 1/2027, testnet tháng 1, còn chờ bỏ phiếu chính thức.\n\nMình chưa đuổi long sát đỉnh ngày 0,08495 khi funding OKX +0,005%, OI OKX 23,61 triệu; chờ hồi 0,079-0,080 giữ được mới xét, thủng 0,077 mình bỏ.\n\nLưu hành 8,07/10,2 tỷ, holders 55,98 nghìn, 30 ngày đã +181,94% nên ae cẩn thận cú xả chốt lời sau tin nhé!",
       "orbit_text": "Vol 24h tăng 101,2% lên 425,07 triệu, $STRK kéo +29,91% lên 0,08307 sau kế hoạch chuỗi riêng ae.\n\nVol bằng 63,96% vốn hoá 670,87 triệu, FDV 841,85 triệu; chuỗi mới nhắm mainnet quý 1/2027, testnet tháng 1, còn chờ bỏ phiếu chính thức.\n\nMình chưa đuổi long sát đỉnh ngày 0,08495 khi funding OKX +0,005%, OI OKX 23,61 triệu; chờ hồi 0,079-0,080 giữ được mới xét, thủng 0,077 mình bỏ.\n\nLưu hành 8,07/10,2 tỷ, holders 55,98 nghìn, 30 ngày đã +181,94% nên ae cẩn thận cú xả chốt lời sau tin nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/mina-squeeze-20261231-1327.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-31T06:27:58Z",
+      "status": "pending"
+    },
+    {
+      "id": "tria-funding-20261231-1359",
+      "text": "Funding OKX +0,075% mà OI chỉ 0,36 triệu, $TRIA vẫn kéo +20,05% lên 0,002492 ae.\n\nVol 24h 3,37 triệu tăng 75,22%, bằng 47,2% vốn hoá 7,11 triệu, FDV 24,92 triệu; thanh khoản 4,36% vốn hoá, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,002686; chờ hồi 0,00242-0,00245 giữ được mới xét, thủng 0,00238 mình bỏ.\n\nLưu hành 2,85/10 tỷ, holders 28,27 nghìn, cách đỉnh cũ 0,050041 còn -95,07% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
+      "orbit_text": "Funding OKX +0,075% mà OI chỉ 0,36 triệu, $TRIA vẫn kéo +20,05% lên 0,002492 ae.\n\nVol 24h 3,37 triệu tăng 75,22%, bằng 47,2% vốn hoá 7,11 triệu, FDV 24,92 triệu; thanh khoản 4,36% vốn hoá, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,002686; chờ hồi 0,00242-0,00245 giữ được mới xét, thủng 0,00238 mình bỏ.\n\nLưu hành 2,85/10 tỷ, holders 28,27 nghìn, cách đỉnh cũ 0,050041 còn -95,07% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/tria-funding-20261231-1359.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-31T06:57:15Z",
       "status": "pending"
     }
   ]
