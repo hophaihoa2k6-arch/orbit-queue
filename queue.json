@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "strk-l1-20261231-1214",
-      "text": "Vol 24h tăng 101,2% lên 425,07 triệu, $STRK kéo +29,91% lên 0,08307 sau kế hoạch chuỗi riêng ae.\n\nVol bằng 63,96% vốn hoá 670,87 triệu, FDV 841,85 triệu; chuỗi mới nhắm mainnet quý 1/2027, testnet tháng 1, còn chờ bỏ phiếu chính thức.\n\nMình chưa đuổi long sát đỉnh ngày 0,08495 khi funding OKX +0,005%, OI OKX 23,61 triệu; chờ hồi 0,079-0,080 giữ được mới xét, thủng 0,077 mình bỏ.\n\nLưu hành 8,07/10,2 tỷ, holders 55,98 nghìn, 30 ngày đã +181,94% nên ae cẩn thận cú xả chốt lời sau tin nhé!",
-      "orbit_text": "Vol 24h tăng 101,2% lên 425,07 triệu, $STRK kéo +29,91% lên 0,08307 sau kế hoạch chuỗi riêng ae.\n\nVol bằng 63,96% vốn hoá 670,87 triệu, FDV 841,85 triệu; chuỗi mới nhắm mainnet quý 1/2027, testnet tháng 1, còn chờ bỏ phiếu chính thức.\n\nMình chưa đuổi long sát đỉnh ngày 0,08495 khi funding OKX +0,005%, OI OKX 23,61 triệu; chờ hồi 0,079-0,080 giữ được mới xét, thủng 0,077 mình bỏ.\n\nLưu hành 8,07/10,2 tỷ, holders 55,98 nghìn, 30 ngày đã +181,94% nên ae cẩn thận cú xả chốt lời sau tin nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/strk-l1-20261231-1214.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-31T05:14:15Z",
-      "status": "pending"
-    },
-    {
       "id": "btw-funding-20261231-1240",
       "text": "Funding OKX âm -0,843% mà $BTW vẫn -12,07% về 0,3745, short trả phí đắt mà giá chưa bật ae.\n\nVol 24h 43,66 triệu giảm 5,5%, bằng 3,72% vốn hoá 1,16 tỷ, FDV 3,74 tỷ; 7 ngày -64,66%, 30 ngày -81,84%, thanh khoản chỉ 0,17% vốn hoá.\n\nMình chưa bắt đáy khi OI OKX 4,12 triệu; chờ lấy lại 0,385-0,39 giữ được mới xét, thủng 0,365 mình đứng ngoài.\n\nLưu hành 3,11/10 tỷ, holders 44,76 nghìn, funding âm sâu vậy ae thấy sắp squeeze hay còn xả tiếp?",
       "orbit_text": "Funding OKX âm -0,843% mà $BTW vẫn -12,07% về 0,3745, short trả phí đắt mà giá chưa bật ae.\n\nVol 24h 43,66 triệu giảm 5,5%, bằng 3,72% vốn hoá 1,16 tỷ, FDV 3,74 tỷ; 7 ngày -64,66%, 30 ngày -81,84%, thanh khoản chỉ 0,17% vốn hoá.\n\nMình chưa bắt đáy khi OI OKX 4,12 triệu; chờ lấy lại 0,385-0,39 giữ được mới xét, thủng 0,365 mình đứng ngoài.\n\nLưu hành 3,11/10 tỷ, holders 44,76 nghìn, funding âm sâu vậy ae thấy sắp squeeze hay còn xả tiếp?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/tria-funding-20261231-1359.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-31T06:57:15Z",
+      "status": "pending"
+    },
+    {
+      "id": "zkp-funding-20261231-1426",
+      "text": "Vốn hoá mới 9,3 triệu mà vol 24h tới 23,2 triệu, $ZKP kéo +16,2% lên 0,02633 ae.\n\nVol tăng 161,8%, bằng 239,52% vốn hoá; thanh khoản chỉ 0,19% vốn hoá, 7 ngày +21,51% nhưng 30 ngày chỉ +1,56%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,02688 khi funding OKX -0,509%, OI OKX chỉ 0,29 triệu; chờ hồi 0,0255-0,0258 giữ được mới xét, thủng 0,0248 mình bỏ.\n\nLưu hành 334,16/1.000 triệu, holders 47,84 nghìn, cách đỉnh cũ 0,23286 còn -88,15%, ae thấy short còn bị ép hay sắp rũ mạnh?",
+      "orbit_text": "Vốn hoá mới 9,3 triệu mà vol 24h tới 23,2 triệu, $ZKP kéo +16,2% lên 0,02633 ae.\n\nVol tăng 161,8%, bằng 239,52% vốn hoá; thanh khoản chỉ 0,19% vốn hoá, 7 ngày +21,51% nhưng 30 ngày chỉ +1,56%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,02688 khi funding OKX -0,509%, OI OKX chỉ 0,29 triệu; chờ hồi 0,0255-0,0258 giữ được mới xét, thủng 0,0248 mình bỏ.\n\nLưu hành 334,16/1.000 triệu, holders 47,84 nghìn, cách đỉnh cũ 0,23286 còn -88,15%, ae thấy short còn bị ép hay sắp rũ mạnh?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zkp-funding-20261231-1426.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-31T07:22:29Z",
       "status": "pending"
     }
   ]
