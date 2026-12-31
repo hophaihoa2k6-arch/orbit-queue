@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "cnpy-vol-20261231-0929",
-      "text": "Vol 24h 3,58 triệu vượt cả vốn hoá 3,28 triệu, $CNPY kéo +35,82% lên 0,04898 sát đỉnh ngày 0,04963 ae.\n\nVol tăng 53,52%, bằng 109,99% vốn hoá, FDV 27,43 triệu; 7 ngày +58,79% nhưng 30 ngày vẫn -18,92%, chưa rõ tin riêng.\n\nMình chưa đuổi long khi funding OKX -0,021%, OI OKX 0,46 triệu; chờ hồi 0,046-0,047 giữ được mới xét, thủng 0,044 mình bỏ.\n\nLưu hành 67,12/267,88 triệu, holders 14,74 nghìn, cách đỉnh cũ 0,6686 còn -92,64%, ae thấy còn squeeze hay sắp rũ mạnh?",
-      "orbit_text": "Vol 24h 3,58 triệu vượt cả vốn hoá 3,28 triệu, $CNPY kéo +35,82% lên 0,04898 sát đỉnh ngày 0,04963 ae.\n\nVol tăng 53,52%, bằng 109,99% vốn hoá, FDV 27,43 triệu; 7 ngày +58,79% nhưng 30 ngày vẫn -18,92%, chưa rõ tin riêng.\n\nMình chưa đuổi long khi funding OKX -0,021%, OI OKX 0,46 triệu; chờ hồi 0,046-0,047 giữ được mới xét, thủng 0,044 mình bỏ.\n\nLưu hành 67,12/267,88 triệu, holders 14,74 nghìn, cách đỉnh cũ 0,6686 còn -92,64%, ae thấy còn squeeze hay sắp rũ mạnh?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/cnpy-vol-20261231-0929.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-31T02:27:35Z",
-      "status": "pending"
-    },
-    {
       "id": "safe-thinliq-20261231-0955",
       "text": "Thanh khoản chỉ 0,18% vốn hoá mà $SAFE vẫn kéo +21,53% lên 0,06545, vol 24h vọt 725% ae.\n\nVol 10,44 triệu bằng 18,58% vốn hoá 53,46 triệu, FDV 65,45 triệu; 7 ngày +19,0% nhưng 30 ngày vẫn -17,84%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,06695; chờ hồi 0,062-0,063 giữ được mới xét, thủng 0,060 mình đứng ngoài.\n\nLưu hành 805,92/1.000 triệu, holders 12,39 nghìn, cách đỉnh cũ 3,56 còn -98,19% nên ae cẩn thận cú rũ sau chuỗi xanh nhé!",
       "orbit_text": "Thanh khoản chỉ 0,18% vốn hoá mà $SAFE vẫn kéo +21,53% lên 0,06545, vol 24h vọt 725% ae.\n\nVol 10,44 triệu bằng 18,58% vốn hoá 53,46 triệu, FDV 65,45 triệu; 7 ngày +19,0% nhưng 30 ngày vẫn -17,84%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,06695; chờ hồi 0,062-0,063 giữ được mới xét, thủng 0,060 mình đứng ngoài.\n\nLưu hành 805,92/1.000 triệu, holders 12,39 nghìn, cách đỉnh cũ 3,56 còn -98,19% nên ae cẩn thận cú rũ sau chuỗi xanh nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/near-intents-20261231-1117.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-31T04:18:23Z",
+      "status": "pending"
+    },
+    {
+      "id": "popcat-squeeze-20261231-1144",
+      "text": "Đang quanh 0,026 rồi dựng thẳng lên 0,03133, $POPCAT +34,8% mà funding OKX âm -0,105% ae.\n\nVol 24h 15,83 triệu tăng 224,9%, vốn hoá 30,7 triệu, FDV cũng 30,7 triệu; 7 ngày +35,34%, 30 ngày +11,54%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,03237 khi OI OKX chỉ 0,56 triệu; chờ hồi 0,0295-0,0300 giữ được mới xét, thủng 0,0285 mình bỏ.\n\nLưu hành 979,92/979,92 triệu, holders 137,19 nghìn, cách đỉnh cũ 2,05 còn -98,45%, ae thấy short còn bị ép tiếp hay sắp rũ long đuổi giá?",
+      "orbit_text": "Đang quanh 0,026 rồi dựng thẳng lên 0,03133, $POPCAT +34,8% mà funding OKX âm -0,105% ae.\n\nVol 24h 15,83 triệu tăng 224,9%, vốn hoá 30,7 triệu, FDV cũng 30,7 triệu; 7 ngày +35,34%, 30 ngày +11,54%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,03237 khi OI OKX chỉ 0,56 triệu; chờ hồi 0,0295-0,0300 giữ được mới xét, thủng 0,0285 mình bỏ.\n\nLưu hành 979,92/979,92 triệu, holders 137,19 nghìn, cách đỉnh cũ 2,05 còn -98,45%, ae thấy short còn bị ép tiếp hay sắp rũ long đuổi giá?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/popcat-squeeze-20261231-1144.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-31T04:45:26Z",
       "status": "pending"
     }
   ]
