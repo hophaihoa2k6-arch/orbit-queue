@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "mina-squeeze-20261231-1327",
-      "text": "Đang quanh 0,0354 rồi dựng thẳng lên 0,04157, $MINA +17,62% mà chưa rõ tin riêng ae.\n\nVol 24h 8,89 triệu tăng 175,3%, bằng 10,97% vốn hoá 54,53 triệu; 7 ngày +12,52% nhưng 30 ngày vẫn -0,90%.\n\nMình chưa đuổi long sát đỉnh ngày 0,04206 khi funding OKX +0,005%, OI OKX chỉ 0,80 triệu; chờ hồi 0,0395-0,0400 giữ được mới xét, thủng 0,0385 mình bỏ.\n\nLưu hành 1,31/1,31 tỷ, cách đỉnh cũ 9,09 còn -99,55%, ae thấy đây là tiền thật gom hay chỉ cú ép short ngắn hạn?",
-      "orbit_text": "Đang quanh 0,0354 rồi dựng thẳng lên 0,04157, $MINA +17,62% mà chưa rõ tin riêng ae.\n\nVol 24h 8,89 triệu tăng 175,3%, bằng 10,97% vốn hoá 54,53 triệu; 7 ngày +12,52% nhưng 30 ngày vẫn -0,90%.\n\nMình chưa đuổi long sát đỉnh ngày 0,04206 khi funding OKX +0,005%, OI OKX chỉ 0,80 triệu; chờ hồi 0,0395-0,0400 giữ được mới xét, thủng 0,0385 mình bỏ.\n\nLưu hành 1,31/1,31 tỷ, cách đỉnh cũ 9,09 còn -99,55%, ae thấy đây là tiền thật gom hay chỉ cú ép short ngắn hạn?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/mina-squeeze-20261231-1327.png",
-      "square_url": "orbit-only",
-      "queued_at": "2026-12-31T06:27:58Z",
-      "status": "pending"
-    },
-    {
       "id": "tria-funding-20261231-1359",
       "text": "Funding OKX +0,075% mà OI chỉ 0,36 triệu, $TRIA vẫn kéo +20,05% lên 0,002492 ae.\n\nVol 24h 3,37 triệu tăng 75,22%, bằng 47,2% vốn hoá 7,11 triệu, FDV 24,92 triệu; thanh khoản 4,36% vốn hoá, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,002686; chờ hồi 0,00242-0,00245 giữ được mới xét, thủng 0,00238 mình bỏ.\n\nLưu hành 2,85/10 tỷ, holders 28,27 nghìn, cách đỉnh cũ 0,050041 còn -95,07% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
       "orbit_text": "Funding OKX +0,075% mà OI chỉ 0,36 triệu, $TRIA vẫn kéo +20,05% lên 0,002492 ae.\n\nVol 24h 3,37 triệu tăng 75,22%, bằng 47,2% vốn hoá 7,11 triệu, FDV 24,92 triệu; thanh khoản 4,36% vốn hoá, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,002686; chờ hồi 0,00242-0,00245 giữ được mới xét, thủng 0,00238 mình bỏ.\n\nLưu hành 2,85/10 tỷ, holders 28,27 nghìn, cách đỉnh cũ 0,050041 còn -95,07% nên ae cẩn thận cú rũ sau nhịp kéo nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/fluid-vol-20261231-1512.png",
       "square_url": "orbit-only",
       "queued_at": "2026-12-31T08:13:55Z",
+      "status": "pending"
+    },
+    {
+      "id": "pieverse-dump-20261231-1537",
+      "text": "Đỉnh ngày 4,8173 rồi trượt thẳng về 4,11, $PIEVERSE -13,19% mà OI OKX vẫn 16,78 triệu ae.\n\nVol 24h 50,65 triệu tăng 6,17%, bằng 4,09% vốn hoá 1,22 tỷ, FDV 4,11 tỷ; thanh khoản chỉ 0,28% vốn hoá, chưa rõ tin riêng.\n\nMình chưa bắt đáy khi funding OKX +0,008% và giá sát đáy ngày 4,0666; chờ lấy lại 4,25-4,30 giữ được mới xét, thủng 4,00 mình đứng ngoài.\n\nLưu hành 300,35/1.000 triệu, holders 409,61 nghìn, 30 ngày vẫn +24,28% nên ae cẩn thận cú xả chốt lời sau nhịp kéo nhé!",
+      "orbit_text": "Đỉnh ngày 4,8173 rồi trượt thẳng về 4,11, $PIEVERSE -13,19% mà OI OKX vẫn 16,78 triệu ae.\n\nVol 24h 50,65 triệu tăng 6,17%, bằng 4,09% vốn hoá 1,22 tỷ, FDV 4,11 tỷ; thanh khoản chỉ 0,28% vốn hoá, chưa rõ tin riêng.\n\nMình chưa bắt đáy khi funding OKX +0,008% và giá sát đáy ngày 4,0666; chờ lấy lại 4,25-4,30 giữ được mới xét, thủng 4,00 mình đứng ngoài.\n\nLưu hành 300,35/1.000 triệu, holders 409,61 nghìn, 30 ngày vẫn +24,28% nên ae cẩn thận cú xả chốt lời sau nhịp kéo nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/pieverse-dump-20261231-1537.png",
+      "square_url": "orbit-only",
+      "queued_at": "2026-12-31T08:38:38Z",
       "status": "pending"
     }
   ]
