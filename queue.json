@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "lab-oi-20270101-1629",
-      "text": "OI OKX 1,49 triệu bằng gần 1/12 vốn hoá, $LAB vẫn +6,47% lên 0,02236 ae.\n\nVol 24h 3,62 triệu tăng 15,03%, bằng 20,9% vốn hoá 17,43 triệu, FDV 22,36 triệu; thanh khoản 3,88%, 30 ngày vẫn -36,22%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát vùng 0,0225-0,0226 khi funding OKX +0,005%; chờ hồi 0,0218-0,0220 giữ được mới xét, thủng 0,0212 mình bỏ.\n\nLưu hành 779,78/989,99 triệu, holders 31,89 nghìn, cách đỉnh cũ 27,48 còn -99,92% nên ae đừng dí theo cú hồi này nhé!",
-      "orbit_text": "OI OKX 1,49 triệu bằng gần 1/12 vốn hoá, $LAB vẫn +6,47% lên 0,02236 ae.\n\nVol 24h 3,62 triệu tăng 15,03%, bằng 20,9% vốn hoá 17,43 triệu, FDV 22,36 triệu; thanh khoản 3,88%, 30 ngày vẫn -36,22%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát vùng 0,0225-0,0226 khi funding OKX +0,005%; chờ hồi 0,0218-0,0220 giữ được mới xét, thủng 0,0212 mình bỏ.\n\nLưu hành 779,78/989,99 triệu, holders 31,89 nghìn, cách đỉnh cũ 27,48 còn -99,92% nên ae đừng dí theo cú hồi này nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/lab-oi-20270101-1629.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-01T09:30:19Z",
-      "status": "pending"
-    },
-    {
       "id": "cap-fdv-20270101-1652",
       "text": "FDV 910,35 triệu gấp 6,4 lần vốn hoá 142,01 triệu, $CAP vẫn trượt -6,74% về 0,09103 ae.\n\nVol 24h 9,43 triệu tăng 34,15%, bằng 6,65% vốn hoá; thanh khoản 0,95%, lưu hành mới 1,56/10 tỷ, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX +0,005%, OI OKX 3,58 triệu; chờ lấy lại 0,0935-0,0940 giữ được mới xét, thủng đáy ngày 0,08949 mình bỏ.\n\nHolders 5,99 nghìn, cách đỉnh cũ 0,14659 còn -37,90%, ae thấy áp lực nguồn cung hay chỉ rũ long ngắn hạn?",
       "orbit_text": "FDV 910,35 triệu gấp 6,4 lần vốn hoá 142,01 triệu, $CAP vẫn trượt -6,74% về 0,09103 ae.\n\nVol 24h 9,43 triệu tăng 34,15%, bằng 6,65% vốn hoá; thanh khoản 0,95%, lưu hành mới 1,56/10 tỷ, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX +0,005%, OI OKX 3,58 triệu; chờ lấy lại 0,0935-0,0940 giữ được mới xét, thủng đáy ngày 0,08949 mình bỏ.\n\nHolders 5,99 nghìn, cách đỉnh cũ 0,14659 còn -37,90%, ae thấy áp lực nguồn cung hay chỉ rũ long ngắn hạn?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ath-funding-20270101-1814.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-01T11:12:04Z",
+      "status": "pending"
+    },
+    {
+      "id": "grvt-fdv-20270101-1832",
+      "text": "Lưu hành mới 11,43% tổng cung mà $GRVT kéo +7,33% lên 0,1353, vốn hoá 15,46 triệu ae.\n\nVol 24h 4,56 triệu tăng 26,69%, bằng 29,52% vốn hoá, FDV 135,32 triệu; thanh khoản 3,29%, 30 ngày +22,68%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,1365 khi funding OKX +0,001%, OI OKX 2,40 triệu; chờ hồi 0,131-0,132 giữ được mới xét, thủng 0,129 mình bỏ.\n\nHolders 31,18 nghìn, 7 ngày +3,99%, cách đỉnh cũ 0,4545 còn -70,20%, ae thấy tiền gom thật hay vốn mỏng tự đẩy giá?",
+      "orbit_text": "Lưu hành mới 11,43% tổng cung mà $GRVT kéo +7,33% lên 0,1353, vốn hoá 15,46 triệu ae.\n\nVol 24h 4,56 triệu tăng 26,69%, bằng 29,52% vốn hoá, FDV 135,32 triệu; thanh khoản 3,29%, 30 ngày +22,68%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,1365 khi funding OKX +0,001%, OI OKX 2,40 triệu; chờ hồi 0,131-0,132 giữ được mới xét, thủng 0,129 mình bỏ.\n\nHolders 31,18 nghìn, 7 ngày +3,99%, cách đỉnh cũ 0,4545 còn -70,20%, ae thấy tiền gom thật hay vốn mỏng tự đẩy giá?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/grvt-fdv-20270101-1832.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-01T11:32:31Z",
       "status": "pending"
     }
   ]
