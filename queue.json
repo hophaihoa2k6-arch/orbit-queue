@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "acu-vol-20270101-1407",
-      "text": "Vol 24h giảm 78,88% mà $ACU vẫn dựng +29,13% lên 0,1267, nhìn gắt thật ae.\n\nVol còn 10,72 triệu bằng 16,85% vốn hoá 62,82 triệu, thanh khoản 2,08%, FDV 132 triệu; 7 ngày +47,03%, 30 ngày +14,52%, chưa rõ tin riêng.\n\nMình không đuổi sát đỉnh ngày 0,1292, funding OKX +0,015%, OI OKX 1,02 triệu; chờ giữ 0,120-0,122 mới xét long hồi, thủng 0,116 mình bỏ.\n\nLưu hành 495,53 triệu/1,04 tỷ, holders 7,37 nghìn, cách đỉnh cũ 0,3159 còn -59,94%, kéo tiếp hay xả ngược về 0,11 đây ae?",
-      "orbit_text": "Vol 24h giảm 78,88% mà $ACU vẫn dựng +29,13% lên 0,1267, nhìn gắt thật ae.\n\nVol còn 10,72 triệu bằng 16,85% vốn hoá 62,82 triệu, thanh khoản 2,08%, FDV 132 triệu; 7 ngày +47,03%, 30 ngày +14,52%, chưa rõ tin riêng.\n\nMình không đuổi sát đỉnh ngày 0,1292, funding OKX +0,015%, OI OKX 1,02 triệu; chờ giữ 0,120-0,122 mới xét long hồi, thủng 0,116 mình bỏ.\n\nLưu hành 495,53 triệu/1,04 tỷ, holders 7,37 nghìn, cách đỉnh cũ 0,3159 còn -59,94%, kéo tiếp hay xả ngược về 0,11 đây ae?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/acu-vol-20270101-1407.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-01T07:08:32Z",
-      "status": "pending"
-    },
-    {
       "id": "o-vol-20270101-1434",
       "text": "7 ngày vẫn -26,11% mà $O hồi +7,68% lên 0,1532, vol lại gấp hơn vốn hoá ae.\n\nVol 24h 25,35 triệu tăng 92,98%, bằng 103,66% vốn hoá 24,52 triệu, thanh khoản chỉ 0,50%; 30 ngày -72,75%, chưa rõ tin riêng.\n\nMình không đuổi long dưới đỉnh ngày 0,1667 khi funding OKX +0,005%, OI OKX 1,31 triệu; chờ giữ 0,149-0,151 mới xét hồi, thủng 0,146 mình bỏ.\n\nLưu hành 160/1.000 triệu, FDV 153,27 triệu, holders 51,98 nghìn, cách đỉnh cũ 1,37 còn -88,75% nên ae đừng dí theo cú hồi mỏng này nhé!",
       "orbit_text": "7 ngày vẫn -26,11% mà $O hồi +7,68% lên 0,1532, vol lại gấp hơn vốn hoá ae.\n\nVol 24h 25,35 triệu tăng 92,98%, bằng 103,66% vốn hoá 24,52 triệu, thanh khoản chỉ 0,50%; 30 ngày -72,75%, chưa rõ tin riêng.\n\nMình không đuổi long dưới đỉnh ngày 0,1667 khi funding OKX +0,005%, OI OKX 1,31 triệu; chờ giữ 0,149-0,151 mới xét hồi, thủng 0,146 mình bỏ.\n\nLưu hành 160/1.000 triệu, FDV 153,27 triệu, holders 51,98 nghìn, cách đỉnh cũ 1,37 còn -88,75% nên ae đừng dí theo cú hồi mỏng này nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/huma-funding-20270101-1607.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-01T09:07:19Z",
+      "status": "pending"
+    },
+    {
+      "id": "lab-oi-20270101-1629",
+      "text": "OI OKX 1,49 triệu bằng gần 1/12 vốn hoá, $LAB vẫn +6,47% lên 0,02236 ae.\n\nVol 24h 3,62 triệu tăng 15,03%, bằng 20,9% vốn hoá 17,43 triệu, FDV 22,36 triệu; thanh khoản 3,88%, 30 ngày vẫn -36,22%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát vùng 0,0225-0,0226 khi funding OKX +0,005%; chờ hồi 0,0218-0,0220 giữ được mới xét, thủng 0,0212 mình bỏ.\n\nLưu hành 779,78/989,99 triệu, holders 31,89 nghìn, cách đỉnh cũ 27,48 còn -99,92% nên ae đừng dí theo cú hồi này nhé!",
+      "orbit_text": "OI OKX 1,49 triệu bằng gần 1/12 vốn hoá, $LAB vẫn +6,47% lên 0,02236 ae.\n\nVol 24h 3,62 triệu tăng 15,03%, bằng 20,9% vốn hoá 17,43 triệu, FDV 22,36 triệu; thanh khoản 3,88%, 30 ngày vẫn -36,22%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát vùng 0,0225-0,0226 khi funding OKX +0,005%; chờ hồi 0,0218-0,0220 giữ được mới xét, thủng 0,0212 mình bỏ.\n\nLưu hành 779,78/989,99 triệu, holders 31,89 nghìn, cách đỉnh cũ 27,48 còn -99,92% nên ae đừng dí theo cú hồi này nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/lab-oi-20270101-1629.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-01T09:30:19Z",
       "status": "pending"
     }
   ]
