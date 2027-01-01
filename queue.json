@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "useless-dump-20270101-1002",
-      "text": "Từ đỉnh ngày 0,12028 rơi về 0,09690, $USELESS -12,91% mà vol 24h lại nhảy 74,75% ae.\n\nVol 16,66 triệu bằng 17,31% vốn hoá 96,79 triệu, FDV 96,88 triệu; thanh khoản 3,58% vốn hoá, 7 ngày -18,02%, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX -0,003%, OI OKX 2,04 triệu; chờ lấy lại 0,100-0,102 giữ được mới xét, thủng đáy ngày 0,09446 mình bỏ.\n\nLưu hành 999,07/1.000 triệu, holders 73,64 nghìn, cách đỉnh cũ 0,4346 còn -77,70%, ae thấy xả thật hay sắp quét short ngược?",
-      "orbit_text": "Từ đỉnh ngày 0,12028 rơi về 0,09690, $USELESS -12,91% mà vol 24h lại nhảy 74,75% ae.\n\nVol 16,66 triệu bằng 17,31% vốn hoá 96,79 triệu, FDV 96,88 triệu; thanh khoản 3,58% vốn hoá, 7 ngày -18,02%, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX -0,003%, OI OKX 2,04 triệu; chờ lấy lại 0,100-0,102 giữ được mới xét, thủng đáy ngày 0,09446 mình bỏ.\n\nLưu hành 999,07/1.000 triệu, holders 73,64 nghìn, cách đỉnh cũ 0,4346 còn -77,70%, ae thấy xả thật hay sắp quét short ngược?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/useless-dump-20270101-1002.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-01T03:03:11Z",
-      "status": "pending"
-    },
-    {
       "id": "pons-dump-20270101-1023",
       "text": "7 ngày -21,13% rồi mà $PONS còn trượt thêm -10,53% về 0,1113, OI OKX 2,98 triệu ae.\n\nVol 24h 16,54 triệu giảm 7,61%, bằng 22,33% vốn hoá 74,04 triệu, FDV 74,07 triệu; thanh khoản 9,15%, 30 ngày -2,63%, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX +0,005% long vẫn trả tiền; chờ lấy lại 0,1135-0,115 giữ được mới xét, thủng đáy ngày 0,10666 mình bỏ.\n\nLưu hành bằng tổng cung 664,75 triệu, holders 106,48 nghìn, cách đỉnh cũ 0,971 còn -88,52% nên ae cẩn thận nhịp hồi yếu nhé!",
       "orbit_text": "7 ngày -21,13% rồi mà $PONS còn trượt thêm -10,53% về 0,1113, OI OKX 2,98 triệu ae.\n\nVol 24h 16,54 triệu giảm 7,61%, bằng 22,33% vốn hoá 74,04 triệu, FDV 74,07 triệu; thanh khoản 9,15%, 30 ngày -2,63%, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX +0,005% long vẫn trả tiền; chờ lấy lại 0,1135-0,115 giữ được mới xét, thủng đáy ngày 0,10666 mình bỏ.\n\nLưu hành bằng tổng cung 664,75 triệu, holders 106,48 nghìn, cách đỉnh cũ 0,971 còn -88,52% nên ae cẩn thận nhịp hồi yếu nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/bard-thinliq-20270101-1144.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-01T04:45:03Z",
+      "status": "pending"
+    },
+    {
+      "id": "crv-funding-20270101-1212",
+      "text": "Giá rơi -8,31% về 0,1259 mà funding OKX vẫn +0,01%, $CRV long trả tiền cho short ae.\n\nVol 24h 23,73 triệu giảm 5,99%, vốn hoá 201,31 triệu, FDV 381,61 triệu; vol bằng 11,79% vốn hoá, thanh khoản 1,45%, 30 ngày -27,20%, chưa rõ tin.\n\nMình chưa bắt long khi OI OKX 3,37 triệu, giá sát đáy ngày 0,1248; chờ lấy lại 0,130-0,132 giữ được mới xét, thủng 0,124 mình bỏ.\n\nLưu hành 1,59/2,44 tỷ, holders 279,56 nghìn, cách đỉnh cũ 15,37 còn -99,18%, ae thấy long lì gom đáy hay sắp bị ép tiếp?",
+      "orbit_text": "Giá rơi -8,31% về 0,1259 mà funding OKX vẫn +0,01%, $CRV long trả tiền cho short ae.\n\nVol 24h 23,73 triệu giảm 5,99%, vốn hoá 201,31 triệu, FDV 381,61 triệu; vol bằng 11,79% vốn hoá, thanh khoản 1,45%, 30 ngày -27,20%, chưa rõ tin.\n\nMình chưa bắt long khi OI OKX 3,37 triệu, giá sát đáy ngày 0,1248; chờ lấy lại 0,130-0,132 giữ được mới xét, thủng 0,124 mình bỏ.\n\nLưu hành 1,59/2,44 tỷ, holders 279,56 nghìn, cách đỉnh cũ 15,37 còn -99,18%, ae thấy long lì gom đáy hay sắp bị ép tiếp?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/crv-funding-20270101-1212.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-01T05:14:02Z",
       "status": "pending"
     }
   ]
