@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "virtual-dump-20270101-1056",
-      "text": "Đáy ngày 0,2807 vừa bị dí sát, $VIRTUAL trượt -11,5% về 0,2814 mà vol vẫn 37,53 triệu ae.\n\nVol giảm 3,34%, bằng 20,22% vốn hoá 185,5 triệu, FDV 281,45 triệu; thanh khoản 2,37%, 7 ngày -14,01%, 30 ngày -19,82%, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX gần 0% và OI OKX 1,26 triệu; chờ lấy lại 0,29-0,295 giữ được mới xét, thủng 0,28 mình bỏ.\n\nLưu hành 659,09/1.000 triệu, holders 1,13 triệu, cách đỉnh cũ 5,07 còn -94,40%, ae thấy đây là rũ đáy hay còn một nhịp xả nữa?",
-      "orbit_text": "Đáy ngày 0,2807 vừa bị dí sát, $VIRTUAL trượt -11,5% về 0,2814 mà vol vẫn 37,53 triệu ae.\n\nVol giảm 3,34%, bằng 20,22% vốn hoá 185,5 triệu, FDV 281,45 triệu; thanh khoản 2,37%, 7 ngày -14,01%, 30 ngày -19,82%, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX gần 0% và OI OKX 1,26 triệu; chờ lấy lại 0,29-0,295 giữ được mới xét, thủng 0,28 mình bỏ.\n\nLưu hành 659,09/1.000 triệu, holders 1,13 triệu, cách đỉnh cũ 5,07 còn -94,40%, ae thấy đây là rũ đáy hay còn một nhịp xả nữa?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/virtual-dump-20270101-1056.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-01T03:53:28Z",
-      "status": "pending"
-    },
-    {
       "id": "ray-funding-20270101-1122",
       "text": "Funding OKX -0,054% mà $RAY vẫn trượt -9,05% về 1,25, short đang đông mà giá chưa bật nổi ae.\n\nVol 24h 17,08 triệu giảm 21,77%, bằng 5,09% vốn hoá 337,87 triệu, FDV 694,27 triệu; thanh khoản 3,61%, TVL 677,44 triệu, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 1,2438 khi OI OKX 1,50 triệu; chờ lấy lại 1,28-1,29 giữ được mới xét, thủng 1,23 mình bỏ.\n\nLưu hành 270,09/554,99 triệu, holders 210,53 nghìn, cách đỉnh cũ 16,83 còn -92,56% nên ae đừng dí short sát đáy nhé!",
       "orbit_text": "Funding OKX -0,054% mà $RAY vẫn trượt -9,05% về 1,25, short đang đông mà giá chưa bật nổi ae.\n\nVol 24h 17,08 triệu giảm 21,77%, bằng 5,09% vốn hoá 337,87 triệu, FDV 694,27 triệu; thanh khoản 3,61%, TVL 677,44 triệu, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 1,2438 khi OI OKX 1,50 triệu; chờ lấy lại 1,28-1,29 giữ được mới xét, thủng 1,23 mình bỏ.\n\nLưu hành 270,09/554,99 triệu, holders 210,53 nghìn, cách đỉnh cũ 16,83 còn -92,56% nên ae đừng dí short sát đáy nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/bico-thinliq-20270101-1246.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-01T05:47:34Z",
+      "status": "pending"
+    },
+    {
+      "id": "enj-dump-20270101-1316",
+      "text": "Funding OKX âm -0,096% rồi mà $ENJ vẫn bị đạp -27,73% về 0,01872 ae.\n\nVol 24h 73,76 triệu giảm 40,81% nhưng bằng 196,26% vốn hoá 38,01 triệu, FDV 38,42 triệu; 7 ngày vẫn +19,24%, 30 ngày +0,68%, chưa rõ tin riêng.\n\nMình chưa bắt đáy khi OI OKX còn 0,67 triệu và giá sát đáy ngày 0,01839; chờ lấy lại 0,0198-0,0202 mới xét long, thủng 0,0182 mình bỏ.\n\nLưu hành 2,03/2,05 tỷ, cách đỉnh cũ 4,82 còn -99,61%, ae thấy short đông quá nên dễ squeeze hay xả chưa xong?",
+      "orbit_text": "Funding OKX âm -0,096% rồi mà $ENJ vẫn bị đạp -27,73% về 0,01872 ae.\n\nVol 24h 73,76 triệu giảm 40,81% nhưng bằng 196,26% vốn hoá 38,01 triệu, FDV 38,42 triệu; 7 ngày vẫn +19,24%, 30 ngày +0,68%, chưa rõ tin riêng.\n\nMình chưa bắt đáy khi OI OKX còn 0,67 triệu và giá sát đáy ngày 0,01839; chờ lấy lại 0,0198-0,0202 mới xét long, thủng 0,0182 mình bỏ.\n\nLưu hành 2,03/2,05 tỷ, cách đỉnh cũ 4,82 còn -99,61%, ae thấy short đông quá nên dễ squeeze hay xả chưa xong?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/enj-dump-20270101-1316.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-01T06:16:32.202722Z",
       "status": "pending"
     }
   ]
