@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "chip-vol-20270101-1352",
-      "text": "Giá +9,11% lên 0,02348 sát đỉnh ngày 0,02362 mà vol lại giảm 15,96%, $CHIP kéo kiểu này ae có tin không?\n\nVol 24h 8,78 triệu bằng 18,95% vốn hoá 46,96 triệu, thanh khoản 4,42% vốn hoá; 7 ngày +23,64%, 30 ngày vẫn -21,36%, chưa rõ tin riêng.\n\nMình không đuổi sát đỉnh, funding OKX +0,005%, OI OKX 1,29 triệu; chờ giữ 0,0228-0,0230 mới xét long hồi, thủng 0,0224 mình bỏ.\n\nLưu hành 2/10 tỷ, FDV 233,38 triệu gấp gần 5 lần vốn hoá, holders 13,33 nghìn, ae đừng quên đống cung chưa ra phía sau!",
-      "orbit_text": "Giá +9,11% lên 0,02348 sát đỉnh ngày 0,02362 mà vol lại giảm 15,96%, $CHIP kéo kiểu này ae có tin không?\n\nVol 24h 8,78 triệu bằng 18,95% vốn hoá 46,96 triệu, thanh khoản 4,42% vốn hoá; 7 ngày +23,64%, 30 ngày vẫn -21,36%, chưa rõ tin riêng.\n\nMình không đuổi sát đỉnh, funding OKX +0,005%, OI OKX 1,29 triệu; chờ giữ 0,0228-0,0230 mới xét long hồi, thủng 0,0224 mình bỏ.\n\nLưu hành 2/10 tỷ, FDV 233,38 triệu gấp gần 5 lần vốn hoá, holders 13,33 nghìn, ae đừng quên đống cung chưa ra phía sau!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/chip-vol-20270101-1352.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-01T06:52:20Z",
-      "status": "pending"
-    },
-    {
       "id": "acu-vol-20270101-1407",
       "text": "Vol 24h giảm 78,88% mà $ACU vẫn dựng +29,13% lên 0,1267, nhìn gắt thật ae.\n\nVol còn 10,72 triệu bằng 16,85% vốn hoá 62,82 triệu, thanh khoản 2,08%, FDV 132 triệu; 7 ngày +47,03%, 30 ngày +14,52%, chưa rõ tin riêng.\n\nMình không đuổi sát đỉnh ngày 0,1292, funding OKX +0,015%, OI OKX 1,02 triệu; chờ giữ 0,120-0,122 mới xét long hồi, thủng 0,116 mình bỏ.\n\nLưu hành 495,53 triệu/1,04 tỷ, holders 7,37 nghìn, cách đỉnh cũ 0,3159 còn -59,94%, kéo tiếp hay xả ngược về 0,11 đây ae?",
       "orbit_text": "Vol 24h giảm 78,88% mà $ACU vẫn dựng +29,13% lên 0,1267, nhìn gắt thật ae.\n\nVol còn 10,72 triệu bằng 16,85% vốn hoá 62,82 triệu, thanh khoản 2,08%, FDV 132 triệu; 7 ngày +47,03%, 30 ngày +14,52%, chưa rõ tin riêng.\n\nMình không đuổi sát đỉnh ngày 0,1292, funding OKX +0,015%, OI OKX 1,02 triệu; chờ giữ 0,120-0,122 mới xét long hồi, thủng 0,116 mình bỏ.\n\nLưu hành 495,53 triệu/1,04 tỷ, holders 7,37 nghìn, cách đỉnh cũ 0,3159 còn -59,94%, kéo tiếp hay xả ngược về 0,11 đây ae?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/s-dump-20270101-1540.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-01T08:41:04Z",
+      "status": "pending"
+    },
+    {
+      "id": "huma-funding-20270101-1607",
+      "text": "Funding OKX -0,130% mà $HUMA vẫn +6,55% lên 0,005805, short trả tiền khá gắt ae.\n\nVol 24h 9,47 triệu tăng 154,1%, bằng 39,66% vốn hoá 23,63 triệu, FDV 58,05 triệu; thanh khoản 10,48%; 7 ngày +10,19%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,006177 khi OI OKX 0,83 triệu; chờ giữ 0,00572-0,00578 mới xét hồi, thủng 0,00560 mình bỏ; vượt 0,00610 giữ được short càng dễ bị ép.\n\nLưu hành 4,07/10 tỷ, holders 26,31 nghìn, ae thấy squeeze thật hay kéo mỏng rồi xả ngược?",
+      "orbit_text": "Funding OKX -0,130% mà $HUMA vẫn +6,55% lên 0,005805, short trả tiền khá gắt ae.\n\nVol 24h 9,47 triệu tăng 154,1%, bằng 39,66% vốn hoá 23,63 triệu, FDV 58,05 triệu; thanh khoản 10,48%; 7 ngày +10,19%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,006177 khi OI OKX 0,83 triệu; chờ giữ 0,00572-0,00578 mới xét hồi, thủng 0,00560 mình bỏ; vượt 0,00610 giữ được short càng dễ bị ép.\n\nLưu hành 4,07/10 tỷ, holders 26,31 nghìn, ae thấy squeeze thật hay kéo mỏng rồi xả ngược?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/huma-funding-20270101-1607.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-01T09:07:19Z",
       "status": "pending"
     }
   ]
