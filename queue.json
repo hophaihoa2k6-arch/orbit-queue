@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "huma-funding-20270101-1607",
-      "text": "Funding OKX -0,130% mà $HUMA vẫn +6,55% lên 0,005805, short trả tiền khá gắt ae.\n\nVol 24h 9,47 triệu tăng 154,1%, bằng 39,66% vốn hoá 23,63 triệu, FDV 58,05 triệu; thanh khoản 10,48%; 7 ngày +10,19%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,006177 khi OI OKX 0,83 triệu; chờ giữ 0,00572-0,00578 mới xét hồi, thủng 0,00560 mình bỏ; vượt 0,00610 giữ được short càng dễ bị ép.\n\nLưu hành 4,07/10 tỷ, holders 26,31 nghìn, ae thấy squeeze thật hay kéo mỏng rồi xả ngược?",
-      "orbit_text": "Funding OKX -0,130% mà $HUMA vẫn +6,55% lên 0,005805, short trả tiền khá gắt ae.\n\nVol 24h 9,47 triệu tăng 154,1%, bằng 39,66% vốn hoá 23,63 triệu, FDV 58,05 triệu; thanh khoản 10,48%; 7 ngày +10,19%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,006177 khi OI OKX 0,83 triệu; chờ giữ 0,00572-0,00578 mới xét hồi, thủng 0,00560 mình bỏ; vượt 0,00610 giữ được short càng dễ bị ép.\n\nLưu hành 4,07/10 tỷ, holders 26,31 nghìn, ae thấy squeeze thật hay kéo mỏng rồi xả ngược?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/huma-funding-20270101-1607.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-01T09:07:19Z",
-      "status": "pending"
-    },
-    {
       "id": "lab-oi-20270101-1629",
       "text": "OI OKX 1,49 triệu bằng gần 1/12 vốn hoá, $LAB vẫn +6,47% lên 0,02236 ae.\n\nVol 24h 3,62 triệu tăng 15,03%, bằng 20,9% vốn hoá 17,43 triệu, FDV 22,36 triệu; thanh khoản 3,88%, 30 ngày vẫn -36,22%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát vùng 0,0225-0,0226 khi funding OKX +0,005%; chờ hồi 0,0218-0,0220 giữ được mới xét, thủng 0,0212 mình bỏ.\n\nLưu hành 779,78/989,99 triệu, holders 31,89 nghìn, cách đỉnh cũ 27,48 còn -99,92% nên ae đừng dí theo cú hồi này nhé!",
       "orbit_text": "OI OKX 1,49 triệu bằng gần 1/12 vốn hoá, $LAB vẫn +6,47% lên 0,02236 ae.\n\nVol 24h 3,62 triệu tăng 15,03%, bằng 20,9% vốn hoá 17,43 triệu, FDV 22,36 triệu; thanh khoản 3,88%, 30 ngày vẫn -36,22%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát vùng 0,0225-0,0226 khi funding OKX +0,005%; chờ hồi 0,0218-0,0220 giữ được mới xét, thủng 0,0212 mình bỏ.\n\nLưu hành 779,78/989,99 triệu, holders 31,89 nghìn, cách đỉnh cũ 27,48 còn -99,92% nên ae đừng dí theo cú hồi này nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/cvc-thinliq-20270101-1742.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-01T10:43:58Z",
+      "status": "pending"
+    },
+    {
+      "id": "ath-funding-20270101-1814",
+      "text": "Funding OKX -0,089% mà $ATH vẫn dựng +11,3% lên 0,003089, short trả tiền gắt ae.\n\nVol 24h 16,05 triệu tăng 152,19%, bằng 24,78% vốn hoá 62,18 triệu, FDV 129,75 triệu; thanh khoản 0,45%, 7 ngày +9,45%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh 0,003295 khi OI OKX 0,51 triệu; chờ hồi 0,00300-0,00303 giữ mới xét, thủng 0,00295 mình bỏ, vượt 0,00330 short dễ bị ép.\n\nLưu hành 20,12/42 tỷ, holders 192,33 nghìn, cách đỉnh cũ 0,1185 còn -97,38% nên ae đừng dí theo cú dựng mỏng này nhé!",
+      "orbit_text": "Funding OKX -0,089% mà $ATH vẫn dựng +11,3% lên 0,003089, short trả tiền gắt ae.\n\nVol 24h 16,05 triệu tăng 152,19%, bằng 24,78% vốn hoá 62,18 triệu, FDV 129,75 triệu; thanh khoản 0,45%, 7 ngày +9,45%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh 0,003295 khi OI OKX 0,51 triệu; chờ hồi 0,00300-0,00303 giữ mới xét, thủng 0,00295 mình bỏ, vượt 0,00330 short dễ bị ép.\n\nLưu hành 20,12/42 tỷ, holders 192,33 nghìn, cách đỉnh cũ 0,1185 còn -97,38% nên ae đừng dí theo cú dựng mỏng này nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ath-funding-20270101-1814.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-01T11:12:04Z",
       "status": "pending"
     }
   ]
