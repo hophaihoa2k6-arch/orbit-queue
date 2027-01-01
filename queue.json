@@ -35,6 +35,15 @@
       "square_url": "orbit-only",
       "queued_at": "2027-01-01T02:39:03Z",
       "status": "pending"
+    },
+    {
+      "id": "useless-dump-20270101-1002",
+      "text": "Từ đỉnh ngày 0,12028 rơi về 0,09690, $USELESS -12,91% mà vol 24h lại nhảy 74,75% ae.\n\nVol 16,66 triệu bằng 17,31% vốn hoá 96,79 triệu, FDV 96,88 triệu; thanh khoản 3,58% vốn hoá, 7 ngày -18,02%, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX -0,003%, OI OKX 2,04 triệu; chờ lấy lại 0,100-0,102 giữ được mới xét, thủng đáy ngày 0,09446 mình bỏ.\n\nLưu hành 999,07/1.000 triệu, holders 73,64 nghìn, cách đỉnh cũ 0,4346 còn -77,70%, ae thấy xả thật hay sắp quét short ngược?",
+      "orbit_text": "Từ đỉnh ngày 0,12028 rơi về 0,09690, $USELESS -12,91% mà vol 24h lại nhảy 74,75% ae.\n\nVol 16,66 triệu bằng 17,31% vốn hoá 96,79 triệu, FDV 96,88 triệu; thanh khoản 3,58% vốn hoá, 7 ngày -18,02%, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX -0,003%, OI OKX 2,04 triệu; chờ lấy lại 0,100-0,102 giữ được mới xét, thủng đáy ngày 0,09446 mình bỏ.\n\nLưu hành 999,07/1.000 triệu, holders 73,64 nghìn, cách đỉnh cũ 0,4346 còn -77,70%, ae thấy xả thật hay sắp quét short ngược?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/useless-dump-20270101-1002.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-01T03:03:11Z",
+      "status": "pending"
     }
   ]
 }
