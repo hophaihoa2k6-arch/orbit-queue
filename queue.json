@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "api3-oracle-20270102-1043",
-      "text": "Sáu năm làm oracle rồi báo dừng dịch vụ từ 28/2, $API3 trượt -12,99% về 0,1309 ae.\n\nVol 24h 9,47 triệu tăng 130,8%, bằng 83,03% vốn hoá 11,31 triệu, FDV 26,18 triệu; thanh khoản 5,70%, chi phí vượt doanh thu nên mảng DeFi khép hết quý 1.\n\nMình chưa bắt long sát đáy 0,1302 khi funding OKX -0,019%, OI OKX 0,29 triệu; chờ lấy lại 0,134-0,136 giữ mới xét, thủng 0,129 mình bỏ.\n\nLưu hành 86,42/200 triệu, holders 23,95 nghìn, DAO và token còn, ae thấy xả tin xấu xong chưa hay còn nhịp nữa?",
-      "orbit_text": "Sáu năm làm oracle rồi báo dừng dịch vụ từ 28/2, $API3 trượt -12,99% về 0,1309 ae.\n\nVol 24h 9,47 triệu tăng 130,8%, bằng 83,03% vốn hoá 11,31 triệu, FDV 26,18 triệu; thanh khoản 5,70%, chi phí vượt doanh thu nên mảng DeFi khép hết quý 1.\n\nMình chưa bắt long sát đáy 0,1302 khi funding OKX -0,019%, OI OKX 0,29 triệu; chờ lấy lại 0,134-0,136 giữ mới xét, thủng 0,129 mình bỏ.\n\nLưu hành 86,42/200 triệu, holders 23,95 nghìn, DAO và token còn, ae thấy xả tin xấu xong chưa hay còn nhịp nữa?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/api3-oracle-20270102-1043.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-02T03:43:59.313287Z",
-      "status": "pending"
-    },
-    {
       "id": "ctc-vol-20270102-1108",
       "text": "Vol tăng 402,6% mà $CTC mới +13,03% lên 0,06915, giá đã hụt xa đỉnh ngày 0,08597 trên OKX ae.\n\nVol 24h 11,61 triệu bằng 30,46% vốn hoá 38 triệu, FDV 38,04 triệu; lưu hành bằng tổng cung 549,56 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long dưới 0,0725; chờ hồi 0,0675-0,0685 giữ được mới xét, thủng 0,066 mình bỏ, lấy lại 0,0725 mới dễ ép tiếp.\n\nHolders hiển thị chỉ 23, cách đỉnh cũ 8,71 còn -99,2% nên ae đừng dí theo cú vol mỏng này nhé!",
       "orbit_text": "Vol tăng 402,6% mà $CTC mới +13,03% lên 0,06915, giá đã hụt xa đỉnh ngày 0,08597 trên OKX ae.\n\nVol 24h 11,61 triệu bằng 30,46% vốn hoá 38 triệu, FDV 38,04 triệu; lưu hành bằng tổng cung 549,56 triệu, chưa rõ tin riêng.\n\nMình chưa đuổi long dưới 0,0725; chờ hồi 0,0675-0,0685 giữ được mới xét, thủng 0,066 mình bỏ, lấy lại 0,0725 mới dễ ép tiếp.\n\nHolders hiển thị chỉ 23, cách đỉnh cũ 8,71 còn -99,2% nên ae đừng dí theo cú vol mỏng này nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/river-dump-20270102-1223.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-02T05:24:45Z",
+      "status": "pending"
+    },
+    {
+      "id": "zil-dump-20270102-1245",
+      "text": "Vốn hoá còn 17,55 triệu mà $ZIL rơi -14,02% về 0,0008489, đáy ngày sát bên dưới ae.\n\nVol 24h 3,23 triệu tăng 52,5%, bằng 18,57% vốn hoá, FDV 17,82 triệu; 7 ngày -19,66%, chưa rõ tin riêng khiến nhịp xả mạnh vậy.\n\nMình chưa bắt long khi funding OKX +0,003%, OI OKX 0,40 triệu; chờ lấy lại 0,00088-0,00090 giữ được mới xét, thủng 0,00084 mình bỏ.\n\nLưu hành 20,68/21 tỷ, holders 83,51 nghìn, cách đỉnh cũ 0,2563 còn -99,67% nên ae thấy rũ long hay xả tiếp?",
+      "orbit_text": "Vốn hoá còn 17,55 triệu mà $ZIL rơi -14,02% về 0,0008489, đáy ngày sát bên dưới ae.\n\nVol 24h 3,23 triệu tăng 52,5%, bằng 18,57% vốn hoá, FDV 17,82 triệu; 7 ngày -19,66%, chưa rõ tin riêng khiến nhịp xả mạnh vậy.\n\nMình chưa bắt long khi funding OKX +0,003%, OI OKX 0,40 triệu; chờ lấy lại 0,00088-0,00090 giữ được mới xét, thủng 0,00084 mình bỏ.\n\nLưu hành 20,68/21 tỷ, holders 83,51 nghìn, cách đỉnh cũ 0,2563 còn -99,67% nên ae thấy rũ long hay xả tiếp?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zil-dump-20270102-1245.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-02T05:48:33Z",
       "status": "pending"
     }
   ]
