@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "vine-vol-20270102-0808",
-      "text": "Vol tăng 224,3% mà $VINE mới +13,99% lên 0,008000, tiền vào gắt nhưng giá hụt khỏi đỉnh ngày 0,009 ae.\n\nVol 24h 4,87 triệu bằng 59,92% vốn hoá khoảng 8 triệu, thanh khoản 15,50%; 7 ngày +9,04%, 30 ngày -0,36%, chưa rõ tin riêng.\n\nMình chưa đuổi long dưới 0,00855; chờ hồi 0,00775-0,00785 giữ được mới xét, thủng 0,00745 mình bỏ, lấy lại 0,00855 mới dễ ép tiếp.\n\nLưu hành 999,99/999,99 triệu, holders 93,43 nghìn, cách đỉnh cũ 0,4699 còn -98,32%, ae thấy sóng meme thật hay kéo mỏng rồi xả?",
-      "orbit_text": "Vol tăng 224,3% mà $VINE mới +13,99% lên 0,008000, tiền vào gắt nhưng giá hụt khỏi đỉnh ngày 0,009 ae.\n\nVol 24h 4,87 triệu bằng 59,92% vốn hoá khoảng 8 triệu, thanh khoản 15,50%; 7 ngày +9,04%, 30 ngày -0,36%, chưa rõ tin riêng.\n\nMình chưa đuổi long dưới 0,00855; chờ hồi 0,00775-0,00785 giữ được mới xét, thủng 0,00745 mình bỏ, lấy lại 0,00855 mới dễ ép tiếp.\n\nLưu hành 999,99/999,99 triệu, holders 93,43 nghìn, cách đỉnh cũ 0,4699 còn -98,32%, ae thấy sóng meme thật hay kéo mỏng rồi xả?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/vine-vol-20270102-0808.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-02T01:08:26Z",
-      "status": "pending"
-    },
-    {
       "id": "ofc-oi-20270102-0845",
       "text": "OI OKX 217,27 nghìn bằng 27,3% vốn hoá, $OFC vẫn trượt -13% về 0,001788 ae.\n\nVol 24h 516,99 nghìn giảm 23,49%, bằng 65,21% vốn hoá 795,77 nghìn, FDV 1,78 triệu; thanh khoản 10,27%, 7 ngày -13,29%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,001755 khi funding OKX +0,005%; chờ lấy lại 0,00183-0,00185 giữ được mới xét, thủng 0,00174 mình bỏ.\n\nLưu hành 444,9/1.000 triệu, holders 14,96 nghìn, cách đỉnh cũ 0,0875 còn -97,96% nên ae đừng dí long vào vốn mỏng này nhé!",
       "orbit_text": "OI OKX 217,27 nghìn bằng 27,3% vốn hoá, $OFC vẫn trượt -13% về 0,001788 ae.\n\nVol 24h 516,99 nghìn giảm 23,49%, bằng 65,21% vốn hoá 795,77 nghìn, FDV 1,78 triệu; thanh khoản 10,27%, 7 ngày -13,29%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,001755 khi funding OKX +0,005%; chờ lấy lại 0,00183-0,00185 giữ được mới xét, thủng 0,00174 mình bỏ.\n\nLưu hành 444,9/1.000 triệu, holders 14,96 nghìn, cách đỉnh cũ 0,0875 còn -97,96% nên ae đừng dí long vào vốn mỏng này nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/magic-dump-20270102-0949.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-02T02:50:17Z",
+      "status": "pending"
+    },
+    {
+      "id": "wet-tvl-20270102-1019",
+      "text": "Vốn hoá gấp 12,65 lần TVL mà $WET vẫn trượt -13,55% về 0,03386, cầu đỡ mỏng rõ ae.\n\nVol 24h 2,55 triệu tăng 7%, bằng 42,86% vốn hoá 5,78 triệu, FDV 33,86 triệu; thanh khoản 1,10%, TVL 458,52 nghìn, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,03311 khi funding OKX -0,012%, OI OKX 0,42 triệu; chờ lấy lại 0,0348-0,0352 giữ được mới xét, thủng 0,0328 mình bỏ.\n\nLưu hành 170,74/999,99 triệu, holders 3,73 nghìn, cách đỉnh cũ 0,336 còn -89,88% nên ae đừng dí long vào nhịp xả này nhé!",
+      "orbit_text": "Vốn hoá gấp 12,65 lần TVL mà $WET vẫn trượt -13,55% về 0,03386, cầu đỡ mỏng rõ ae.\n\nVol 24h 2,55 triệu tăng 7%, bằng 42,86% vốn hoá 5,78 triệu, FDV 33,86 triệu; thanh khoản 1,10%, TVL 458,52 nghìn, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,03311 khi funding OKX -0,012%, OI OKX 0,42 triệu; chờ lấy lại 0,0348-0,0352 giữ được mới xét, thủng 0,0328 mình bỏ.\n\nLưu hành 170,74/999,99 triệu, holders 3,73 nghìn, cách đỉnh cũ 0,336 còn -89,88% nên ae đừng dí long vào nhịp xả này nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/wet-tvl-20270102-1019.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-02T03:19:27Z",
       "status": "pending"
     }
   ]
