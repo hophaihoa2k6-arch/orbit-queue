@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "magic-dump-20270102-0949",
-      "text": "Vol giảm 51,95% mà $MAGIC vẫn trượt -12,13% về 0,07279, thiếu cầu đỡ rõ ae.\n\nVol 24h 3,05 triệu bằng 12,4% vốn hoá 24,73 triệu, FDV 25,29 triệu; 7 ngày -7,57%, 30 ngày +5,83%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,07231 khi funding OKX -0,008%, OI OKX 1,20 triệu; chờ lấy lại 0,0745-0,0750 giữ được mới xét, thủng 0,0718 mình bỏ.\n\nLưu hành 339,81/347,68 triệu, holders 412,24 nghìn, cách đỉnh cũ 6,32 còn -98,85%, ae thấy rũ long xong hay còn một nhịp xả nữa?",
-      "orbit_text": "Vol giảm 51,95% mà $MAGIC vẫn trượt -12,13% về 0,07279, thiếu cầu đỡ rõ ae.\n\nVol 24h 3,05 triệu bằng 12,4% vốn hoá 24,73 triệu, FDV 25,29 triệu; 7 ngày -7,57%, 30 ngày +5,83%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,07231 khi funding OKX -0,008%, OI OKX 1,20 triệu; chờ lấy lại 0,0745-0,0750 giữ được mới xét, thủng 0,0718 mình bỏ.\n\nLưu hành 339,81/347,68 triệu, holders 412,24 nghìn, cách đỉnh cũ 6,32 còn -98,85%, ae thấy rũ long xong hay còn một nhịp xả nữa?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/magic-dump-20270102-0949.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-02T02:50:17Z",
-      "status": "pending"
-    },
-    {
       "id": "wet-tvl-20270102-1019",
       "text": "Vốn hoá gấp 12,65 lần TVL mà $WET vẫn trượt -13,55% về 0,03386, cầu đỡ mỏng rõ ae.\n\nVol 24h 2,55 triệu tăng 7%, bằng 42,86% vốn hoá 5,78 triệu, FDV 33,86 triệu; thanh khoản 1,10%, TVL 458,52 nghìn, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,03311 khi funding OKX -0,012%, OI OKX 0,42 triệu; chờ lấy lại 0,0348-0,0352 giữ được mới xét, thủng 0,0328 mình bỏ.\n\nLưu hành 170,74/999,99 triệu, holders 3,73 nghìn, cách đỉnh cũ 0,336 còn -89,88% nên ae đừng dí long vào nhịp xả này nhé!",
       "orbit_text": "Vốn hoá gấp 12,65 lần TVL mà $WET vẫn trượt -13,55% về 0,03386, cầu đỡ mỏng rõ ae.\n\nVol 24h 2,55 triệu tăng 7%, bằng 42,86% vốn hoá 5,78 triệu, FDV 33,86 triệu; thanh khoản 1,10%, TVL 458,52 nghìn, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,03311 khi funding OKX -0,012%, OI OKX 0,42 triệu; chờ lấy lại 0,0348-0,0352 giữ được mới xét, thủng 0,0328 mình bỏ.\n\nLưu hành 170,74/999,99 triệu, holders 3,73 nghìn, cách đỉnh cũ 0,336 còn -89,88% nên ae đừng dí long vào nhịp xả này nhé!",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/strn-atl-20270102-1144.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-02T04:45:01Z",
+      "status": "pending"
+    },
+    {
+      "id": "mmt-reward-20270102-1203",
+      "text": "Sắp tới mốc nhận thưởng 4/1 mà $MMT vẫn trượt -11,26% về 0,1281, xả trước hạn ae.\n\nVol 24h 10,9 triệu giảm 30,43%, bằng 41,72% vốn hoá 26,1 triệu, FDV 128,15 triệu; thanh khoản chỉ 0,69%, giai đoạn thưởng này tối đa 40 triệu token.\n\nMình chưa bắt long sát đáy ngày 0,1275 khi funding OKX +0,005%, OI OKX 3,01 triệu; chờ lấy lại 0,1305-0,1315 giữ được mới xét, thủng 0,1265 mình bỏ.\n\nLưu hành 204,09/1.000 triệu, holders 595, 7 ngày -14,28% nên ae đừng dí long khi cầu đỡ còn mỏng vậy nhé!",
+      "orbit_text": "Sắp tới mốc nhận thưởng 4/1 mà $MMT vẫn trượt -11,26% về 0,1281, xả trước hạn ae.\n\nVol 24h 10,9 triệu giảm 30,43%, bằng 41,72% vốn hoá 26,1 triệu, FDV 128,15 triệu; thanh khoản chỉ 0,69%, giai đoạn thưởng này tối đa 40 triệu token.\n\nMình chưa bắt long sát đáy ngày 0,1275 khi funding OKX +0,005%, OI OKX 3,01 triệu; chờ lấy lại 0,1305-0,1315 giữ được mới xét, thủng 0,1265 mình bỏ.\n\nLưu hành 204,09/1.000 triệu, holders 595, 7 ngày -14,28% nên ae đừng dí long khi cầu đỡ còn mỏng vậy nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/mmt-reward-20270102-1203.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-02T05:03:51Z",
       "status": "pending"
     }
   ]
