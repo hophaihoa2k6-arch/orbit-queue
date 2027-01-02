@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "strn-atl-20270102-1144",
-      "text": "Funding OKX -0,157% mà $STRN vẫn -9,26% về 0,03936, vừa chạm đáy lịch sử 0,03926 ae.\n\nVol 24h hiển thị 659,52 triệu, gấp 108 lần vốn hoá 6,1 triệu, FDV 39,36 triệu; thanh khoản 18,07%, 7 ngày -16,72%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy khi OI OKX 0,71 triệu; chờ lấy lại 0,0405-0,0410 giữ được mới xét, thủng 0,0390 mình bỏ.\n\nLưu hành 155/1.000 triệu, holders 23,3 nghìn, cách đỉnh cũ 0,3193 còn -87,68%, ae thấy short đông dễ ép bật hay vol ảo che xả thật?",
-      "orbit_text": "Funding OKX -0,157% mà $STRN vẫn -9,26% về 0,03936, vừa chạm đáy lịch sử 0,03926 ae.\n\nVol 24h hiển thị 659,52 triệu, gấp 108 lần vốn hoá 6,1 triệu, FDV 39,36 triệu; thanh khoản 18,07%, 7 ngày -16,72%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy khi OI OKX 0,71 triệu; chờ lấy lại 0,0405-0,0410 giữ được mới xét, thủng 0,0390 mình bỏ.\n\nLưu hành 155/1.000 triệu, holders 23,3 nghìn, cách đỉnh cũ 0,3193 còn -87,68%, ae thấy short đông dễ ép bật hay vol ảo che xả thật?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/strn-atl-20270102-1144.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-02T04:45:01Z",
-      "status": "pending"
-    },
-    {
       "id": "mmt-reward-20270102-1203",
       "text": "Sắp tới mốc nhận thưởng 4/1 mà $MMT vẫn trượt -11,26% về 0,1281, xả trước hạn ae.\n\nVol 24h 10,9 triệu giảm 30,43%, bằng 41,72% vốn hoá 26,1 triệu, FDV 128,15 triệu; thanh khoản chỉ 0,69%, giai đoạn thưởng này tối đa 40 triệu token.\n\nMình chưa bắt long sát đáy ngày 0,1275 khi funding OKX +0,005%, OI OKX 3,01 triệu; chờ lấy lại 0,1305-0,1315 giữ được mới xét, thủng 0,1265 mình bỏ.\n\nLưu hành 204,09/1.000 triệu, holders 595, 7 ngày -14,28% nên ae đừng dí long khi cầu đỡ còn mỏng vậy nhé!",
       "orbit_text": "Sắp tới mốc nhận thưởng 4/1 mà $MMT vẫn trượt -11,26% về 0,1281, xả trước hạn ae.\n\nVol 24h 10,9 triệu giảm 30,43%, bằng 41,72% vốn hoá 26,1 triệu, FDV 128,15 triệu; thanh khoản chỉ 0,69%, giai đoạn thưởng này tối đa 40 triệu token.\n\nMình chưa bắt long sát đáy ngày 0,1275 khi funding OKX +0,005%, OI OKX 3,01 triệu; chờ lấy lại 0,1305-0,1315 giữ được mới xét, thủng 0,1265 mình bỏ.\n\nLưu hành 204,09/1.000 triệu, holders 595, 7 ngày -14,28% nên ae đừng dí long khi cầu đỡ còn mỏng vậy nhé!",
@@ -52,6 +43,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/avnt-squeeze-20270102-1330.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-02T06:26:41Z",
+      "status": "pending"
+    },
+    {
+      "id": "orbs-vol-20270102-1352",
+      "text": "Vol tăng 320,39% mà $ORBS mới +16,23% lên 0,006370, tiền vào nhanh hơn giá ae.\n\nVol 24h 9,14 triệu bằng 29,36% vốn hoá 30,88 triệu, FDV 63,32 triệu; thanh khoản 1,76%, 7 ngày +11,64%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày trên OKX 0,006364; chờ hồi 0,00605-0,00615 giữ được mới xét, thủng 0,00595 mình bỏ.\n\nLưu hành 4,84/9,94 tỷ, holders 14,26 nghìn, cách đỉnh cũ 0,3626 còn -98,29% nên ae đừng dí theo nhịp vol mỏng này nhé!",
+      "orbit_text": "Vol tăng 320,39% mà $ORBS mới +16,23% lên 0,006370, tiền vào nhanh hơn giá ae.\n\nVol 24h 9,14 triệu bằng 29,36% vốn hoá 30,88 triệu, FDV 63,32 triệu; thanh khoản 1,76%, 7 ngày +11,64%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày trên OKX 0,006364; chờ hồi 0,00605-0,00615 giữ được mới xét, thủng 0,00595 mình bỏ.\n\nLưu hành 4,84/9,94 tỷ, holders 14,26 nghìn, cách đỉnh cũ 0,3626 còn -98,29% nên ae đừng dí theo nhịp vol mỏng này nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/orbs-vol-20270102-1352.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-02T06:52:09Z",
       "status": "pending"
     }
   ]
