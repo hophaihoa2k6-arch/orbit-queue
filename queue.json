@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "ofc-oi-20270102-0845",
-      "text": "OI OKX 217,27 nghìn bằng 27,3% vốn hoá, $OFC vẫn trượt -13% về 0,001788 ae.\n\nVol 24h 516,99 nghìn giảm 23,49%, bằng 65,21% vốn hoá 795,77 nghìn, FDV 1,78 triệu; thanh khoản 10,27%, 7 ngày -13,29%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,001755 khi funding OKX +0,005%; chờ lấy lại 0,00183-0,00185 giữ được mới xét, thủng 0,00174 mình bỏ.\n\nLưu hành 444,9/1.000 triệu, holders 14,96 nghìn, cách đỉnh cũ 0,0875 còn -97,96% nên ae đừng dí long vào vốn mỏng này nhé!",
-      "orbit_text": "OI OKX 217,27 nghìn bằng 27,3% vốn hoá, $OFC vẫn trượt -13% về 0,001788 ae.\n\nVol 24h 516,99 nghìn giảm 23,49%, bằng 65,21% vốn hoá 795,77 nghìn, FDV 1,78 triệu; thanh khoản 10,27%, 7 ngày -13,29%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,001755 khi funding OKX +0,005%; chờ lấy lại 0,00183-0,00185 giữ được mới xét, thủng 0,00174 mình bỏ.\n\nLưu hành 444,9/1.000 triệu, holders 14,96 nghìn, cách đỉnh cũ 0,0875 còn -97,96% nên ae đừng dí long vào vốn mỏng này nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ofc-oi-20270102-0845.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-02T01:43:23Z",
-      "status": "pending"
-    },
-    {
       "id": "nes-funding-20270102-0902",
       "text": "Funding OKX +0,139% mà $NES vẫn +7,44% lên 0,05988, long trả tiền gắt ae.\n\nVol 24h 3,19 triệu tăng 47,3%, bằng 17,15% vốn hoá 18,47 triệu, FDV 62,84 triệu; thanh khoản 0,89%, 30 ngày -80,62%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,0615 khi OI OKX 0,65 triệu; chờ hồi 0,0585-0,0590 giữ mới xét, thủng 0,0575 mình bỏ, vượt 0,0616 short dễ bị ép.\n\nLưu hành 308,54/1.040 triệu, holders 43,8 nghìn, cách đỉnh cũ 0,3734 còn -83,76%, ae thấy tiền quay lại hay cú nảy sau xả sâu?",
       "orbit_text": "Funding OKX +0,139% mà $NES vẫn +7,44% lên 0,05988, long trả tiền gắt ae.\n\nVol 24h 3,19 triệu tăng 47,3%, bằng 17,15% vốn hoá 18,47 triệu, FDV 62,84 triệu; thanh khoản 0,89%, 30 ngày -80,62%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày 0,0615 khi OI OKX 0,65 triệu; chờ hồi 0,0585-0,0590 giữ mới xét, thủng 0,0575 mình bỏ, vượt 0,0616 short dễ bị ép.\n\nLưu hành 308,54/1.040 triệu, holders 43,8 nghìn, cách đỉnh cũ 0,3734 còn -83,76%, ae thấy tiền quay lại hay cú nảy sau xả sâu?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/wet-tvl-20270102-1019.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-02T03:19:27Z",
+      "status": "pending"
+    },
+    {
+      "id": "api3-oracle-20270102-1043",
+      "text": "Sáu năm làm oracle rồi báo dừng dịch vụ từ 28/2, $API3 trượt -12,99% về 0,1309 ae.\n\nVol 24h 9,47 triệu tăng 130,8%, bằng 83,03% vốn hoá 11,31 triệu, FDV 26,18 triệu; thanh khoản 5,70%, chi phí vượt doanh thu nên mảng DeFi khép hết quý 1.\n\nMình chưa bắt long sát đáy 0,1302 khi funding OKX -0,019%, OI OKX 0,29 triệu; chờ lấy lại 0,134-0,136 giữ mới xét, thủng 0,129 mình bỏ.\n\nLưu hành 86,42/200 triệu, holders 23,95 nghìn, DAO và token còn, ae thấy xả tin xấu xong chưa hay còn nhịp nữa?",
+      "orbit_text": "Sáu năm làm oracle rồi báo dừng dịch vụ từ 28/2, $API3 trượt -12,99% về 0,1309 ae.\n\nVol 24h 9,47 triệu tăng 130,8%, bằng 83,03% vốn hoá 11,31 triệu, FDV 26,18 triệu; thanh khoản 5,70%, chi phí vượt doanh thu nên mảng DeFi khép hết quý 1.\n\nMình chưa bắt long sát đáy 0,1302 khi funding OKX -0,019%, OI OKX 0,29 triệu; chờ lấy lại 0,134-0,136 giữ mới xét, thủng 0,129 mình bỏ.\n\nLưu hành 86,42/200 triệu, holders 23,95 nghìn, DAO và token còn, ae thấy xả tin xấu xong chưa hay còn nhịp nữa?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/api3-oracle-20270102-1043.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-02T03:43:59.313287Z",
       "status": "pending"
     }
   ]
