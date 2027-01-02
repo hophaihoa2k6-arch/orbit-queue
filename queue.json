@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "metis-atl-20270102-1717",
-      "text": "Đỉnh cũ 323 mà giờ $METIS chỉ còn 1,57, -11,13% trong 24h và cách đáy lịch sử 1,51 có 3,87% ae.\n\nVol 24h 2,19 triệu giảm 9,1%, bằng 16,92% vốn hoá 13,01 triệu, FDV 15,74 triệu; 30 ngày -21%, chưa rõ tin riêng, chủ yếu trượt theo thị trường.\n\nMình chưa bắt long sát 1,51 khi funding OKX +0,005%, OI OKX 0,16 triệu; chờ lấy lại 1,62-1,65 giữ được mới xét, thủng 1,51 mình bỏ.\n\nLưu hành 8,26/10 triệu, holders 24,53 nghìn, ae thấy vùng này là đáy để rũ hay còn thủng tiếp?",
-      "orbit_text": "Đỉnh cũ 323 mà giờ $METIS chỉ còn 1,57, -11,13% trong 24h và cách đáy lịch sử 1,51 có 3,87% ae.\n\nVol 24h 2,19 triệu giảm 9,1%, bằng 16,92% vốn hoá 13,01 triệu, FDV 15,74 triệu; 30 ngày -21%, chưa rõ tin riêng, chủ yếu trượt theo thị trường.\n\nMình chưa bắt long sát 1,51 khi funding OKX +0,005%, OI OKX 0,16 triệu; chờ lấy lại 1,62-1,65 giữ được mới xét, thủng 1,51 mình bỏ.\n\nLưu hành 8,26/10 triệu, holders 24,53 nghìn, ae thấy vùng này là đáy để rũ hay còn thủng tiếp?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/metis-atl-20270102-1717.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-02T10:17:21Z",
-      "status": "pending"
-    },
-    {
       "id": "zama-dump-20270102-1741",
       "text": "Từ 0,04046 tụt về 0,03320, $ZAMA mất -13,8% trong 24h mà 7 ngày vẫn còn +11,77% ae.\n\nVol 24h 25,43 triệu giảm 23,94%, bằng 30,5% vốn hoá 83,12 triệu, FDV 380,56 triệu; thanh khoản 1,05%, TVL 87,83 triệu, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX -0,018%, OI OKX 2,01 triệu; chờ lấy lại 0,0355-0,036 giữ được mới xét, thủng đáy ngày 0,03222 trên OKX mình bỏ.\n\nLưu hành 2,5/11,46 tỷ, holders 13,51 nghìn, cú xả này nhìn như rũ long quá tay thật!",
       "orbit_text": "Từ 0,04046 tụt về 0,03320, $ZAMA mất -13,8% trong 24h mà 7 ngày vẫn còn +11,77% ae.\n\nVol 24h 25,43 triệu giảm 23,94%, bằng 30,5% vốn hoá 83,12 triệu, FDV 380,56 triệu; thanh khoản 1,05%, TVL 87,83 triệu, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX -0,018%, OI OKX 2,01 triệu; chờ lấy lại 0,0355-0,036 giữ được mới xét, thủng đáy ngày 0,03222 trên OKX mình bỏ.\n\nLưu hành 2,5/11,46 tỷ, holders 13,51 nghìn, cú xả này nhìn như rũ long quá tay thật!",
@@ -52,6 +43,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/0g-dump-20270102-1919.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-02T12:17:15Z",
+      "status": "pending"
+    },
+    {
+      "id": "w-dump-20270102-1946",
+      "text": "Vốn hoá $W còn 40,16 triệu mà vol 24h đã 10,15 triệu, giá tụt -11,54% về 0,005721 ae.\n\nVol tăng 20,89%, bằng 25,27% vốn hoá, FDV 57,21 triệu; thanh khoản chỉ 0,68%, 7 ngày -11,54%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày trên OKX 0,00562 khi funding OKX +0,001%, OI OKX 772 nghìn; chờ lấy lại 0,00595-0,00600 giữ được mới xét, thủng 0,00562 mình bỏ.\n\nLưu hành 7,02/10 tỷ, holders 362,34 nghìn, cách đỉnh cũ 1,66 còn -99,66% nên ae đừng dí long khi thanh khoản mỏng thế này nhé!",
+      "orbit_text": "Vốn hoá $W còn 40,16 triệu mà vol 24h đã 10,15 triệu, giá tụt -11,54% về 0,005721 ae.\n\nVol tăng 20,89%, bằng 25,27% vốn hoá, FDV 57,21 triệu; thanh khoản chỉ 0,68%, 7 ngày -11,54%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày trên OKX 0,00562 khi funding OKX +0,001%, OI OKX 772 nghìn; chờ lấy lại 0,00595-0,00600 giữ được mới xét, thủng 0,00562 mình bỏ.\n\nLưu hành 7,02/10 tỷ, holders 362,34 nghìn, cách đỉnh cũ 1,66 còn -99,66% nên ae đừng dí long khi thanh khoản mỏng thế này nhé!",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/w-dump-20270102-1946.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-02T12:41:21Z",
       "status": "pending"
     }
   ]
