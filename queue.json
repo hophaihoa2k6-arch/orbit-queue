@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "wet-tvl-20270102-1019",
-      "text": "Vốn hoá gấp 12,65 lần TVL mà $WET vẫn trượt -13,55% về 0,03386, cầu đỡ mỏng rõ ae.\n\nVol 24h 2,55 triệu tăng 7%, bằng 42,86% vốn hoá 5,78 triệu, FDV 33,86 triệu; thanh khoản 1,10%, TVL 458,52 nghìn, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,03311 khi funding OKX -0,012%, OI OKX 0,42 triệu; chờ lấy lại 0,0348-0,0352 giữ được mới xét, thủng 0,0328 mình bỏ.\n\nLưu hành 170,74/999,99 triệu, holders 3,73 nghìn, cách đỉnh cũ 0,336 còn -89,88% nên ae đừng dí long vào nhịp xả này nhé!",
-      "orbit_text": "Vốn hoá gấp 12,65 lần TVL mà $WET vẫn trượt -13,55% về 0,03386, cầu đỡ mỏng rõ ae.\n\nVol 24h 2,55 triệu tăng 7%, bằng 42,86% vốn hoá 5,78 triệu, FDV 33,86 triệu; thanh khoản 1,10%, TVL 458,52 nghìn, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 0,03311 khi funding OKX -0,012%, OI OKX 0,42 triệu; chờ lấy lại 0,0348-0,0352 giữ được mới xét, thủng 0,0328 mình bỏ.\n\nLưu hành 170,74/999,99 triệu, holders 3,73 nghìn, cách đỉnh cũ 0,336 còn -89,88% nên ae đừng dí long vào nhịp xả này nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/wet-tvl-20270102-1019.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-02T03:19:27Z",
-      "status": "pending"
-    },
-    {
       "id": "api3-oracle-20270102-1043",
       "text": "Sáu năm làm oracle rồi báo dừng dịch vụ từ 28/2, $API3 trượt -12,99% về 0,1309 ae.\n\nVol 24h 9,47 triệu tăng 130,8%, bằng 83,03% vốn hoá 11,31 triệu, FDV 26,18 triệu; thanh khoản 5,70%, chi phí vượt doanh thu nên mảng DeFi khép hết quý 1.\n\nMình chưa bắt long sát đáy 0,1302 khi funding OKX -0,019%, OI OKX 0,29 triệu; chờ lấy lại 0,134-0,136 giữ mới xét, thủng 0,129 mình bỏ.\n\nLưu hành 86,42/200 triệu, holders 23,95 nghìn, DAO và token còn, ae thấy xả tin xấu xong chưa hay còn nhịp nữa?",
       "orbit_text": "Sáu năm làm oracle rồi báo dừng dịch vụ từ 28/2, $API3 trượt -12,99% về 0,1309 ae.\n\nVol 24h 9,47 triệu tăng 130,8%, bằng 83,03% vốn hoá 11,31 triệu, FDV 26,18 triệu; thanh khoản 5,70%, chi phí vượt doanh thu nên mảng DeFi khép hết quý 1.\n\nMình chưa bắt long sát đáy 0,1302 khi funding OKX -0,019%, OI OKX 0,29 triệu; chờ lấy lại 0,134-0,136 giữ mới xét, thủng 0,129 mình bỏ.\n\nLưu hành 86,42/200 triệu, holders 23,95 nghìn, DAO và token còn, ae thấy xả tin xấu xong chưa hay còn nhịp nữa?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/mmt-reward-20270102-1203.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-02T05:03:51Z",
+      "status": "pending"
+    },
+    {
+      "id": "river-dump-20270102-1223",
+      "text": "OI OKX còn 4,56 triệu mà $RIVER trượt -13,61% về 1,02, long chưa chịu buông ae.\n\nVol 24h 9,03 triệu giảm 29,56%, bằng 20,55% vốn hoá 43,89 triệu, FDV 102,92 triệu; thanh khoản 2,22%, 7 ngày -17,15%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 1,0211 khi funding OKX +0,005%; chờ lấy lại 1,06-1,08 giữ được mới xét, thủng 1,00 mình bỏ, hồi qua 1,10 short dễ bị ép.\n\nLưu hành 42,64/100 triệu, holders 57,38 nghìn, cách đỉnh cũ 87,79 còn -98,83% nên ae thấy rũ long hay xả tiếp?",
+      "orbit_text": "OI OKX còn 4,56 triệu mà $RIVER trượt -13,61% về 1,02, long chưa chịu buông ae.\n\nVol 24h 9,03 triệu giảm 29,56%, bằng 20,55% vốn hoá 43,89 triệu, FDV 102,92 triệu; thanh khoản 2,22%, 7 ngày -17,15%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 1,0211 khi funding OKX +0,005%; chờ lấy lại 1,06-1,08 giữ được mới xét, thủng 1,00 mình bỏ, hồi qua 1,10 short dễ bị ép.\n\nLưu hành 42,64/100 triệu, holders 57,38 nghìn, cách đỉnh cũ 87,79 còn -98,83% nên ae thấy rũ long hay xả tiếp?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/river-dump-20270102-1223.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-02T05:24:45Z",
       "status": "pending"
     }
   ]
