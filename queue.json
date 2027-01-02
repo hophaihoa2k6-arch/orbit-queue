@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "river-dump-20270102-1223",
-      "text": "OI OKX còn 4,56 triệu mà $RIVER trượt -13,61% về 1,02, long chưa chịu buông ae.\n\nVol 24h 9,03 triệu giảm 29,56%, bằng 20,55% vốn hoá 43,89 triệu, FDV 102,92 triệu; thanh khoản 2,22%, 7 ngày -17,15%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 1,0211 khi funding OKX +0,005%; chờ lấy lại 1,06-1,08 giữ được mới xét, thủng 1,00 mình bỏ, hồi qua 1,10 short dễ bị ép.\n\nLưu hành 42,64/100 triệu, holders 57,38 nghìn, cách đỉnh cũ 87,79 còn -98,83% nên ae thấy rũ long hay xả tiếp?",
-      "orbit_text": "OI OKX còn 4,56 triệu mà $RIVER trượt -13,61% về 1,02, long chưa chịu buông ae.\n\nVol 24h 9,03 triệu giảm 29,56%, bằng 20,55% vốn hoá 43,89 triệu, FDV 102,92 triệu; thanh khoản 2,22%, 7 ngày -17,15%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 1,0211 khi funding OKX +0,005%; chờ lấy lại 1,06-1,08 giữ được mới xét, thủng 1,00 mình bỏ, hồi qua 1,10 short dễ bị ép.\n\nLưu hành 42,64/100 triệu, holders 57,38 nghìn, cách đỉnh cũ 87,79 còn -98,83% nên ae thấy rũ long hay xả tiếp?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/river-dump-20270102-1223.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-02T05:24:45Z",
-      "status": "pending"
-    },
-    {
       "id": "zil-dump-20270102-1245",
       "text": "Vốn hoá còn 17,55 triệu mà $ZIL rơi -14,02% về 0,0008489, đáy ngày sát bên dưới ae.\n\nVol 24h 3,23 triệu tăng 52,5%, bằng 18,57% vốn hoá, FDV 17,82 triệu; 7 ngày -19,66%, chưa rõ tin riêng khiến nhịp xả mạnh vậy.\n\nMình chưa bắt long khi funding OKX +0,003%, OI OKX 0,40 triệu; chờ lấy lại 0,00088-0,00090 giữ được mới xét, thủng 0,00084 mình bỏ.\n\nLưu hành 20,68/21 tỷ, holders 83,51 nghìn, cách đỉnh cũ 0,2563 còn -99,67% nên ae thấy rũ long hay xả tiếp?",
       "orbit_text": "Vốn hoá còn 17,55 triệu mà $ZIL rơi -14,02% về 0,0008489, đáy ngày sát bên dưới ae.\n\nVol 24h 3,23 triệu tăng 52,5%, bằng 18,57% vốn hoá, FDV 17,82 triệu; 7 ngày -19,66%, chưa rõ tin riêng khiến nhịp xả mạnh vậy.\n\nMình chưa bắt long khi funding OKX +0,003%, OI OKX 0,40 triệu; chờ lấy lại 0,00088-0,00090 giữ được mới xét, thủng 0,00084 mình bỏ.\n\nLưu hành 20,68/21 tỷ, holders 83,51 nghìn, cách đỉnh cũ 0,2563 còn -99,67% nên ae thấy rũ long hay xả tiếp?",
@@ -52,6 +43,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/ygg-delist-20270102-1412.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-02T07:12:50Z",
+      "status": "pending"
+    },
+    {
+      "id": "core-dump-20270102-1433",
+      "text": "Vol 24h 2,88 triệu bằng 27,36% vốn hoá mà $CORE vẫn rơi -12,05% về 0,006688 ae.\n\nVốn hoá còn 10,54 triệu, FDV 14,04 triệu, vol giảm 4,22%; funding OKX vẫn +0,010%, OI OKX 0,49 triệu, chưa rõ tin riêng khiến xả đều vậy.\n\nMình chưa bắt long sát đáy ngày 0,006629; chờ lấy lại 0,00685-0,00690 và giữ được mới xét, thủng 0,00660 mình bỏ, còn dưới đó short vẫn dễ ép tiếp.\n\nLưu hành 1,57/2,09 tỷ, cách đỉnh cũ 6,14 còn -99,89% nên ae thấy đáy đang tạo hay chỉ là nhịp nghỉ giữa đà xả?",
+      "orbit_text": "Vol 24h 2,88 triệu bằng 27,36% vốn hoá mà $CORE vẫn rơi -12,05% về 0,006688 ae.\n\nVốn hoá còn 10,54 triệu, FDV 14,04 triệu, vol giảm 4,22%; funding OKX vẫn +0,010%, OI OKX 0,49 triệu, chưa rõ tin riêng khiến xả đều vậy.\n\nMình chưa bắt long sát đáy ngày 0,006629; chờ lấy lại 0,00685-0,00690 và giữ được mới xét, thủng 0,00660 mình bỏ, còn dưới đó short vẫn dễ ép tiếp.\n\nLưu hành 1,57/2,09 tỷ, cách đỉnh cũ 6,14 còn -99,89% nên ae thấy đáy đang tạo hay chỉ là nhịp nghỉ giữa đà xả?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/core-dump-20270102-1433.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-02T07:32:32Z",
       "status": "pending"
     }
   ]
