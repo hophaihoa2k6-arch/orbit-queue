@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "zec-dump-20270102-1502",
-      "text": "OI OKX còn 209,49 triệu mà $ZEC rơi -13,18% về 884,92, long chưa buông hẳn ae.\n\nVol 24h 888,73 triệu giảm 14,24%, bằng 5,88% vốn hoá 15,07 tỷ; funding OKX +0,010%, 7 ngày vẫn +10,59%, 30 ngày +21,49%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 881,04; chờ lấy lại 920-935 và giữ được mới xét, thủng 875 mình bỏ, còn dưới 900 short vẫn dễ ép tiếp.\n\nFDV 18,57 tỷ, lưu hành 17,03/21 triệu nên cú xả này giống chốt lời sau nhịp tăng hơn là hết sóng, ae giữ long cẩn thận đoạn này!",
-      "orbit_text": "OI OKX còn 209,49 triệu mà $ZEC rơi -13,18% về 884,92, long chưa buông hẳn ae.\n\nVol 24h 888,73 triệu giảm 14,24%, bằng 5,88% vốn hoá 15,07 tỷ; funding OKX +0,010%, 7 ngày vẫn +10,59%, 30 ngày +21,49%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 881,04; chờ lấy lại 920-935 và giữ được mới xét, thủng 875 mình bỏ, còn dưới 900 short vẫn dễ ép tiếp.\n\nFDV 18,57 tỷ, lưu hành 17,03/21 triệu nên cú xả này giống chốt lời sau nhịp tăng hơn là hết sóng, ae giữ long cẩn thận đoạn này!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zec-dump-20270102-1502.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-02T08:02:46Z",
-      "status": "pending"
-    },
-    {
       "id": "gps-dump-20270102-1538",
       "text": "Funding OKX vẫn +0,005% mà $GPS trượt -12,54% về 0,006059, long chưa chịu nhả ae.\n\nVol 24h 2,76 triệu giảm 11,86%, bằng 7,56% vốn hoá 36,71 triệu, FDV 60,54 triệu; thanh khoản chỉ 0,30%, chưa rõ tin riêng kéo xả.\n\nMình chưa bắt long sát đáy 0,00604 khi OI OKX 0,22 triệu; chờ lấy lại 0,00620-0,00625 giữ mới xét, thủng 0,00600 mình bỏ, dưới 0,00620 short vẫn ép tiếp được.\n\nLưu hành 6,05/9,82 tỷ, holders 184,04 nghìn, ae thấy xả chốt lời hay mới bắt đầu nhịp rơi sâu hơn?",
       "orbit_text": "Funding OKX vẫn +0,005% mà $GPS trượt -12,54% về 0,006059, long chưa chịu nhả ae.\n\nVol 24h 2,76 triệu giảm 11,86%, bằng 7,56% vốn hoá 36,71 triệu, FDV 60,54 triệu; thanh khoản chỉ 0,30%, chưa rõ tin riêng kéo xả.\n\nMình chưa bắt long sát đáy 0,00604 khi OI OKX 0,22 triệu; chờ lấy lại 0,00620-0,00625 giữ mới xét, thủng 0,00600 mình bỏ, dưới 0,00620 short vẫn ép tiếp được.\n\nLưu hành 6,05/9,82 tỷ, holders 184,04 nghìn, ae thấy xả chốt lời hay mới bắt đầu nhịp rơi sâu hơn?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zent-pump-20270102-1702.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-02T09:58:11.560813Z",
+      "status": "pending"
+    },
+    {
+      "id": "metis-atl-20270102-1717",
+      "text": "Đỉnh cũ 323 mà giờ $METIS chỉ còn 1,57, -11,13% trong 24h và cách đáy lịch sử 1,51 có 3,87% ae.\n\nVol 24h 2,19 triệu giảm 9,1%, bằng 16,92% vốn hoá 13,01 triệu, FDV 15,74 triệu; 30 ngày -21%, chưa rõ tin riêng, chủ yếu trượt theo thị trường.\n\nMình chưa bắt long sát 1,51 khi funding OKX +0,005%, OI OKX 0,16 triệu; chờ lấy lại 1,62-1,65 giữ được mới xét, thủng 1,51 mình bỏ.\n\nLưu hành 8,26/10 triệu, holders 24,53 nghìn, ae thấy vùng này là đáy để rũ hay còn thủng tiếp?",
+      "orbit_text": "Đỉnh cũ 323 mà giờ $METIS chỉ còn 1,57, -11,13% trong 24h và cách đáy lịch sử 1,51 có 3,87% ae.\n\nVol 24h 2,19 triệu giảm 9,1%, bằng 16,92% vốn hoá 13,01 triệu, FDV 15,74 triệu; 30 ngày -21%, chưa rõ tin riêng, chủ yếu trượt theo thị trường.\n\nMình chưa bắt long sát 1,51 khi funding OKX +0,005%, OI OKX 0,16 triệu; chờ lấy lại 1,62-1,65 giữ được mới xét, thủng 1,51 mình bỏ.\n\nLưu hành 8,26/10 triệu, holders 24,53 nghìn, ae thấy vùng này là đáy để rũ hay còn thủng tiếp?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/metis-atl-20270102-1717.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-02T10:17:21Z",
       "status": "pending"
     }
   ]
