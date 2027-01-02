@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "orbs-vol-20270102-1352",
-      "text": "Vol tăng 320,39% mà $ORBS mới +16,23% lên 0,006370, tiền vào nhanh hơn giá ae.\n\nVol 24h 9,14 triệu bằng 29,36% vốn hoá 30,88 triệu, FDV 63,32 triệu; thanh khoản 1,76%, 7 ngày +11,64%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày trên OKX 0,006364; chờ hồi 0,00605-0,00615 giữ được mới xét, thủng 0,00595 mình bỏ.\n\nLưu hành 4,84/9,94 tỷ, holders 14,26 nghìn, cách đỉnh cũ 0,3626 còn -98,29% nên ae đừng dí theo nhịp vol mỏng này nhé!",
-      "orbit_text": "Vol tăng 320,39% mà $ORBS mới +16,23% lên 0,006370, tiền vào nhanh hơn giá ae.\n\nVol 24h 9,14 triệu bằng 29,36% vốn hoá 30,88 triệu, FDV 63,32 triệu; thanh khoản 1,76%, 7 ngày +11,64%, chưa rõ tin riêng.\n\nMình chưa đuổi long sát đỉnh ngày trên OKX 0,006364; chờ hồi 0,00605-0,00615 giữ được mới xét, thủng 0,00595 mình bỏ.\n\nLưu hành 4,84/9,94 tỷ, holders 14,26 nghìn, cách đỉnh cũ 0,3626 còn -98,29% nên ae đừng dí theo nhịp vol mỏng này nhé!",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/orbs-vol-20270102-1352.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-02T06:52:09Z",
-      "status": "pending"
-    },
-    {
       "id": "ygg-delist-20270102-1412",
       "text": "Trước mốc dừng giao dịch 5/1 ở một nơi khác, $YGG đã trượt -12,33% về 0,01731 ae.\n\nVol 24h 3,06 triệu giảm 49,74%, bằng 18,96% vốn hoá 16,19 triệu, FDV 17,31 triệu; thanh khoản chỉ 0,14%, nạp đóng 4/1.\n\nMình chưa bắt long sát đáy 0,01716 khi funding OKX -0,010%, OI OKX 0,48 triệu; chờ lấy lại 0,0178-0,0180 giữ được mới xét, thủng 0,0170 mình bỏ.\n\nLưu hành 935,33/999,71 triệu, holders 46,02 nghìn, cách đỉnh cũ 11,50 còn -99,85%, ae thấy xả trước hạn xong chưa hay còn nhịp nữa?",
       "orbit_text": "Trước mốc dừng giao dịch 5/1 ở một nơi khác, $YGG đã trượt -12,33% về 0,01731 ae.\n\nVol 24h 3,06 triệu giảm 49,74%, bằng 18,96% vốn hoá 16,19 triệu, FDV 17,31 triệu; thanh khoản chỉ 0,14%, nạp đóng 4/1.\n\nMình chưa bắt long sát đáy 0,01716 khi funding OKX -0,010%, OI OKX 0,48 triệu; chờ lấy lại 0,0178-0,0180 giữ được mới xét, thủng 0,0170 mình bỏ.\n\nLưu hành 935,33/999,71 triệu, holders 46,02 nghìn, cách đỉnh cũ 11,50 còn -99,85%, ae thấy xả trước hạn xong chưa hay còn nhịp nữa?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/gps-dump-20270102-1538.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-02T08:38:29Z",
+      "status": "pending"
+    },
+    {
+      "id": "bico-squeeze-20270102-1602",
+      "text": "Funding OKX -0,355% mà $BICO chỉ còn +7,93% ở 0,009163, short trả phí rất gắt ae.\n\nVol 24h 54,49 triệu tăng 279,6%, bằng 593,06% vốn hoá 9,16 triệu; giá từng vọt 0,01184 rồi xả mạnh, thanh khoản chỉ 0,20%.\n\nMình chưa dí long đuổi khi OI OKX 1,81 triệu; chờ giữ trên 0,0090-0,0092 rồi lấy lại 0,0096 mới xét, thủng 0,0087 mình bỏ, trên 0,0096 short dễ bị ép tiếp.\n\nLưu hành đủ 1 tỷ, holders 22,9 nghìn, 7 ngày +27,40% mà 30 ngày -9,20% nên ae thấy squeeze tiếp hay xả về đáy cũ?",
+      "orbit_text": "Funding OKX -0,355% mà $BICO chỉ còn +7,93% ở 0,009163, short trả phí rất gắt ae.\n\nVol 24h 54,49 triệu tăng 279,6%, bằng 593,06% vốn hoá 9,16 triệu; giá từng vọt 0,01184 rồi xả mạnh, thanh khoản chỉ 0,20%.\n\nMình chưa dí long đuổi khi OI OKX 1,81 triệu; chờ giữ trên 0,0090-0,0092 rồi lấy lại 0,0096 mới xét, thủng 0,0087 mình bỏ, trên 0,0096 short dễ bị ép tiếp.\n\nLưu hành đủ 1 tỷ, holders 22,9 nghìn, 7 ngày +27,40% mà 30 ngày -9,20% nên ae thấy squeeze tiếp hay xả về đáy cũ?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/bico-squeeze-20270102-1602.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-02T09:02:10Z",
       "status": "pending"
     }
   ]
