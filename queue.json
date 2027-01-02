@@ -1,15 +1,6 @@
 {
   "jobs": [
     {
-      "id": "bico-squeeze-20270102-1602",
-      "text": "Funding OKX -0,355% mà $BICO chỉ còn +7,93% ở 0,009163, short trả phí rất gắt ae.\n\nVol 24h 54,49 triệu tăng 279,6%, bằng 593,06% vốn hoá 9,16 triệu; giá từng vọt 0,01184 rồi xả mạnh, thanh khoản chỉ 0,20%.\n\nMình chưa dí long đuổi khi OI OKX 1,81 triệu; chờ giữ trên 0,0090-0,0092 rồi lấy lại 0,0096 mới xét, thủng 0,0087 mình bỏ, trên 0,0096 short dễ bị ép tiếp.\n\nLưu hành đủ 1 tỷ, holders 22,9 nghìn, 7 ngày +27,40% mà 30 ngày -9,20% nên ae thấy squeeze tiếp hay xả về đáy cũ?",
-      "orbit_text": "Funding OKX -0,355% mà $BICO chỉ còn +7,93% ở 0,009163, short trả phí rất gắt ae.\n\nVol 24h 54,49 triệu tăng 279,6%, bằng 593,06% vốn hoá 9,16 triệu; giá từng vọt 0,01184 rồi xả mạnh, thanh khoản chỉ 0,20%.\n\nMình chưa dí long đuổi khi OI OKX 1,81 triệu; chờ giữ trên 0,0090-0,0092 rồi lấy lại 0,0096 mới xét, thủng 0,0087 mình bỏ, trên 0,0096 short dễ bị ép tiếp.\n\nLưu hành đủ 1 tỷ, holders 22,9 nghìn, 7 ngày +27,40% mà 30 ngày -9,20% nên ae thấy squeeze tiếp hay xả về đáy cũ?",
-      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/bico-squeeze-20270102-1602.png",
-      "square_url": "orbit-only",
-      "queued_at": "2027-01-02T09:02:10Z",
-      "status": "pending"
-    },
-    {
       "id": "zen-dump-20270102-1629",
       "text": "Funding OKX -0,019% mà $ZEN vẫn trượt -11,74% về 3,43, short chưa chịu nhả ae.\n\nVol 24h 6,65 triệu giảm 43,54%, bằng 10,43% vốn hoá 63,66 triệu, FDV 72,14 triệu; thanh khoản 4,01%, 7 ngày vẫn +4,73%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 3,414 khi OI OKX 0,69 triệu; chờ lấy lại 3,50-3,55 giữ được mới xét, thủng 3,40 mình bỏ, dưới 3,50 short vẫn ép tiếp được.\n\nLưu hành 18,55/21 triệu, holders 120,2 nghìn, cách đỉnh cũ 165,92 còn -97,93% nên ae thấy rũ long hay xả tiếp?",
       "orbit_text": "Funding OKX -0,019% mà $ZEN vẫn trượt -11,74% về 3,43, short chưa chịu nhả ae.\n\nVol 24h 6,65 triệu giảm 43,54%, bằng 10,43% vốn hoá 63,66 triệu, FDV 72,14 triệu; thanh khoản 4,01%, 7 ngày vẫn +4,73%, chưa rõ tin riêng.\n\nMình chưa bắt long sát đáy ngày 3,414 khi OI OKX 0,69 triệu; chờ lấy lại 3,50-3,55 giữ được mới xét, thủng 3,40 mình bỏ, dưới 3,50 short vẫn ép tiếp được.\n\nLưu hành 18,55/21 triệu, holders 120,2 nghìn, cách đỉnh cũ 165,92 còn -97,93% nên ae thấy rũ long hay xả tiếp?",
@@ -43,6 +34,15 @@
       "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/zama-dump-20270102-1741.png",
       "square_url": "orbit-only",
       "queued_at": "2027-01-02T10:41:59Z",
+      "status": "pending"
+    },
+    {
+      "id": "xpl-dump-20270102-1802",
+      "text": "30 ngày mất gần nửa giá, $XPL lại -11% về 0,02254, sát đáy ngày 0,02202 trên OKX ae.\n\nVol 24h 31,01 triệu giảm 4,2%, bằng 26,36% vốn hoá 117,62 triệu, FDV 225,48 triệu; lưu hành 5,21/10 tỷ, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX 0,00037%, OI OKX 2,96 triệu; chờ lấy lại 0,0235-0,024 giữ được mới xét, thủng 0,0220 mình bỏ.\n\nHolders 26,05 nghìn, cách đỉnh cũ 1,68 còn -98,66%, ae thấy vùng này là đáy thật hay chỉ là nấc xả tiếp theo?",
+      "orbit_text": "30 ngày mất gần nửa giá, $XPL lại -11% về 0,02254, sát đáy ngày 0,02202 trên OKX ae.\n\nVol 24h 31,01 triệu giảm 4,2%, bằng 26,36% vốn hoá 117,62 triệu, FDV 225,48 triệu; lưu hành 5,21/10 tỷ, chưa rõ tin riêng.\n\nMình chưa bắt long khi funding OKX 0,00037%, OI OKX 2,96 triệu; chờ lấy lại 0,0235-0,024 giữ được mới xét, thủng 0,0220 mình bỏ.\n\nHolders 26,05 nghìn, cách đỉnh cũ 1,68 còn -98,66%, ae thấy vùng này là đáy thật hay chỉ là nấc xả tiếp theo?",
+      "image_url": "https://cdn.jsdelivr.net/gh/hophaihoa2k6-arch/orbit-queue@main/images/xpl-dump-20270102-1802.png",
+      "square_url": "orbit-only",
+      "queued_at": "2027-01-02T11:02:16.377750Z",
       "status": "pending"
     }
   ]
